@@ -110,3 +110,19 @@ Para atualizar o frontend em produção:
 python deploy/deploy_novo_visual_senjo.py
 ```
 O script cria backup automático (`index.html.bak_...`), envia o novo arquivo via SFTP e valida a resposta HTTP `200 OK`.
+
+---
+
+## 🔧 Guia de Adaptação para Outros Projetos (Portfólio)
+
+Este repositório contém o código-fonte real do orquestrador **Vigia** (sem dados operacionais, `.env` ou credenciais). Para adaptar ou reutilizar esta arquitetura em outro domínio:
+
+1. **NDD Forge (`ndd_forge/` e `backend/bot/integrations/ndd_forge/`):**
+   - O extrator multimodal (**React + TypeScript + ExcelJS**) e seu cliente Python (`ndd_forge_cliente.py`) estão incluídos na pasta [`ndd_forge/`](./ndd_forge/README.md).
+   - Para compilar o CLI headless usado pelo backend: entre em `ndd_forge/`, instale com `npm install` e gere o bundle Node.js (`npm run build:cli`), definindo `NDD_FORGE_CLI_DIR` ou colocando o `.mjs` em `vendor/`.
+2. **Assinatura Eletrônica (`backend/bot/integrations/docusign_api/`):**
+   - Os módulos `cliente.py`, `campos.py` e `trava_perfil.py` contêm toda a lógica de envelope e campos. No container de produção, o disparo em lote era acionado por um script externo (`/app/run_docusign.py`); para adaptar a outro projeto, basta invocar `docusign_api.cliente` diretamente ou plugar seu próprio runner na pasta `03_Pronto_para_Envio`.
+3. **Portal Externo e Gestão de Ativos (`fly_api/` e `sytex/`):**
+   - `fly_api/` (`cliente.py`, `fluxo.py`) e `sytex/` (`cli.py`, `baixar_ppi.py`) servem como referência de integração HTTP/Keycloak e wrapper CLI (`sytex`).
+4. **Versão Executável Simulada (Sem Dependências Externas):**
+   - Se você deseja apenas rodar a esteira em disco, SQLite WAL, regras puras e painel web localmente sem VPN, chaves de API ou navegador headless, utilize o repositório irmão **[Vigia_Workflow_Demo](https://github.com/ValtemirFeliciano/Vigia_Workflow_Demo)**.
