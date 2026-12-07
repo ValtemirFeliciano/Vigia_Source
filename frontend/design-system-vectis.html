@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-acento="violeta">
+<head>
+  <meta charset="utf-8">
+  <title>Visual Vectis · Design System</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@200;300;400;500;600;700&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.14.1/dist/cdn.min.js"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Geist', 'system-ui', 'sans-serif'],
+            mono: ['Geist Mono', 'ui-monospace', 'monospace']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    :root {
+      --bg: #07070a;
+      --s1: #101014;
+      --s2: #16161b;
+      --s3: #1d1d23;
+      --line: rgba(255, 255, 255, .07);
+      --line2: rgba(255, 255, 255, .12);
+      --t1: #f5f5f7;
+      --t2: #b4b4bf;
+      --t3: #74747f;
+      --ac: #8b5cf6;
+      --ac2: #d946ef;
+      --ac-rgb: 139, 92, 246;
+      --ac-ink: #ffffff;
+      --ok: #34d399;
+      --warn: #fbbf24;
+      --err: #fb7185;
+      --info: #60a5fa;
+      --card-a: rgba(30, 30, 38, .62);
+      --card-b: rgba(12, 12, 16, .74);
+      --topo-a: rgba(7, 7, 10, .82);
+      --topo-b: rgba(7, 7, 10, .6);
+      --gaveta-a: rgba(24, 24, 30, .88);
+      --gaveta-b: rgba(10, 10, 14, .94);
+      color-scheme: dark;
+    }
+
+    :root[data-acento="winity"] {
+      --ac: #36ebc7; --ac2: #2dd4bf; --ac-rgb: 54, 235, 199; --ac-ink: #050b14;
+    }
+    :root[data-acento="ambar"] {
+      --ac: #ff7a1a; --ac2: #ffb547; --ac-rgb: 255, 122, 26; --ac-ink: #ffffff;
+    }
+    :root[data-acento="grafite"] {
+      --ac: #f4f4f5; --ac2: #a1a1aa; --ac-rgb: 244, 244, 245; --ac-ink: #09090b;
+    }
+    :root[data-acento="claro"] {
+      --bg: #f4f5f8; --s1: #ffffff; --s2: #f8f9fb; --s3: #eef0f6;
+      --t1: #0f172a; --t2: #475569; --t3: #94a3b8;
+      --line: rgba(0, 0, 0, .08); --line2: rgba(0, 0, 0, .14);
+      --card-a: rgba(255, 255, 255, .88); --card-b: rgba(245, 247, 250, .96);
+      --topo-a: rgba(255, 255, 255, .86); --topo-b: rgba(248, 249, 251, .75);
+      --gaveta-a: rgba(255, 255, 255, .95); --gaveta-b: rgba(244, 245, 248, .98);
+      --ac: #7c3aed; --ac2: #c026d3; --ac-rgb: 124, 58, 237; --ac-ink: #ffffff;
+      color-scheme: light;
+    }
+
+    [x-cloak] { display: none !important; }
+    body { font-family: 'Geist', system-ui, sans-serif; }
+
+    /* Atmosfera */
+    .orbes { position: fixed; inset: 0; overflow: hidden; pointer-events: none; z-index: 0; }
+    .orbe { position: absolute; border-radius: 999px; filter: blur(90px); opacity: .52; pointer-events: none; }
+    .o1 { width: 520px; height: 520px; left: -120px; top: 80px; background: rgba(var(--ac-rgb), .35); animation: flutua 26s ease-in-out infinite; }
+    .o2 { width: 420px; height: 420px; right: -80px; top: 380px; background: rgba(45, 212, 191, .16); animation: flutua 32s ease-in-out infinite reverse; }
+    .o3 { width: 600px; height: 380px; left: 35%; bottom: -160px; background: color-mix(in srgb, var(--ac2) 30%, transparent); animation: flutua 38s ease-in-out infinite; }
+    @keyframes flutua {
+      0%, 100% { transform: translate(0, 0) scale(1); }
+      33% { transform: translate(60px, -40px) scale(1.08); }
+      66% { transform: translate(-40px, 50px) scale(.95); }
+    }
+    .grade {
+      position: fixed; inset: 0; pointer-events: none; z-index: 0; opacity: .35;
+      background-image: linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px);
+      background-size: 64px 64px;
+      mask-image: radial-gradient(ellipse at 50% 0%, #000 0%, transparent 72%);
+    }
+    .grao {
+      position: fixed; inset: 0; z-index: 100; pointer-events: none; opacity: .06; mix-blend-mode: overlay;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    }
+
+    /* Topo e Navegação */
+    .topo {
+      position: sticky; top: 0; z-index: 40;
+      background: linear-gradient(180deg, var(--topo-a), var(--topo-b));
+      backdrop-filter: blur(22px) saturate(160%);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav {
+      display: inline-flex; flex-wrap: wrap; gap: 4px; padding: 4px; border-radius: 999px;
+      background: rgba(127, 127, 150, .08); border: 1px solid var(--line);
+    }
+    .nav button {
+      display: inline-flex; align-items: center; gap: 7px; padding: 7px 14px; border-radius: 999px;
+      font-size: 13px; font-weight: 500; color: var(--t3); transition: all .15s ease; cursor: pointer;
+    }
+    .nav button:hover { color: var(--t1); }
+    .nav button.on {
+      background: linear-gradient(180deg, rgba(255,255,255,.16), rgba(255,255,255,.04));
+      color: var(--t1); box-shadow: inset 0 1px 0 rgba(255,255,255,.18), 0 4px 12px -4px rgba(0,0,0,.45);
+    }
+
+    /* Cards & Vidro */
+    .card, .vidro {
+      position: relative; isolation: isolate; border-radius: 22px;
+      background:
+        radial-gradient(260px circle at var(--mx, 50%) var(--my, 0%), rgba(var(--ac-rgb), .12), transparent 65%),
+        radial-gradient(120% 70% at 50% -25%, rgba(255, 255, 255, .075), transparent 55%),
+        linear-gradient(180deg, var(--card-a), var(--card-b));
+      backdrop-filter: blur(28px) saturate(170%);
+      -webkit-backdrop-filter: blur(28px) saturate(170%);
+      box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, .09), inset 0 -1px 0 rgba(0, 0, 0, .35),
+        0 0 0 1px var(--line), 0 14px 28px -10px rgba(0, 0, 0, .45);
+    }
+    .vidro { border-radius: 16px; }
+    .card::before {
+      content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 1px; pointer-events: none; z-index: -1;
+      background: linear-gradient(155deg, rgba(255, 255, 255, .22), rgba(255, 255, 255, .05) 28%, rgba(255, 255, 255, .02) 62%, rgba(var(--ac-rgb), .28));
+      -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+      -webkit-mask-composite: xor; mask-composite: exclude;
+    }
+    .card-h { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .titulo { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 600; color: var(--t1); }
+    .rotulo { font-size: 11px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--t3); }
+    .sub { font-size: 13.5px; color: var(--t3); }
+
+    /* Botões */
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px; border-radius: 999px;
+      font-size: 13px; font-weight: 600; padding: 9px 16px; cursor: pointer; white-space: nowrap;
+      transition: transform .15s ease, filter .15s ease, background .15s ease;
+    }
+    .btn:active { transform: scale(.97); }
+    .btn:disabled { opacity: .45; cursor: not-allowed; }
+    .btn-pri {
+      background: linear-gradient(180deg, rgba(255,255,255,.22), rgba(255,255,255,0) 52%), linear-gradient(135deg, var(--ac), var(--ac2));
+      color: var(--ac-ink);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,.4), inset 0 -2px 0 rgba(0,0,0,.18), 0 0 0 1px rgba(0,0,0,.25), 0 10px 28px -6px rgba(var(--ac-rgb), .65);
+    }
+    .btn-pri:hover:not(:disabled) { filter: brightness(1.08); }
+    .btn-fan {
+      background: linear-gradient(180deg, rgba(255,255,255,.09), rgba(255,255,255,.025)); color: var(--t1);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,.12), inset 0 0 0 1px var(--line2);
+    }
+    .btn-fan:hover:not(:disabled) { background: linear-gradient(180deg, rgba(255,255,255,.14), rgba(255,255,255,.05)); }
+    .btn-cla {
+      background: linear-gradient(180deg, #ffffff, #e5e7eb); color: #09090b;
+      box-shadow: inset 0 1px 0 #fff, 0 6px 16px -4px rgba(0,0,0,.35);
+    }
+
+    /* Badges, Pills, Chips, Dots */
+    .pill, .st, .chip {
+      display: inline-flex; align-items: center; gap: 6px; border-radius: 999px;
+      font-size: 12px; font-weight: 500; padding: 4px 10px;
+      background: rgba(127, 127, 150, .1); border: 1px solid var(--line); color: var(--t2);
+    }
+    .st-ok { background: rgba(52, 211, 153, .12); border-color: rgba(52, 211, 153, .28); color: #34d399; }
+    .st-warn { background: rgba(251, 191, 36, .12); border-color: rgba(251, 191, 36, .28); color: #fbbf24; }
+    .st-err { background: rgba(251, 113, 133, .12); border-color: rgba(251, 113, 133, .28); color: #fb7185; }
+    .st-run { background: rgba(var(--ac-rgb), .14); border-color: rgba(var(--ac-rgb), .32); color: var(--ac); }
+    .op { font-size: 10.5px; font-weight: 700; letter-spacing: .06em; padding: 2px 8px; border-radius: 999px; }
+    .op-VIVO { background: rgba(139, 92, 246, .18); color: #c4b5fd; border: 1px solid rgba(139, 92, 246, .35); }
+    .op-TIM { background: rgba(96, 165, 250, .18); color: #93c5fd; border: 1px solid rgba(96, 165, 250, .35); }
+    .dot { width: 7px; height: 7px; border-radius: 999px; display: inline-block; }
+    .pulso { animation: pulso 2s infinite; }
+    @keyframes pulso {
+      0%, 100% { box-shadow: 0 0 0 0 currentColor; }
+      50% { box-shadow: 0 0 0 5px transparent; }
+    }
+
+    /* Segmentado & Campos */
+    .seg {
+      display: inline-flex; padding: 4px; gap: 2px; border-radius: 999px;
+      background: linear-gradient(180deg, rgba(0,0,0,.35), rgba(255,255,255,.03));
+      box-shadow: inset 0 2px 4px rgba(0,0,0,.45), inset 0 0 0 1px var(--line);
+    }
+    .seg button { border-radius: 999px; padding: 6px 14px; font-size: 12.5px; font-weight: 500; color: var(--t3); transition: all .15s; cursor: pointer; }
+    .seg button:hover { color: var(--t1); }
+    .seg button.on { background: linear-gradient(180deg, #ffffff, #dcdce2); color: #09090b; font-weight: 600; box-shadow: inset 0 1px 0 #fff, 0 4px 12px -2px rgba(0,0,0,.45); }
+
+    .campo {
+      width: 100%; border-radius: 14px; padding: 10px 14px; font-size: 13.5px; color: var(--t1); outline: none;
+      background: linear-gradient(180deg, rgba(0,0,0,.28), rgba(0,0,0,.14));
+      border: 1px solid var(--line2); transition: border .15s, box-shadow .15s;
+    }
+    :root[data-acento="claro"] .campo { background: #ffffff; }
+    .campo:focus {
+      border-color: rgba(var(--ac-rgb), .75);
+      box-shadow: 0 0 0 4px rgba(var(--ac-rgb), .18), 0 0 24px -4px rgba(var(--ac-rgb), .35);
+    }
+
+    /* Gaveta, Timeline, Terminal & Toast */
+    .veu { position: fixed; inset: 0; z-index: 60; background: rgba(0,0,0,.55); backdrop-filter: blur(6px); }
+    .drawer {
+      position: fixed; top: 0; right: 0; bottom: 0; z-index: 70; width: min(460px, 100vw); overflow-y: auto;
+      background: linear-gradient(180deg, var(--gaveta-a), var(--gaveta-b));
+      backdrop-filter: blur(28px) saturate(170%); border-left: 1px solid var(--line2);
+      box-shadow: -24px 0 60px rgba(0,0,0,.55);
+    }
+    .tl { position: relative; padding-left: 22px; }
+    .tl::before { content: ""; position: absolute; left: 6px; top: 6px; bottom: 6px; width: 1px; background: var(--line2); }
+    .tl-i { position: relative; padding-bottom: 16px; }
+    .tl-i::before { content: ""; position: absolute; left: -20px; top: 4px; width: 9px; height: 9px; border-radius: 99px; background: var(--s1); border: 2px solid var(--ac); }
+    .tl-i:last-child::before { background: var(--ac); box-shadow: 0 0 0 4px rgba(var(--ac-rgb), .2); }
+
+    .term { border-radius: 18px; background: #09090d; border: 1px solid rgba(255,255,255,.08); color: #e4e4e7; }
+    .term-l { display: grid; grid-template-columns: 74px 54px 110px 1fr; gap: 10px; padding: 2px 6px; font-size: 12px; }
+    .lv-OK { color: #34d399; } .lv-INFO { color: #60a5fa; } .lv-WARN { color: #fbbf24; } .lv-ERRO { color: #fb7185; }
+    .toast { position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%); z-index: 90; }
+  </style>
+</head>
+<body class="bg-[var(--bg)] text-[var(--t1)] min-h-screen antialiased" x-data="dsApp()" x-init="iniciar()">
+  <div class="orbes" aria-hidden="true"><div class="orbe o1"></div><div class="orbe o2"></div><div class="orbe o3"></div></div>
+  <div class="grade" aria-hidden="true"></div>
+  <div class="grao" aria-hidden="true"></div>
+
+  <header class="topo px-4 sm:px-6 lg:px-8 py-3.5">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center gap-4">
+      <div class="flex items-center gap-3">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-[var(--ac)] to-[var(--ac2)] flex items-center justify-center shadow-lg">
+          <i data-lucide="sparkles" class="w-4 h-4 text-[var(--ac-ink)]"></i>
+        </div>
+        <div>
+          <div class="font-semibold tracking-tight text-sm">Visual Vectis</div>
+          <div class="text-[11px] font-mono text-[var(--t3)]">Design System · Winity</div>
+        </div>
+      </div>
+
+      <nav class="nav order-3 lg:order-none w-full lg:w-auto" role="tablist">
+        <template x-for="t in tabs" :key="t.id">
+          <button type="button" role="tab" :aria-selected="aba === t.id" :class="aba === t.id ? 'on' : ''" @click="aba = t.id; icones(); if(t.id==='padroes') $nextTick(()=>desenharGrafico())">
+            <i :data-lucide="t.icone" class="w-4 h-4"></i>
+            <span x-text="t.nome"></span>
+          </button>
+        </template>
+      </nav>
+
+      <div class="ml-auto flex items-center gap-2">
+        <div class="seg" role="group" aria-label="Tema do Design System">
+          <template x-for="tm in temas" :key="tm.id">
+            <button type="button" :class="tema === tm.id ? 'on' : ''" @click="trocarTema(tm.id)" x-text="tm.nome"></button>
+          </template>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 pb-24 space-y-6">
+    <!-- ==================== TOKENS & CORES ==================== -->
+    <section x-show="aba === 'tokens'" class="space-y-6">
+      <div>
+        <div class="rotulo mb-1.5">Fundações visuais</div>
+        <h1 class="text-3xl sm:text-4xl font-light tracking-tight">Tokens de Cor, Superfície e Semântica</h1>
+        <p class="sub mt-1">Variáveis CSS dinâmicas em <code class="font-mono text-[var(--ac)]">:root</code> adaptadas automaticamente aos 5 temas.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+        <template x-for="tok in tokensSuperficie" :key="tok.var">
+          <div class="card p-5 cursor-pointer" @click="copiar('var(' + tok.var + ')')">
+            <div class="h-14 rounded-xl border border-white/10 mb-3" :style="'background: var(' + tok.var + ')'"></div>
+            <div class="font-mono text-xs text-[var(--t1)]" x-text="tok.var"></div>
+            <div class="text-xs text-[var(--t3)] mt-1" x-text="tok.uso"></div>
+          </div>
+        </template>
+      </div>
+
+      <div class="card p-6">
+        <div class="card-h mb-4">
+          <div class="titulo"><i data-lucide="palette" class="w-4 h-4 text-[var(--ac)]"></i><span>Tokens Semânticos e Acentos</span></div>
+          <span class="chip">Clique para copiar o token</span>
+        </div>
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3">
+          <template x-for="tok in tokensSemanticos" :key="tok.var">
+            <button type="button" class="vidro p-3.5 text-left hover:scale-[1.02] transition" @click="copiar('var(' + tok.var + ')')">
+              <div class="flex items-center gap-2 mb-2">
+                <span class="w-4 h-4 rounded-full" :style="'background: var(' + tok.var + ')'"></span>
+                <span class="font-mono text-xs font-semibold" x-text="tok.var"></span>
+              </div>
+              <div class="text-[11.5px] text-[var(--t3)]" x-text="tok.uso"></div>
+            </button>
+          </template>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TIPOGRAFIA & ATMOSFERA ==================== -->
+    <section x-show="aba === 'tipografia'" x-cloak class="space-y-6">
+      <div>
+        <div class="rotulo mb-1.5">Escala & Profundidade</div>
+        <h1 class="text-3xl sm:text-4xl font-light tracking-tight">Geist, Geist Mono e Camadas Atmosféricas</h1>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
+        <div class="lg:col-span-7 card p-6 space-y-4">
+          <div class="rotulo">Escala Tipográfica</div>
+          <div class="space-y-3 divide-y divide-[var(--line)]">
+            <div class="pt-2"><span class="rotulo">Display · text-4xl font-light</span><div class="text-4xl font-light tracking-tight mt-1">Esteira Operacional Winity</div></div>
+            <div class="pt-3"><span class="rotulo">Título · text-xl font-medium</span><div class="text-xl font-medium mt-1">Painel de Acompanhamento RFI</div></div>
+            <div class="pt-3"><span class="rotulo">Corpo · text-sm text-[var(--t2)]</span><div class="text-sm text-[var(--t2)] mt-1">Leitura confortável com alto contraste sobre vidro fosco.</div></div>
+            <div class="pt-3"><span class="rotulo">Código / IDs · font-mono text-xs</span><div class="font-mono text-xs text-[var(--ac)] mt-1">SN-DASC96 · SPPDD006_C · 01/12/2026 16:20</div></div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 card p-6 space-y-4">
+          <div class="rotulo">3 Camadas de Fundo</div>
+          <div class="vidro p-4 space-y-2 text-xs text-[var(--t2)]">
+            <div><b class="text-[var(--t1)]">1. .orbes</b> — 3 gradientes radiais com <code class="font-mono">blur(90px)</code> e animação <code class="font-mono">flutua</code>.</div>
+            <div><b class="text-[var(--t1)]">2. .grade</b> — malha <code class="font-mono">64px × 64px</code> com máscara radial no topo.</div>
+            <div><b class="text-[var(--t1)]">3. .grao</b> — ruído analógico SVG (<code class="font-mono">opacity: .06</code>) sem capturar cliques.</div>
+          </div>
+          <div class="vidro p-4">
+            <div class="rotulo mb-1">Efeito Spotlight</div>
+            <p class="text-xs text-[var(--t3)]">Passe o cursor sobre qualquer <code class="font-mono">.card</code> ou <code class="font-mono">.vidro</code> para ver o brilho seguir <code class="font-mono">--mx / --my</code>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== COMPONENTES ==================== -->
+    <section x-show="aba === 'componentes'" x-cloak class="space-y-6">
+      <div>
+        <div class="rotulo mb-1.5">Biblioteca Core</div>
+        <h1 class="text-3xl sm:text-4xl font-light tracking-tight">Botões, Badges, Segmentos e Inputs</h1>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+        <div class="card p-6 space-y-4">
+          <div class="card-h">
+            <div class="titulo"><i data-lucide="mouse-pointer-click" class="w-4 h-4 text-[var(--ac)]"></i><span>Botões e Estados</span></div>
+            <button type="button" class="chip hover:bg-white/10" @click="avisar('Toast de sucesso disparado!')">Testar Toast</button>
+          </div>
+          <div class="flex flex-wrap gap-2.5">
+            <button type="button" class="btn btn-pri"><i data-lucide="play" class="w-4 h-4"></i>Primário</button>
+            <button type="button" class="btn btn-fan"><i data-lucide="refresh-cw" class="w-4 h-4"></i>Fantasma</button>
+            <button type="button" class="btn btn-cla">Claro</button>
+            <button type="button" class="btn btn-pri" disabled>Desabilitado</button>
+            <button type="button" class="btn btn-fan" @click="avisar('Erro simulado no envio', true)">Simular Erro</button>
+          </div>
+        </div>
+
+        <div class="card p-6 space-y-4">
+          <div class="titulo"><i data-lucide="tag" class="w-4 h-4 text-[var(--ac)]"></i><span>Badges de Status & Operadora</span></div>
+          <div class="flex flex-wrap gap-2">
+            <span class="st st-ok"><span class="dot bg-emerald-400"></span>Concluído</span>
+            <span class="st st-warn"><span class="dot bg-amber-400"></span>Aguardando</span>
+            <span class="st st-err"><span class="dot bg-rose-400"></span>Erro</span>
+            <span class="st st-run"><span class="dot bg-[var(--ac)] pulso"></span>Em andamento</span>
+            <span class="op op-VIVO">VIVO</span>
+            <span class="op op-TIM">TIM</span>
+          </div>
+          <div class="pt-2">
+            <div class="rotulo mb-2">Controle Segmentado (.seg)</div>
+            <div class="seg" role="tablist">
+              <button type="button" :class="segDemo === 'hoje' ? 'on' : ''" @click="segDemo = 'hoje'">Hoje</button>
+              <button type="button" :class="segDemo === 'semana' ? 'on' : ''" @click="segDemo = 'semana'">Semana</button>
+              <button type="button" :class="segDemo === 'tudo' ? 'on' : ''" @click="segDemo = 'tudo'">Tudo</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card p-6 space-y-4 lg:col-span-2">
+          <div class="titulo"><i data-lucide="text-cursor-input" class="w-4 h-4 text-[var(--ac)]"></i><span>Campos de Formulário (.campo)</span></div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <label class="block">
+              <span class="rotulo">Site / Sigla (Mono)</span>
+              <input type="text" class="campo mt-1.5 font-mono" placeholder="Ex: SN-DASC96">
+            </label>
+            <label class="block">
+              <span class="rotulo">Descrição operacional</span>
+              <input type="text" class="campo mt-1.5" value="Já enviado ao DocuSign">
+            </label>
+            <label class="block">
+              <span class="rotulo">Stage</span>
+              <select class="campo mt-1.5">
+                <option>01 · Entrada</option>
+                <option>03 · Pronto Envio</option>
+                <option selected>04 · Concluídos</option>
+              </select>
+            </label>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PADRÕES & GAVETA ==================== -->
+    <section x-show="aba === 'padroes'" x-cloak class="space-y-6">
+      <div class="flex flex-wrap items-end justify-between gap-4">
+        <div>
+          <div class="rotulo mb-1.5">Padrões de Operação</div>
+          <h1 class="text-3xl sm:text-4xl font-light tracking-tight">Gaveta, Timeline, Terminal e Gráfico</h1>
+        </div>
+        <button type="button" class="btn btn-pri" @click="gaveta = true; icones()">
+          <i data-lucide="panel-right-open" class="w-4 h-4"></i>Abrir Gaveta Lateral
+        </button>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
+        <div class="lg:col-span-5 card p-6">
+          <div class="card-h mb-4">
+            <div class="titulo"><i data-lucide="pie-chart" class="w-4 h-4 text-[var(--ac)]"></i><span>Donut Chart.js</span></div>
+            <span class="chip">91 itens</span>
+          </div>
+          <div class="h-52 flex items-center justify-center"><canvas id="ds-donut"></canvas></div>
+        </div>
+
+        <div class="lg:col-span-7 card p-6 space-y-4">
+          <div class="titulo"><i data-lucide="terminal" class="w-4 h-4 text-[var(--ac)]"></i><span>Terminal de Logs (.term)</span></div>
+          <div class="term p-3.5 font-mono space-y-1">
+            <div class="term-l"><span class="text-zinc-500">16:10:02</span><span class="lv-OK">OK</span><span class="text-zinc-400">FLY</span><span>Sessão reaproveitada com sucesso</span></div>
+            <div class="term-l"><span class="text-zinc-500">16:10:15</span><span class="lv-INFO">INFO</span><span class="text-zinc-400">CONFERIR-KIT</span><span>Site ESGFM em 'Validar projeto'</span></div>
+            <div class="term-l"><span class="text-zinc-500">16:10:28</span><span class="lv-WARN">WARN</span><span class="text-zinc-400">TIM-NDD</span><span>Conferir CEP fora do padrão</span></div>
+            <div class="term-l"><span class="text-zinc-500">16:10:40</span><span class="lv-ERRO">ERRO</span><span class="text-zinc-400">DOCUSIGN</span><span>Envelope já existente</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== DIRETRIZES & ACESSIBILIDADE ==================== -->
+    <section x-show="aba === 'diretrizes'" x-cloak class="space-y-6">
+      <div>
+        <div class="rotulo mb-1.5">Governança do Design System</div>
+        <h1 class="text-3xl sm:text-4xl font-light tracking-tight">Acessibilidade e Boas Práticas</h1>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div class="card p-6 space-y-3">
+          <div class="titulo text-emerald-400"><i data-lucide="check-circle-2" class="w-4 h-4"></i><span>Do — Padrões Recomendados</span></div>
+          <ul class="text-xs text-[var(--t2)] space-y-2 leading-relaxed">
+            <li>• Usar sempre tokens CSS (<code class="font-mono">var(--t1)</code>, <code class="font-mono">var(--ac)</code>) para suportar os 5 temas sem hex hardcoded.</li>
+            <li>• Manter <code class="font-mono">aria-hidden="true"</code> nas camadas decorativas (<code class="font-mono">.orbes</code>, <code class="font-mono">.grade</code>, <code class="font-mono">.grao</code>) com <code class="font-mono">pointer-events: none</code>.</li>
+            <li>• Limitar rótulos de tabela a ~35 caracteres e mover detalhes longos para a <code class="font-mono">.drawer</code>.</li>
+            <li>• Chamar <code class="font-mono">this.icones()</code> após mutações DOM do Alpine para renderizar ícones Lucide.</li>
+          </ul>
+        </div>
+
+        <div class="card p-6 space-y-3">
+          <div class="titulo text-rose-400"><i data-lucide="x-circle" class="w-4 h-4"></i><span>Don't — Antipadrões</span></div>
+          <ul class="text-xs text-[var(--t2)] space-y-2 leading-relaxed">
+            <li>• Nunca usar texto <code class="font-mono">--t3</code> para informações críticas (baixo contraste no tema escuro).</li>
+            <li>• Evitar mais de 1 botão <code class="font-mono">.btn-pri</code> por bloco/card; ações secundárias usam <code class="font-mono">.btn-fan</code>.</li>
+            <li>• Não colocar <code class="font-mono">overflow: hidden</code> no container pai de menus/popups flutuantes.</li>
+            <li>• Não criar bundlers (Vite/Webpack) sem necessidade: a stack roda em HTML5 único + CDN.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- GAVETA LATERAL DEMO -->
+  <div class="veu" x-show="gaveta" @click="gaveta = false" x-transition.opacity x-cloak></div>
+  <aside class="drawer p-6" x-show="gaveta" x-transition:enter="transition ease-out duration-300 transform" x-transition:enter-start="translate-x-full" x-transition:enter-end="translate-x-0" x-transition:leave="transition ease-in duration-200 transform" x-transition:leave-start="translate-x-0" x-transition:leave-end="translate-x-full" x-cloak>
+    <div class="flex items-start justify-between pb-4 border-b border-[var(--line)]">
+      <div>
+        <div class="flex items-center gap-2"><span class="op op-TIM">TIM</span><span class="st st-warn"><span class="dot bg-amber-400"></span>Aguardando</span></div>
+        <h2 class="text-3xl font-light mt-2">SN-DLSC92</h2>
+        <div class="font-mono text-xs text-[var(--t3)] mt-1">Winity SPPLR002_C · Pilar do Sul/SP</div>
+      </div>
+      <button type="button" class="btn btn-fan !p-2" @click="gaveta = false" aria-label="Fechar gaveta"><i data-lucide="x" class="w-4 h-4"></i></button>
+    </div>
+
+    <div class="vidro p-4 mt-5">
+      <div class="rotulo">Último detalhe</div>
+      <div class="text-sm font-medium mt-1">Conferir NDD gerada</div>
+      <div class="text-xs text-[var(--t3)] mt-1.5 whitespace-pre-line">• Validação NDD Forge: CEP "18.185-000" fora do formato 00000-000.
+• ID TIM lido do PPI (4G-DLSC92) diferente do e-mail (SN-DLSC92).</div>
+    </div>
+
+    <div class="mt-6">
+      <div class="rotulo mb-3">Linha do Tempo (.tl)</div>
+      <div class="tl">
+        <div class="tl-i"><div class="text-xs text-[var(--t3)]">27/11/2026 12:08</div><div class="text-[13px] font-medium mt-0.5">E-mail triado e anexos salvos</div></div>
+        <div class="tl-i"><div class="text-xs text-[var(--t3)]">27/11/2026 12:10</div><div class="text-[13px] font-medium mt-0.5">NDD Forge gerou planilha para conferência</div></div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- TOAST -->
+  <div class="toast" x-show="aviso !== ''" x-transition.opacity.duration.200ms x-cloak>
+    <div class="flex items-center gap-2.5 px-4 py-2.5 rounded-full border shadow-2xl backdrop-blur-md text-[13px] font-medium"
+         :class="avisoErro ? 'bg-rose-950/90 border-rose-500/50 text-rose-200' : 'bg-zinc-900/90 border-zinc-700/60 text-white'">
+      <i :data-lucide="avisoErro ? 'alert-circle' : 'check-circle-2'" class="w-4 h-4 flex-none" :class="avisoErro ? 'text-rose-400' : 'text-emerald-400'"></i>
+      <span x-text="aviso"></span>
+    </div>
+  </div>
+
+  <script>
+    function dsApp() {
+      return {
+        aba: 'tokens',
+        tema: 'violeta',
+        segDemo: 'hoje',
+        gaveta: false,
+        aviso: '',
+        avisoErro: false,
+        chart: null,
+        tabs: [
+          { id: 'tokens', nome: 'Tokens & Cores', icone: 'palette' },
+          { id: 'tipografia', nome: 'Tipografia & Atmosfera', icone: 'type' },
+          { id: 'componentes', nome: 'Componentes', icone: 'component' },
+          { id: 'padroes', nome: 'Padrões & Gaveta', icone: 'layout-panel-left' },
+          { id: 'diretrizes', nome: 'Diretrizes', icone: 'shield-check' },
+        ],
+        temas: [
+          { id: 'violeta', nome: 'Violeta' },
+          { id: 'winity', nome: 'Winity' },
+          { id: 'ambar', nome: 'Âmbar' },
+          { id: 'grafite', nome: 'Grafite' },
+          { id: 'claro', nome: 'Claro' },
+        ],
+        tokensSuperficie: [
+          { var: '--bg', uso: 'Fundo base da aplicação' },
+          { var: '--s1', uso: 'Superfície primária elevada' },
+          { var: '--s2', uso: 'Superfície secundária' },
+          { var: '--s3', uso: 'Superfície terciária / hover' },
+        ],
+        tokensSemanticos: [
+          { var: '--ac', uso: 'Acento primário' },
+          { var: '--ac2', uso: 'Acento secundário' },
+          { var: '--ok', uso: 'Sucesso / Concluído' },
+          { var: '--warn', uso: 'Atenção / Aguardando' },
+          { var: '--err', uso: 'Erro / Bloqueio' },
+          { var: '--info', uso: 'Informação / Log' },
+        ],
+        iniciar() {
+          const salvo = localStorage.getItem('vectis_ds_tema') || 'violeta';
+          this.trocarTema(salvo);
+          document.addEventListener('pointermove', (e) => {
+            const c = e.target.closest && e.target.closest('.card, .vidro');
+            if (!c) return;
+            const r = c.getBoundingClientRect();
+            c.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+            c.style.setProperty('--my', (e.clientY - r.top) + 'px');
+          }, { passive: true });
+          this.icones();
+        },
+        trocarTema(id) {
+          this.tema = id;
+          document.documentElement.dataset.acento = id;
+          localStorage.setItem('vectis_ds_tema', id);
+        },
+        icones() { this.$nextTick(() => window.lucide && window.lucide.createIcons()); },
+        avisar(msg, erro = false) {
+          this.aviso = msg;
+          this.avisoErro = erro;
+          clearTimeout(this._t);
+          this._t = setTimeout(() => (this.aviso = ''), erro ? 4000 : 2400);
+          this.icones();
+        },
+        copiar(txt) {
+          navigator.clipboard && navigator.clipboard.writeText(txt).catch(() => {});
+          this.avisar('Copiado: ' + txt);
+        },
+        desenharGrafico() {
+          const el = document.getElementById('ds-donut');
+          if (!el || !window.Chart) return;
+          if (this.chart) this.chart.destroy();
+          this.chart = new Chart(el, {
+            type: 'doughnut',
+            data: {
+              labels: ['Concluído', 'Aguardando', 'Em andamento', 'Erro'],
+              datasets: [{ data: [55, 29, 7, 0], backgroundColor: ['#34d399', '#fbbf24', '#8b5cf6', '#fb7185'], borderWidth: 0 }]
+            },
+            options: { cutout: '72%', plugins: { legend: { position: 'bottom', labels: { color: '#b4b4bf', boxWidth: 10 } } } }
+          });
+        }
+      };
+    }
+  </script>
+</body>
+</html>

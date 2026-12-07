@@ -1,0 +1,46 @@
+services:
+  vpn-vivo:
+    build:
+      context: ./vpn
+    container_name: vpn-vivo
+    restart: unless-stopped
+    privileged: true
+    cap_add:
+      - NET_ADMIN
+    devices:
+      - /dev/ppp:/dev/ppp
+    volumes:
+      - ./vpn/vpn.conf:/etc/openfortivpn/config:ro
+    ports:
+      - "127.0.0.1:8888:8888"
+    networks:
+      - vigia-net
+
+  worker-fly:
+    build:
+      context: ./backend
+    container_name: worker-fly
+    restart: unless-stopped
+    depends_on:
+      - vpn-vivo
+    env_file:
+      - .env
+    volumes:
+      - ./backend/app/main.py:/app/main.py
+      - ./backend/bot:/app/bot
+      - ./backend/static:/app/static
+      - ./fila_processamento:/data/fila_processamento
+      - ./data:/data/db
+      - ./docusign_profile:/app/.docusign_profile
+      - /home/val/.config/sytex:/root/.config/sytex
+      - /home/val/.winity/azure_graph.json:/root/.winity/azure_graph.json:ro
+      - ./.env:/app/.env:ro
+    ports:
+      - "0.0.0.0:8005:8000"
+    networks:
+      - vigia-net
+
+networks:
+  vigia-net:
+    name: vigia-net
+    driver: bridge

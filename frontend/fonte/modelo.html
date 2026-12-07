@@ -1,0 +1,2103 @@
+<!DOCTYPE html>
+<meta charset="utf-8">
+<title>Vigia Winity · Painel</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@200;300;400;500;600;700&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.14.1/dist/cdn.min.js"></script>
+<script>
+tailwind.config = { theme: { extend: { fontFamily: { sans: ['Geist', 'system-ui', 'sans-serif'], mono: ['Geist Mono', 'ui-monospace', 'monospace'] } } } };
+</script>
+<style>
+:root {
+  --bg: #07070a; --s1: #101014; --s2: #16161b; --s3: #1d1d23;
+  --line: rgba(255,255,255,.07); --line2: rgba(255,255,255,.12);
+  --t1: #f5f5f7; --t2: #b4b4bf; --t3: #74747f;
+  --ac: #8b5cf6; --ac2: #d946ef; --ac-rgb: 139,92,246; --ac-ink: #fff;
+  --ok: #34d399; --warn: #fbbf24; --err: #fb7185; --info: #60a5fa;
+  --vivo: #a78bfa; --tim: #2dd4bf;
+  color-scheme: dark;
+}
+/* superfícies do tema escuro padrão */
+:root { --card-a: rgba(30,30,38,.62); --card-b: rgba(12,12,16,.74); --topo-a: rgba(7,7,10,.82); --topo-b: rgba(7,7,10,.6);
+  --gaveta-a: rgba(24,24,30,.86); --gaveta-b: rgba(10,10,14,.92); --luz: rgba(255,255,255,.03);
+  --fraco: rgba(255,255,255,.18); --fraco2: rgba(255,255,255,.06);
+  --sombra-graf: rgba(0,0,0,.6); --sombra-graf-blur: 18; --sombra-graf-y: 6; }
+:root[data-acento="ambar"] { --ac: #ff7a1a; --ac2: #ffb547; --ac-rgb: 255,122,26; --vivo: #ff9a52; --tim: #e4e4e7; }
+:root[data-acento="grafite"] { --ac: #f4f4f5; --ac2: #a1a1aa; --ac-rgb: 244,244,245; --ac-ink: #09090b; --vivo: #e4e4e7; --tim: #8b8b96; }
+[x-cloak] { display: none !important; }
+html, body { background: var(--bg); }
+body { margin: 0; color: var(--t1); font-family: Geist, system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+.fundo { position: fixed; inset: 0; pointer-events: none; z-index: 0;
+  background:
+    radial-gradient(900px 520px at 8% -12%, rgba(var(--ac-rgb), .20), transparent 60%),
+    radial-gradient(700px 420px at 105% 0%, rgba(45,212,191,.08), transparent 60%),
+    radial-gradient(900px 600px at 70% 120%, rgba(var(--ac-rgb), .08), transparent 60%); }
+.grade { position: fixed; inset: 0; pointer-events: none; z-index: 0; opacity: .35;
+  background-image: linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px);
+  background-size: 64px 64px; mask-image: radial-gradient(ellipse at 50% 0%, #000 0%, transparent 70%); }
+.card { background: linear-gradient(180deg, rgba(255,255,255,.035), rgba(255,255,255,.01)), var(--s1);
+  border: 1px solid var(--line); border-radius: 22px; box-shadow: 0 1px 0 rgba(255,255,255,.04) inset, 0 30px 60px -40px rgba(0,0,0,.9); }
+.card-h { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 18px 20px 0; }
+.titulo { font-size: 14px; font-weight: 600; letter-spacing: -.01em; color: var(--t1); display: flex; align-items: center; gap: 8px; }
+.sub { font-size: 12px; color: var(--t3); }
+.rotulo { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--t3); font-weight: 600; }
+.numero { font-weight: 250; letter-spacing: -.05em; line-height: .95; font-variant-numeric: tabular-nums; }
+.pill { display: inline-flex; align-items: center; gap: 6px; border-radius: 999px; padding: 4px 10px; font-size: 12px; font-weight: 500;
+  border: 1px solid var(--line2); background: rgba(255,255,255,.03); color: var(--t2); white-space: nowrap; }
+.dot { width: 7px; height: 7px; border-radius: 99px; display: inline-block; flex: none; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; border-radius: 999px; font-size: 13px; font-weight: 600;
+  padding: 9px 16px; transition: transform .15s ease, filter .15s ease, background .15s ease; white-space: nowrap; cursor: pointer; }
+.btn:active { transform: scale(.97); }
+.btn:disabled { opacity: .45; cursor: not-allowed; }
+.btn-pri { background: linear-gradient(135deg, var(--ac), var(--ac2)); color: var(--ac-ink); box-shadow: 0 10px 30px -10px rgba(var(--ac-rgb), .7), 0 0 0 1px rgba(255,255,255,.08) inset; }
+.btn-pri:hover { filter: brightness(1.1); }
+.btn-cla { background: #f5f5f7; color: #09090b; }
+.btn-cla:hover { background: #fff; }
+.btn-fan { background: rgba(255,255,255,.04); color: var(--t1); border: 1px solid var(--line2); }
+.btn-fan:hover { background: rgba(255,255,255,.08); }
+.seg { display: inline-flex; padding: 4px; gap: 2px; border-radius: 999px; background: rgba(255,255,255,.04); border: 1px solid var(--line); }
+.seg button { border-radius: 999px; padding: 6px 12px; font-size: 12.5px; font-weight: 500; color: var(--t3); transition: all .15s; white-space: nowrap; }
+.seg button:hover { color: var(--t1); }
+.seg button.on { background: #f5f5f7; color: #09090b; font-weight: 600; }
+.nav { display: flex; gap: 2px; padding: 5px; border-radius: 999px; background: rgba(255,255,255,.04); border: 1px solid var(--line); overflow-x: auto; scrollbar-width: none; }
+.nav::-webkit-scrollbar { display: none; }
+.nav button { display: flex; align-items: center; gap: 8px; border-radius: 999px; padding: 8px 15px; font-size: 13px; font-weight: 500; color: var(--t2); white-space: nowrap; transition: all .15s; }
+.nav button:hover { color: var(--t1); background: rgba(255,255,255,.05); }
+.nav button.on { background: #f5f5f7; color: #09090b; font-weight: 600; box-shadow: 0 6px 20px -8px rgba(255,255,255,.4); }
+.campo { width: 100%; background: rgba(255,255,255,.035); border: 1px solid var(--line2); border-radius: 14px; padding: 10px 14px; font-size: 13.5px; color: var(--t1); outline: none; transition: border .15s, box-shadow .15s; }
+.campo:focus { border-color: rgba(var(--ac-rgb), .7); box-shadow: 0 0 0 4px rgba(var(--ac-rgb), .15); }
+.campo::placeholder { color: var(--t3); }
+select.campo option { background: var(--s2); color: var(--t1); }
+.st { display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px 3px 8px; border-radius: 999px; font-size: 12px; font-weight: 500; white-space: nowrap; }
+.st-ok { background: rgba(52,211,153,.1); color: #6ee7b7; box-shadow: inset 0 0 0 1px rgba(52,211,153,.22); }
+.st-warn { background: rgba(251,191,36,.1); color: #fcd34d; box-shadow: inset 0 0 0 1px rgba(251,191,36,.22); }
+.st-run { background: rgba(var(--ac-rgb),.12); color: var(--t1); box-shadow: inset 0 0 0 1px rgba(var(--ac-rgb),.3); }
+.st-err { background: rgba(251,113,133,.1); color: #fda4af; box-shadow: inset 0 0 0 1px rgba(251,113,133,.25); }
+.op { font-family: 'Geist Mono', monospace; font-size: 11px; font-weight: 600; padding: 3px 8px; border-radius: 8px; letter-spacing: .04em; }
+.op-VIVO { background: color-mix(in srgb, var(--vivo) 14%, transparent); color: var(--vivo); }
+.op-TIM { background: color-mix(in srgb, var(--tim) 14%, transparent); color: var(--tim); }
+.tabela th { font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--t3); font-weight: 600; padding: 12px 14px; text-align: left; white-space: nowrap; }
+.tabela td { padding: 13px 14px; border-top: 1px solid var(--line); font-size: 13px; }
+.tabela tbody tr { transition: background .15s ease, box-shadow .15s ease; cursor: pointer; }
+.tabela tbody tr:hover { background: rgba(255,255,255,.025); }
+.tabela tbody tr.sel { background: rgba(var(--ac-rgb), .08); }
+.passos { display: flex; align-items: center; gap: 4px; }
+.passos span { height: 4px; width: 18px; border-radius: 4px; background: rgba(255,255,255,.1); }
+.passos span.f { background: var(--ac); }
+.passos span.e { background: var(--err); }
+.fluxo-linha { position: absolute; top: 50%; height: 2px; left: calc(100% - 6px); width: calc(1rem + 12px); z-index: 2;
+  background: repeating-linear-gradient(90deg, rgba(var(--ac-rgb), .9) 0 6px, transparent 6px 12px); background-size: 24px 2px; animation: corre 1s linear infinite; }
+@keyframes corre { to { background-position: 24px 0; } }
+.no { position: relative; }
+.pulso { position: relative; }
+.pulso::after { content: ""; position: absolute; inset: -4px; border-radius: 99px; border: 2px solid currentColor; opacity: .5; animation: pulso 1.8s ease-out infinite; }
+@keyframes pulso { from { transform: scale(.6); opacity: .7; } to { transform: scale(1.6); opacity: 0; } }
+.chip { font-family: 'Geist Mono', monospace; font-size: 11px; padding: 3px 8px; border-radius: 8px; background: rgba(255,255,255,.05); color: var(--t2); border: 1px solid var(--line); white-space: nowrap; }
+.drawer { position: fixed; top: 12px; right: 12px; bottom: 12px; width: min(520px, calc(100vw - 24px)); z-index: 60; overflow-y: auto;
+  background: linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.01)), #0e0e12; border: 1px solid var(--line2); border-radius: 26px;
+  box-shadow: -40px 0 80px -20px rgba(0,0,0,.8); }
+.veu { position: fixed; inset: 0; z-index: 55; background: rgba(0,0,0,.55); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
+.tl { position: relative; padding-left: 22px; }
+.tl::before { content: ""; position: absolute; left: 6px; top: 6px; bottom: 6px; width: 1px; background: var(--line2); }
+.tl-i { position: relative; padding-bottom: 16px; }
+.tl-i::before { content: ""; position: absolute; left: -20px; top: 4px; width: 9px; height: 9px; border-radius: 99px; background: var(--s1); border: 2px solid var(--ac); }
+.tl-i:last-child::before { background: var(--ac); box-shadow: 0 0 0 4px rgba(var(--ac-rgb), .2); }
+.troca { position: relative; width: 42px; height: 24px; border-radius: 99px; background: rgba(255,255,255,.12); transition: background .2s; flex: none; }
+.troca::after { content: ""; position: absolute; top: 3px; left: 3px; width: 18px; height: 18px; border-radius: 99px; background: #fff; transition: transform .2s; }
+.troca.on { background: var(--ac); }
+.troca.on::after { transform: translateX(18px); background: var(--ac-ink); }
+.opcao { border: 1px solid var(--line2); border-radius: 16px; padding: 14px; text-align: left; transition: all .15s; background: rgba(255,255,255,.02); cursor: pointer; }
+.opcao:hover { border-color: rgba(255,255,255,.22); }
+.opcao.on { border-color: rgba(var(--ac-rgb), .8); background: rgba(var(--ac-rgb), .08); box-shadow: 0 0 0 4px rgba(var(--ac-rgb), .1); }
+.estagio { position: relative; flex: 1; min-width: 92px; }
+.term { background: #050507; border: 1px solid var(--line); border-radius: 22px; overflow: hidden; }
+.term-l { font-family: 'Geist Mono', monospace; font-size: 12.5px; line-height: 1.75; display: grid; grid-template-columns: 74px 58px 120px 1fr; gap: 10px; padding: 1px 18px; }
+.term-l:hover { background: rgba(255,255,255,.025); }
+.lv-OK { color: #34d399; } .lv-INFO { color: #60a5fa; } .lv-WARN { color: #fbbf24; } .lv-ERRO { color: #fb7185; }
+.toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); z-index: 90; }
+.rolagem::-webkit-scrollbar { width: 8px; height: 8px; }
+.rolagem::-webkit-scrollbar-thumb { background: rgba(255,255,255,.1); border-radius: 8px; }
+.entra { animation: entra .35s ease both; }
+@keyframes entra { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@media (max-width: 767px) { .term-l { grid-template-columns: 62px 48px 1fr; } .term-l .term-o { display: none; } }
+
+/* =====================================================================
+   CAMADA DE TEXTURA: vidro, borda em degradê, grão, relevo e brilho
+   ===================================================================== */
+.orbes { position: fixed; inset: 0; overflow: hidden; pointer-events: none; z-index: 0; }
+.orbe { position: absolute; z-index: 0; pointer-events: none; border-radius: 999px; filter: blur(90px); opacity: .55; }
+.o1 { width: 520px; height: 520px; left: -120px; top: 80px; background: rgba(var(--ac-rgb), .35); animation: flutua 26s ease-in-out infinite; }
+.o2 { width: 420px; height: 420px; right: -80px; top: 380px; background: rgba(45,212,191,.16); animation: flutua 32s ease-in-out infinite reverse; }
+.o3 { width: 600px; height: 380px; left: 35%; bottom: -160px; background: color-mix(in srgb, var(--ac2) 30%, transparent); animation: flutua 38s ease-in-out infinite; }
+:root[data-acento="grafite"] .orbe { opacity: .25; }
+@keyframes flutua { 0%,100% { transform: translate(0,0) scale(1); } 33% { transform: translate(60px,-40px) scale(1.08); } 66% { transform: translate(-40px,50px) scale(.95); } }
+.grao { position: fixed; inset: 0; z-index: 100; pointer-events: none; opacity: .07; mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+
+.card { position: relative; isolation: isolate; border: 0;
+  background:
+    radial-gradient(120% 70% at 50% -25%, rgba(255,255,255,.075), transparent 55%),
+    linear-gradient(180deg, var(--card-a), var(--card-b));
+  backdrop-filter: blur(28px) saturate(170%); -webkit-backdrop-filter: blur(28px) saturate(170%);
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.09), inset 0 -1px 0 rgba(0,0,0,.5),
+    0 0 0 1px rgba(0,0,0,.55), 0 2px 4px rgba(0,0,0,.35), 0 14px 28px -10px rgba(0,0,0,.6), 0 50px 90px -40px rgba(0,0,0,.9); }
+.card::before { content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 1px; pointer-events: none; z-index: -1;
+  background: linear-gradient(155deg, rgba(255,255,255,.22), rgba(255,255,255,.05) 28%, rgba(255,255,255,.02) 62%, rgba(var(--ac-rgb), .28));
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; }
+
+.vidro { position: relative; border: 1px solid rgba(255,255,255,.06);
+  background: linear-gradient(180deg, rgba(255,255,255,.065), rgba(255,255,255,.015) 60%, rgba(0,0,0,.08));
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.08), inset 0 -1px 0 rgba(0,0,0,.35), 0 10px 24px -14px rgba(0,0,0,.9); }
+.vidro:hover { border-color: rgba(255,255,255,.14); }
+.no .vidro { transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease; }
+.no .vidro:hover { transform: translateY(-2px); box-shadow: inset 0 1px 0 rgba(255,255,255,.1), 0 0 0 1px rgba(var(--ac-rgb),.25), 0 18px 30px -14px rgba(var(--ac-rgb),.45); }
+
+.numero { background: linear-gradient(180deg, #ffffff 30%, #9d9daa); -webkit-background-clip: text; background-clip: text; color: transparent;
+  filter: drop-shadow(0 2px 12px rgba(255,255,255,.12)); }
+h1.font-light { background: linear-gradient(180deg, #fff 40%, #b9b9c4); -webkit-background-clip: text; background-clip: text; color: transparent; }
+
+.btn-pri { background: linear-gradient(180deg, rgba(255,255,255,.22), rgba(255,255,255,0) 52%), linear-gradient(135deg, var(--ac), var(--ac2));
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.4), inset 0 -2px 0 rgba(0,0,0,.18), 0 0 0 1px rgba(0,0,0,.35), 0 2px 4px rgba(0,0,0,.4), 0 10px 28px -6px rgba(var(--ac-rgb), .75);
+  text-shadow: 0 1px 1px rgba(0,0,0,.18); }
+:root[data-acento="grafite"] .btn-pri { text-shadow: none; }
+.btn-fan { background: linear-gradient(180deg, rgba(255,255,255,.09), rgba(255,255,255,.025)); border: 0;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.12), inset 0 0 0 1px rgba(255,255,255,.07), 0 0 0 1px rgba(0,0,0,.4), 0 4px 10px -2px rgba(0,0,0,.55); }
+.btn-fan:hover { background: linear-gradient(180deg, rgba(255,255,255,.13), rgba(255,255,255,.04)); }
+.btn-cla, .nav button.on, .seg button.on { background: linear-gradient(180deg, #ffffff, #dcdce2); color: #09090b;
+  box-shadow: inset 0 1px 0 #fff, inset 0 -1px 0 rgba(0,0,0,.15), 0 0 0 1px rgba(0,0,0,.4), 0 4px 12px -2px rgba(0,0,0,.6), 0 0 24px -6px rgba(255,255,255,.35); }
+
+.nav, .seg { background: linear-gradient(180deg, rgba(0,0,0,.35), rgba(255,255,255,.03)); border: 0;
+  box-shadow: inset 0 2px 4px rgba(0,0,0,.6), inset 0 0 0 1px rgba(255,255,255,.05), 0 1px 0 rgba(255,255,255,.05); }
+.campo { background: linear-gradient(180deg, rgba(0,0,0,.32), rgba(0,0,0,.18)); border-color: rgba(255,255,255,.07);
+  box-shadow: inset 0 2px 5px rgba(0,0,0,.55), 0 1px 0 rgba(255,255,255,.05); }
+.campo:focus { box-shadow: inset 0 2px 5px rgba(0,0,0,.55), 0 0 0 4px rgba(var(--ac-rgb), .18), 0 0 24px -4px rgba(var(--ac-rgb), .5); }
+.troca { box-shadow: inset 0 2px 4px rgba(0,0,0,.6); }
+.troca::after { box-shadow: 0 2px 6px rgba(0,0,0,.5), inset 0 -1px 0 rgba(0,0,0,.15); }
+.troca.on { background: linear-gradient(135deg, var(--ac), var(--ac2)); box-shadow: inset 0 2px 4px rgba(0,0,0,.35), 0 0 18px -2px rgba(var(--ac-rgb), .7); }
+
+.st { box-shadow: inset 0 1px 0 rgba(255,255,255,.08) !important; background-image: linear-gradient(180deg, rgba(255,255,255,.06), transparent); }
+.st .dot, .pill .dot { box-shadow: 0 0 8px currentColor; }
+.st-ok .dot { color: #34d399; } .st-warn .dot { color: #fbbf24; } .st-err .dot { color: #fb7185; } .st-run .dot { color: rgb(var(--ac-rgb)); }
+.op { box-shadow: inset 0 1px 0 rgba(255,255,255,.1), inset 0 0 0 1px color-mix(in srgb, currentColor 25%, transparent); }
+.chip { background: linear-gradient(180deg, rgba(255,255,255,.07), rgba(255,255,255,.02)); box-shadow: inset 0 1px 0 rgba(255,255,255,.06); }
+.pill { background: linear-gradient(180deg, rgba(255,255,255,.07), rgba(255,255,255,.02)); box-shadow: inset 0 1px 0 rgba(255,255,255,.07), 0 2px 6px -2px rgba(0,0,0,.5); }
+
+.tabela thead tr { background: linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.01)); }
+.tabela tbody tr:hover { background: linear-gradient(90deg, rgba(var(--ac-rgb), .07), rgba(255,255,255,.02) 40%, transparent); }
+.tabela tbody tr.sel { background: linear-gradient(90deg, rgba(var(--ac-rgb), .16), transparent 60%); box-shadow: inset 3px 0 0 var(--ac); }
+.passos span.f { background: linear-gradient(90deg, var(--ac), var(--ac2)); box-shadow: 0 0 8px rgba(var(--ac-rgb), .6); }
+
+header.sticky { background: linear-gradient(180deg, var(--topo-a), var(--topo-b)) !important; border-bottom: 0 !important;
+  box-shadow: 0 1px 0 rgba(255,255,255,.04), 0 10px 30px -10px rgba(0,0,0,.7); }
+header.sticky::after { content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(var(--ac-rgb), .6), rgba(255,255,255,.25), transparent); }
+
+.drawer { background: radial-gradient(120% 50% at 50% -10%, rgba(var(--ac-rgb), .14), transparent 60%), linear-gradient(180deg, var(--gaveta-a), var(--gaveta-b));
+  backdrop-filter: blur(30px) saturate(170%); -webkit-backdrop-filter: blur(30px) saturate(170%); border-color: rgba(255,255,255,.1);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.1), -30px 0 80px -20px rgba(0,0,0,.9), 0 0 0 1px rgba(0,0,0,.5); }
+.term { background: radial-gradient(100% 40% at 50% 0%, rgba(var(--ac-rgb), .07), transparent 60%), linear-gradient(180deg, #08080b, #040406);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.07), 0 0 0 1px rgba(0,0,0,.6), 0 30px 70px -30px rgba(0,0,0,.95); }
+.term-l span:nth-child(2) { text-shadow: 0 0 10px currentColor; }
+.fluxo-linha { filter: drop-shadow(0 0 4px rgba(var(--ac-rgb), .9)); }
+.opcao { background: linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,.01)); box-shadow: inset 0 1px 0 rgba(255,255,255,.06), 0 6px 16px -10px rgba(0,0,0,.8); }
+.opcao.on { background: radial-gradient(120% 90% at 0% 0%, rgba(var(--ac-rgb), .22), rgba(var(--ac-rgb), .05)); box-shadow: inset 0 1px 0 rgba(255,255,255,.1), 0 0 0 1px rgba(var(--ac-rgb), .6), 0 10px 30px -10px rgba(var(--ac-rgb), .55); }
+
+/* =====================================================================
+   MOVIMENTO
+   ===================================================================== */
+.sobe { animation: sobe .8s cubic-bezier(.2,.8,.2,1) both; }
+@keyframes sobe { from { opacity: 0; transform: translateY(16px) scale(.985); filter: blur(6px); } to { opacity: 1; transform: none; filter: none; } }
+/* linhas da tabela: entrada sutil só para as que acabaram de aparecer (filtro, "Mostrar mais");
+   sem delay e sem fill-mode "both" — nunca esconde a tabela nem dá sensação de recarregar */
+.linha { animation: linha .18s ease-out; }
+@keyframes linha { from { opacity: .55; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .linha { animation: none; } }
+.desliza { animation: desliza .6s cubic-bezier(.2,.8,.2,1) both; border-radius: 12px; }
+@keyframes desliza { from { opacity: 0; transform: translateY(-10px); background: rgba(var(--ac-rgb), .18); } to { opacity: 1; transform: none; } }
+.pisca { animation: pisca .9s ease; }
+@keyframes pisca { 30% { filter: drop-shadow(0 0 16px rgba(var(--ac-rgb), .9)); transform: scale(1.08); } 100% { transform: none; } }
+.numero { display: inline-block; transform-origin: left bottom; }
+
+/* minigráficos que se desenham */
+.spark { width: 46%; max-width: 140px; height: 38px; overflow: visible; }
+.spark-l { stroke-dasharray: 400; stroke-dashoffset: 400; animation: desenha 1.6s .5s cubic-bezier(.4,0,.2,1) forwards; filter: drop-shadow(0 0 4px currentColor); }
+@keyframes desenha { to { stroke-dashoffset: 0; } }
+
+/* luz que acompanha o mouse + borda acesa no ponto do cursor */
+.card::after { content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; z-index: -1; opacity: 0; transition: opacity .35s ease;
+  background: radial-gradient(380px circle at var(--mx, 50%) var(--my, 50%), var(--luz), transparent 45%); }
+.card:hover::after { opacity: 1; }
+.card:hover::before { background:
+  radial-gradient(200px circle at var(--mx, 50%) var(--my, 50%), rgba(var(--ac-rgb), .38), transparent 70%),
+  linear-gradient(155deg, rgba(255,255,255,.22), rgba(255,255,255,.05) 28%, rgba(255,255,255,.02) 62%, rgba(var(--ac-rgb), .28)); }
+.vidro { background-image: radial-gradient(220px circle at var(--mx, -300px) var(--my, -300px), var(--luz), transparent 60%), linear-gradient(180deg, rgba(255,255,255,.065), rgba(255,255,255,.015) 60%, rgba(0,0,0,.08)); }
+
+/* barra de proporção das filas */
+.barra-fila { height: 4px; border-radius: 4px; background: rgba(255,255,255,.07); overflow: hidden; box-shadow: inset 0 1px 2px rgba(0,0,0,.6); }
+.barra-fila span { display: block; height: 100%; border-radius: 4px; box-shadow: 0 0 10px currentColor; transition: width 1.2s cubic-bezier(.2,.8,.2,1); animation: cresce 1.4s .4s cubic-bezier(.2,.8,.2,1) both; transform-origin: left; }
+@keyframes cresce { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+
+
+/* barras de progresso com brilho passando */
+.passos span.f { background: linear-gradient(90deg, var(--ac), var(--ac2), #fff 50%, var(--ac2), var(--ac)) 0 0 / 300% 100%; animation: reflexo 3s linear infinite; }
+@keyframes reflexo { from { background-position: 100% 0; } to { background-position: -200% 0; } }
+
+/* botão principal com reflexo atravessando de tempos em tempos */
+.btn-pri { position: relative; overflow: hidden; }
+.btn-pri::after { content: ""; position: absolute; inset: 0; background: linear-gradient(110deg, transparent 35%, rgba(255,255,255,.35) 50%, transparent 65%); transform: translateX(-120%); animation: varre 5s ease-in-out infinite; pointer-events: none; }
+@keyframes varre { 0%, 70% { transform: translateX(-120%); } 100% { transform: translateX(120%); } }
+
+/* abas e seletores com leve mola */
+.nav button, .seg button { transition: background .25s ease, color .25s ease, box-shadow .25s ease, transform .3s cubic-bezier(.3,1.6,.5,1); }
+.nav button.on, .seg button.on { transform: scale(1.03); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .spark-l { stroke-dashoffset: 0; }
+}
+
+/* =====================================================================
+   MODO WINITY: azul-marinho #1B196B + verde-água #36EBC7 (cores do site)
+   ===================================================================== */
+:root[data-acento="winity"] {
+  --bg: #06051c; --s1: #0d0b33; --s2: #141246; --s3: #1b196b;
+  --t1: #f2f2ff; --t2: #c4c3e8; --t3: #8886bd;
+  --line: rgba(182,243,232,.08); --line2: rgba(182,243,232,.15);
+  --ac: #36ebc7; --ac2: #2aa99a; --ac-rgb: 54,235,199; --ac-ink: #0e0c45;
+  --vivo: #36ebc7; --tim: #9c9af5;
+  --card-a: rgba(27,25,107,.40); --card-b: rgba(9,8,38,.78);
+  --topo-a: rgba(6,5,28,.88); --topo-b: rgba(10,9,45,.7);
+  --gaveta-a: rgba(22,20,80,.92); --gaveta-b: rgba(7,6,30,.95);
+  --luz: rgba(182,243,232,.035); --fraco: rgba(182,243,232,.2); --fraco2: rgba(182,243,232,.07);
+}
+:root[data-acento="winity"] .fundo { background:
+  radial-gradient(1000px 650px at 92% -5%, rgba(27,25,107,.95), transparent 62%),
+  radial-gradient(800px 500px at 5% -10%, rgba(54,235,199,.16), transparent 60%),
+  radial-gradient(900px 600px at 50% 120%, rgba(27,25,107,.8), transparent 60%); }
+:root[data-acento="winity"] .o1 { background: rgba(54,235,199,.22); }
+:root[data-acento="winity"] .o2 { background: rgba(53,134,128,.30); }
+:root[data-acento="winity"] .o3 { background: rgba(27,25,107,.9); }
+:root[data-acento="winity"] .btn-pri { text-shadow: none; }
+
+/* =====================================================================
+   MODO CLARO
+   ===================================================================== */
+:root[data-acento="claro"] {
+  color-scheme: light;
+  --bg: #eef0f6; --s1: #ffffff; --s2: #ffffff; --s3: #f1f2f7;
+  --t1: #0d0d17; --t2: #3c3c4a; --t3: #767688;
+  --line: rgba(15,15,40,.08); --line2: rgba(15,15,40,.13);
+  --ac: #9d85f2; --ac2: #c4a4f5; --ac-rgb: 157,133,242; --ac-ink: #fff;
+  --vivo: #a996f3; --tim: #3fb5a8;
+  --card-a: rgba(255,255,255,.86); --card-b: rgba(255,255,255,.66);
+  --topo-a: rgba(255,255,255,.88); --topo-b: rgba(255,255,255,.7);
+  --gaveta-a: rgba(255,255,255,.96); --gaveta-b: rgba(246,247,251,.97);
+  --luz: rgba(157,133,242,.05); --fraco: rgba(15,15,40,.16); --fraco2: rgba(15,15,40,.06);
+  --sombra-graf: rgba(0,0,0,0); --sombra-graf-blur: 0; --sombra-graf-y: 0;
+}
+:root[data-acento="claro"] .fundo { background:
+  radial-gradient(900px 520px at 8% -12%, rgba(157,133,242,.12), transparent 60%),
+  radial-gradient(700px 420px at 105% 0%, rgba(63,181,168,.08), transparent 60%); }
+:root[data-acento="claro"] .orbe { opacity: .35; }
+:root[data-acento="claro"] .grao { opacity: .035; mix-blend-mode: multiply; }
+:root[data-acento="claro"] .card { box-shadow: inset 0 1px 0 #fff, 0 0 0 1px rgba(15,15,40,.06), 0 1px 2px rgba(15,15,40,.06), 0 14px 34px -14px rgba(40,30,90,.22); }
+:root[data-acento="claro"] .card::before { background: linear-gradient(155deg, #fff, rgba(255,255,255,.4) 30%, rgba(15,15,40,.04) 62%, rgba(var(--ac-rgb), .25)); }
+:root[data-acento="claro"] .numero, :root[data-acento="claro"] h1.font-light { background-image: linear-gradient(180deg, #0d0d17 35%, #55556a); filter: none; }
+:root[data-acento="claro"] .vidro { border-color: rgba(15,15,40,.08); background: linear-gradient(180deg, #ffffff, #f6f7fb); box-shadow: inset 0 1px 0 #fff, 0 6px 16px -10px rgba(40,30,90,.25); }
+:root[data-acento="claro"] .nav, :root[data-acento="claro"] .seg { background: rgba(15,15,40,.05); box-shadow: inset 0 1px 3px rgba(15,15,40,.12); }
+:root[data-acento="claro"] .nav button.on, :root[data-acento="claro"] .seg button.on, :root[data-acento="claro"] .btn-cla { background: #ffffff; box-shadow: 0 1px 2px rgba(15,15,40,.12), 0 4px 12px -4px rgba(40,30,90,.25); }
+:root[data-acento="claro"] .btn-fan { background: linear-gradient(180deg, #fff, #f3f4f8); color: var(--t1); box-shadow: inset 0 1px 0 #fff, 0 0 0 1px rgba(15,15,40,.1), 0 2px 6px -2px rgba(15,15,40,.18); }
+:root[data-acento="claro"] .campo { background: #fff; box-shadow: inset 0 1px 3px rgba(15,15,40,.1); }
+:root[data-acento="claro"] .chip, :root[data-acento="claro"] .pill { background: rgba(15,15,40,.04); box-shadow: none; border-color: rgba(15,15,40,.08); }
+:root[data-acento="claro"] .st-ok { color: #047857; } :root[data-acento="claro"] .st-warn { color: #b45309; }
+:root[data-acento="claro"] .st-err { color: #be123c; } :root[data-acento="claro"] .st-run { color: #6a55c9; }
+:root[data-acento="claro"] .text-emerald-300 { color: #047857; } :root[data-acento="claro"] .text-sky-300 { color: #0369a1; }
+:root[data-acento="claro"] .text-amber-300 { color: #b45309; } :root[data-acento="claro"] .text-rose-300 { color: #be123c; }
+:root[data-acento="claro"] .text-white, :root[data-acento="claro"] .group:hover .group-hover\:text-white, :root[data-acento="claro"] .hover\:text-white:hover { color: var(--t1); }
+:root[data-acento="claro"] .border-white\/10, :root[data-acento="claro"] .border-white\/15, :root[data-acento="claro"] .border-white\/\[\.06\], :root[data-acento="claro"] .border-white\/\[\.08\] { border-color: var(--line2); }
+:root[data-acento="claro"] .bg-white\/\[\.02\], :root[data-acento="claro"] .bg-white\/\[\.03\] { background-color: rgba(15,15,40,.03); }
+:root[data-acento="claro"] .hover\:bg-white\/10:hover { background-color: rgba(15,15,40,.06); }
+:root[data-acento="claro"] .bg-white\/20 { background-color: rgba(15,15,40,.2); }
+:root[data-acento="claro"] .troca { background: rgba(15,15,40,.15); box-shadow: inset 0 1px 3px rgba(15,15,40,.2); }
+:root[data-acento="claro"] .passos span, :root[data-acento="claro"] .barra-fila { background: rgba(15,15,40,.08); }
+:root[data-acento="claro"] .passos span.f { background: linear-gradient(90deg, var(--ac), var(--ac2), #fff 50%, var(--ac2), var(--ac)) 0 0 / 300% 100%; }
+:root[data-acento="claro"] .tabela tbody tr:hover { background: linear-gradient(90deg, rgba(var(--ac-rgb), .06), transparent 60%); }
+:root[data-acento="claro"] .tabela thead tr { background: rgba(15,15,40,.025); }
+:root[data-acento="claro"] .term { background: linear-gradient(180deg, #ffffff, #f7f8fb); box-shadow: 0 0 0 1px rgba(15,15,40,.08), 0 20px 50px -30px rgba(40,30,90,.3); }
+:root[data-acento="claro"] .term-l .text-\[\#e4e4e7\] { color: var(--t1); }
+:root[data-acento="claro"] .lv-OK { color: #047857; } :root[data-acento="claro"] .lv-INFO { color: #1d4ed8; }
+:root[data-acento="claro"] .lv-WARN { color: #b45309; } :root[data-acento="claro"] .lv-ERRO { color: #be123c; }
+:root[data-acento="claro"] .term-l span:nth-child(2) { text-shadow: none; }
+:root[data-acento="claro"] .drawer { box-shadow: -30px 0 80px -30px rgba(40,30,90,.35), 0 0 0 1px rgba(15,15,40,.08); }
+:root[data-acento="claro"] .veu { background: rgba(20,20,40,.25); }
+:root[data-acento="claro"] header.sticky { box-shadow: 0 1px 0 rgba(15,15,40,.06), 0 8px 24px -16px rgba(40,30,90,.3); }
+:root[data-acento="claro"] .spark-l { filter: none; }
+.seletor { background: rgba(16,16,20,.9); }
+:root[data-acento="claro"] .seletor { background: rgba(255,255,255,.92); box-shadow: 0 0 0 1px rgba(15,15,40,.08), 0 12px 30px -10px rgba(40,30,90,.3); }
+
+/* ---------- filtro estilo Excel (popup fixo no body) ---------- */
+.th-col { display: inline-flex; align-items: center; gap: 6px; }
+.th-rot { cursor: pointer; display: inline-flex; align-items: center; gap: 4px; transition: color .15s; }
+.th-rot:hover { color: var(--t1); }
+.th-rot .seta { font-size: 9px; color: var(--ac); }
+.funil { width: 22px; height: 22px; border-radius: 7px; display: inline-grid; place-items: center; color: var(--t3); border: 1px solid transparent; transition: all .15s; }
+.funil:hover { color: var(--t1); background: rgba(255,255,255,.06); border-color: var(--line2); }
+.funil.on { color: var(--ac-ink); background: linear-gradient(135deg, var(--ac), var(--ac2)); box-shadow: 0 0 14px -2px rgba(var(--ac-rgb), .7); }
+.filtro-pop { position: fixed; z-index: 80; width: 288px; display: flex; flex-direction: column; overflow: hidden; padding: 12px;
+  background: linear-gradient(180deg, var(--s2), var(--s1)); border: 1px solid var(--line2); border-radius: 18px; color: var(--t1);
+  font-size: 12.5px; text-transform: none; letter-spacing: normal; font-weight: 400;
+  box-shadow: 0 30px 70px -20px rgba(0,0,0,.75), 0 0 0 1px rgba(255,255,255,.03) inset, 0 0 40px -18px rgba(var(--ac-rgb), .5); }
+.filtro-pop .fp-op { width: 100%; text-align: left; padding: 7px 10px; border-radius: 10px; color: var(--t2); display: flex; align-items: center; gap: 8px; transition: background .12s, color .12s; }
+.filtro-pop .fp-op:hover, .filtro-pop .fp-v:hover { background: rgba(var(--ac-rgb), .1); color: var(--t1); }
+.filtro-pop .fp-op.on { color: var(--t1); background: rgba(var(--ac-rgb), .14); }
+.filtro-pop .fp-v { display: flex; align-items: center; gap: 8px; padding: 4px 8px; border-radius: 8px; cursor: pointer; color: var(--t2); }
+.filtro-pop .fp-v span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.filtro-pop input[type="checkbox"] { accent-color: var(--ac); width: 14px; height: 14px; flex: none; cursor: pointer; }
+.filtro-pop .fp-sep { border-top: 1px solid var(--line); }
+:root[data-acento="claro"] .filtro-pop { background: #ffffff; box-shadow: 0 24px 50px -20px rgba(40,30,90,.35), 0 0 0 1px rgba(15,15,40,.06); }
+:root[data-acento="claro"] .filtro-pop .fp-op:hover, :root[data-acento="claro"] .filtro-pop .fp-v:hover { background: rgba(var(--ac-rgb), .14); color: var(--t1); }
+:root[data-acento="claro"] .funil:hover { background: rgba(15,15,40,.06); }
+:root[data-acento="grafite"] .filtro-pop .fp-op:hover, :root[data-acento="grafite"] .filtro-pop .fp-v:hover { background: rgba(255,255,255,.08); }
+/* terminal: botão flutuante "ir para o fim" */
+.ir-fim { position: absolute; right: 18px; bottom: 16px; z-index: 5; }
+</style>
+
+<script>
+/*__MOCK__*/
+</script>
+
+<div class="fundo"></div><div class="orbes"><div class="orbe o1"></div><div class="orbe o2"></div><div class="orbe o3"></div></div><div class="grade"></div><div class="grao"></div>
+
+<div x-data="painel()" x-init="iniciar()" class="relative z-10 min-h-screen">
+
+  <!-- ===================== TOPO ===================== -->
+  <header class="sticky top-0 z-40 backdrop-blur-xl bg-[rgba(7,7,10,.72)] border-b border-white/[.06]">
+    <div class="w-full px-4 sm:px-6 lg:px-8 2xl:px-10 py-3 flex flex-wrap items-center gap-3">
+      <div class="flex items-center gap-3 mr-2">
+        <div class="w-10 h-10 rounded-2xl grid place-items-center p-1.5 border" style="background:radial-gradient(circle at 30% 25%, rgba(var(--ac-rgb),.32), rgba(var(--ac-rgb),.08) 70%), var(--card-a);border-color:rgba(var(--ac-rgb),.35);box-shadow:inset 0 1px 0 rgba(255,255,255,.18), 0 10px 28px -8px rgba(var(--ac-rgb),.65)"><img src="data:image/png;base64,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" alt="Vigia Winity" class="w-full h-full object-contain drop-shadow-[0_2px_8px_rgba(var(--ac-rgb),0.55)]"></div>
+        <div class="leading-tight">
+          <div class="font-semibold tracking-tight">Vigia Winity</div>
+          <div class="text-[11.5px] text-[var(--t3)]">Esteira RFI · Vivo &amp; TIM</div>
+        </div>
+      </div>
+
+      <nav class="nav order-3 lg:order-none w-full lg:w-auto">
+        <template x-for="a in abas" :key="a.id">
+          <button :class="aba === a.id ? 'on' : ''" @click="irPara(a.id)">
+            <i :data-lucide="a.icone" class="w-4 h-4"></i><span x-text="a.nome"></span>
+            <span x-show="a.id === 'terminal'" class="dot" :class="termPausado ? 'bg-amber-400' : 'bg-emerald-400'"></span>
+          </button>
+        </template>
+      </nav>
+
+      <div class="ml-auto flex items-center gap-2">
+        <span class="pill hidden md:inline-flex" id="pill-health" :title="'FLY ' + (health.status || 'OFFLINE') + (health.status_code ? ' · HTTP ' + health.status_code : '') + (health.latency_ms ? ' · ' + health.latency_ms + ' ms' : '') + (health.error ? ' · ' + health.error : '')">
+          <span class="dot" :class="health.status === 'ONLINE' ? 'bg-emerald-400' : (health.status === 'DEGRADED' ? 'bg-amber-400' : 'bg-rose-400')"></span>
+          FLY · VPN <b class="font-mono text-[var(--t1)]" x-text="health.status === 'ONLINE' ? health.latency_ms + 'ms' : (health.status === 'DEGRADED' ? 'DEGRADED' + (health.status_code ? ' ' + health.status_code : '') : 'OFF')"></b>
+        </span>
+        <button class="btn btn-fan" @click="alternarVigia()" :title="ativo ? 'Desligar o vigia' : 'Ligar o vigia'">
+          <span class="dot pulso" :class="ativo ? 'bg-emerald-400 text-emerald-400' : 'bg-rose-400 text-rose-400'"></span>
+          <span x-text="ativo ? 'Em execução' : 'Parado'"></span>
+        </button>
+        <button class="btn btn-pri" @click="ciclo()">
+          <i data-lucide="refresh-cw" class="w-4 h-4" :class="carregando ? 'animate-spin' : ''"></i><span class="hidden sm:inline">Ciclo agora</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="w-full px-4 sm:px-6 lg:px-8 2xl:px-10 py-6 pb-24">
+
+    <!-- ===================== VISÃO GERAL / HISTÓRICO ===================== -->
+    <section x-show="aba === 'visao'" class="space-y-5 entra">
+
+      <div class="flex flex-wrap items-end justify-between gap-4">
+        <div>
+          <div class="rotulo mb-2">Esteira contínua · servidor senjo</div>
+          <h1 class="text-3xl sm:text-4xl font-light tracking-tight">Visão geral da esteira</h1>
+          <p class="sub mt-1"><span class="dot bg-emerald-400 pulso text-emerald-400 mr-1.5"></span>Atualizado há <span class="font-mono text-[var(--t2)] inline-block min-w-[2ch]" x-text="segundos + 's'"></span> · próxima leitura em <span class="font-mono text-[var(--t2)]" x-text="Math.max(0, 30 - segundos) + 's'"></span> · n8n lê implantacao@ a cada <span x-text="config.intervalo_min || 2"></span> min</p>
+        </div>
+        <div class="seg">
+          <template x-for="p in [['tudo','Desde o início'],['30','30 dias'],['14','14 dias'],['7','7 dias']]" :key="p[0]">
+            <button :class="periodo === p[0] ? 'on' : ''" @click="periodo = p[0]; desenharGraficos()" x-text="p[1]"></button>
+          </template>
+        </div>
+      </div>
+
+      <!-- KPIs grandes -->
+      <div class="grid grid-cols-2 xl:grid-cols-4 gap-4">
+        <template x-for="(k, i) in kpis" :key="k.rotulo">
+          <div class="card px-5 py-4 relative overflow-hidden sobe" :style="'animation-delay:' + (i * 90) + 'ms'">
+            <div class="flex items-center justify-between">
+              <span class="rotulo" x-text="k.rotulo"></span>
+              <span class="w-7 h-7 rounded-full grid place-items-center border border-white/10 bg-white/[.03]"><i :data-lucide="k.icone" class="w-3.5 h-3.5 text-[var(--t2)]"></i></span>
+            </div>
+            <div class="flex items-end justify-between gap-3 mt-2">
+              <div class="numero text-[2.7rem]" data-num="kpi" x-effect="animarNumero($el, k.valor)">0</div>
+              <svg class="spark" viewBox="0 0 100 34" preserveAspectRatio="none" aria-hidden="true">
+                <defs><linearGradient :id="'sg' + i" x1="0" y1="0" x2="0" y2="1"><stop offset="0" :style="'stop-color:' + k.cor + ';stop-opacity:.35'"/><stop offset="1" :style="'stop-color:' + k.cor + ';stop-opacity:0'"/></linearGradient></defs>
+                <path :d="spark(k.serie, true)" :fill="'url(#sg' + i + ')'"/>
+                <path class="spark-l" :d="spark(k.serie)" fill="none" :style="'stroke:' + k.cor + ';color:' + k.cor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+              </svg>
+            </div>
+            <div class="flex flex-wrap items-center gap-2 mt-2 text-xs">
+              <span class="pill !py-0.5 !px-2" :style="'color:' + k.cor"><span class="dot" :style="'background:' + k.cor"></span><span x-text="k.tag"></span></span>
+              <span class="sub" x-text="k.nota"></span>
+            </div>
+            <div class="absolute -right-10 -bottom-12 w-40 h-40 rounded-full blur-3xl opacity-25" :style="'background:' + k.cor"></div>
+          </div>
+        </template>
+      </div>
+
+      <!-- Fluxo das filas + rosca -->
+      <div class="grid grid-cols-1 xl:grid-cols-3 gap-4">
+        <div class="card xl:col-span-2 pb-4 sobe" style="animation-delay:340ms">
+          <div class="card-h">
+            <div><div class="titulo"><i data-lucide="workflow" class="w-4 h-4"></i>Fluxo das filas</div><div class="sub mt-0.5">Pastas em cada etapa agora</div></div>
+            <span class="pill"><span class="dot bg-emerald-400 pulso text-emerald-400"></span>ao vivo</span>
+          </div>
+          <div class="grid grid-cols-2 md:grid-cols-4 gap-3 px-4 mt-4">
+            <template x-for="(f, i) in filas" :key="f.chave">
+              <div class="no">
+                <div class="fila-card rounded-2xl vidro p-3 h-full transition cursor-pointer hover:bg-white/[.04]" :data-fila="f.chave" role="button" tabindex="0"
+                     :class="filtroFila === f.chave ? 'ring-1 ring-[rgba(var(--ac-rgb),.7)]' : ''"
+                     :title="filtroFila === f.chave ? 'Mostrar todas as filas na tabela' : 'Filtrar a tabela pela fila ' + f.num + ' · ' + f.nome"
+                     @click="filtrarFila(f.chave)" @keydown.enter.prevent="filtrarFila(f.chave)">
+                  <div class="flex items-center gap-2">
+                    <span class="w-7 h-7 rounded-lg grid place-items-center text-[11px] font-mono font-semibold" :style="'background:' + f.cor + '22;color:' + f.cor" x-text="f.num"></span>
+                    <span class="text-[13px] font-medium" x-text="f.nome"></span>
+                  </div>
+                  <div class="flex items-baseline justify-between mt-2">
+                    <div class="numero text-3xl" data-num="fila" x-effect="animarNumero($el, (pastas[f.chave] || []).length)">0</div>
+                    <span class="font-mono text-[11px] text-[var(--t3)]" x-text="pctFila(f.chave) + '%'"></span>
+                  </div>
+                  <div class="barra-fila mt-2"><span :style="'width:' + pctFila(f.chave) + '%;background:' + f.cor + ';color:' + f.cor"></span></div>
+                  <div class="sub mt-2 truncate" x-text="f.desc"></div>
+                  <div class="flex flex-wrap gap-1 mt-2">
+                    <template x-for="p in (pastas[f.chave] || []).slice(0, 2)" :key="p.pasta_nome">
+                      <button type="button" class="chip chip-fila hover:border-[rgba(var(--ac-rgb),.7)]" :data-pasta="p.pasta_nome" :title="'Abrir a pasta ' + p.pasta_nome" @click.stop="abrirPasta(p.pasta_nome, f.chave)" x-text="siglaPasta(p.pasta_nome)"></button>
+                    </template>
+                    <button type="button" class="chip chip-fila" x-show="(pastas[f.chave] || []).length > 2" :title="'Ver as ' + (pastas[f.chave] || []).length + ' pastas da fila na tabela'" @click.stop="filtrarFila(f.chave, true)" x-text="'+' + ((pastas[f.chave] || []).length - 2)"></button>
+                  </div>
+                </div>
+                <div class="fluxo-linha hidden md:block" x-show="i < 3"></div>
+              </div>
+            </template>
+          </div>
+        </div>
+
+        <div class="card sobe" style="animation-delay:420ms">
+          <div class="card-h">
+            <div><div class="titulo"><i data-lucide="pie-chart" class="w-4 h-4"></i>Situação dos sites</div><div class="sub mt-0.5" x-text="historico.length + ' sites no histórico'"></div></div>
+          </div>
+          <div class="flex items-center gap-6 px-5 py-5">
+            <div class="relative w-40 h-40 flex-none">
+              <canvas id="graf-rosca"></canvas>
+              <div class="absolute inset-0 grid place-items-center pointer-events-none text-center">
+                <div><div class="numero text-4xl" data-num="pct" x-effect="animarNumero($el, pctConcluido, '%')">0%</div><div class="sub">concluídos</div></div>
+              </div>
+            </div>
+            <div class="space-y-3 flex-1">
+              <template x-for="s in situacoes" :key="s.nome">
+                <button class="w-full flex items-center justify-between text-sm group" @click="filtroSit = filtroSit === s.nome ? '' : s.nome; document.getElementById('tabela-sites').scrollIntoView({behavior:'smooth'})">
+                  <span class="flex items-center gap-2 text-[var(--t2)] group-hover:text-white"><span class="dot" :style="'background:' + s.cor"></span><span x-text="s.nome"></span></span>
+                  <span class="font-mono" x-text="s.qtd"></span>
+                </button>
+              </template>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Barras + atividade -->
+      <div class="grid grid-cols-1 xl:grid-cols-3 gap-4">
+        <div class="card xl:col-span-2 sobe" style="animation-delay:500ms">
+          <div class="card-h">
+            <div><div class="titulo"><i data-lucide="bar-chart-3" class="w-4 h-4"></i>Submissões <span class="text-[var(--t3)] font-normal" x-text="agrupamento"></span></div><div class="sub mt-0.5" x-text="periodo === 'tudo' ? 'Desde o início da esteira' : 'Últimos ' + periodo + ' dias'"></div></div>
+            <div class="flex items-center gap-3 text-xs text-[var(--t2)]">
+              <span class="flex items-center gap-1.5"><span class="dot" style="background:var(--vivo)"></span>Vivo <b class="font-mono" x-text="totalOp.VIVO"></b></span>
+              <span class="flex items-center gap-1.5"><span class="dot" style="background:var(--tim)"></span>TIM <b class="font-mono" x-text="totalOp.TIM"></b></span>
+            </div>
+          </div>
+          <div class="px-4 pb-4 pt-3 h-64"><canvas id="graf-barras"></canvas></div>
+        </div>
+
+        <div class="card flex flex-col sobe" style="animation-delay:580ms">
+          <div class="card-h">
+            <div><div class="titulo"><i data-lucide="activity" class="w-4 h-4"></i>Atividade</div><div class="sub mt-0.5">Últimos eventos do worker</div></div>
+            <button class="btn btn-fan !py-1.5 !px-3 !text-xs" @click="irPara('terminal')">Terminal</button>
+          </div>
+          <div class="px-5 py-4 space-y-3 flex-1 overflow-hidden">
+            <template x-for="l in logs.slice(-6).reverse()" :key="l.id">
+              <div class="flex gap-3 desliza">
+                <span class="w-8 h-8 rounded-xl grid place-items-center flex-none text-[10px] font-mono font-bold"
+                      :class="{'bg-emerald-400/10 text-emerald-300': l.nivel==='OK', 'bg-sky-400/10 text-sky-300': l.nivel==='INFO', 'bg-amber-400/10 text-amber-300': l.nivel==='WARN', 'bg-rose-400/10 text-rose-300': l.nivel==='ERRO'}"
+                      x-text="l.nivel"></span>
+                <div class="min-w-0">
+                  <div class="text-[13px] text-[var(--t1)] truncate" x-text="l.mensagem" :title="l.mensagem"></div>
+                  <div class="sub font-mono text-[11px]" x-text="l.timestamp + ' · ' + l.origem"></div>
+                </div>
+              </div>
+            </template>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tabela de sites -->
+      <div class="card sobe" style="animation-delay:660ms" id="tabela-sites">
+        <div class="card-h flex-wrap !pb-4 border-b border-white/[.06]">
+          <div><div class="titulo"><i data-lucide="table-2" class="w-4 h-4"></i>Histórico da esteira</div><div class="sub mt-0.5" x-text="filtrados.length + ' de ' + historico.length + ' sites · clique numa linha para abrir a pasta'"></div></div>
+          <div class="flex flex-wrap items-center gap-2 w-full md:w-auto">
+            <div class="relative flex-1 md:w-72">
+              <i data-lucide="search" class="w-4 h-4 absolute left-3.5 top-1/2 -translate-y-1/2 text-[var(--t3)]"></i>
+              <input class="campo !pl-10 !rounded-full !py-2" placeholder="Site, ID Winity, ID operadora, município…" x-model="busca">
+            </div>
+            <div class="seg">
+              <template x-for="o in [['','Todas'],['VIVO','Vivo'],['TIM','TIM']]" :key="o[0]">
+                <button :class="filtroOp === o[0] ? 'on' : ''" @click="filtroOp = o[0]" x-text="o[1]"></button>
+              </template>
+            </div>
+            <select class="campo !w-auto !rounded-full !py-2" x-model="filtroSit">
+              <option value="">Todas as situações</option>
+              <option>Concluído</option><option>Aguardando</option><option>Em andamento</option><option>Erro</option>
+            </select>
+            <button class="pill !py-1.5" id="pill-fila" x-show="filtroFila" x-cloak @click="filtroFila = ''" title="Tirar o filtro de fila"><span x-text="'Fila ' + nomeFila(filtroFila)"></span><span class="text-[var(--t3)]">✕</span></button>
+            <button class="btn btn-fan !py-2 !px-3.5 !text-xs" x-show="temFiltroAtivo()" x-cloak @click="limparTodosFiltros()"><i data-lucide="filter-x" class="w-3.5 h-3.5"></i>Limpar filtros</button>
+          </div>
+        </div>
+        <div class="overflow-x-auto rolagem">
+          <table class="tabela w-full min-w-[980px]">
+            <thead><tr>
+              <template x-for="c in colunas" :key="c.campo">
+                <th>
+                  <span class="th-col">
+                    <span class="th-rot" @click="ordenarPor(c.campo)" :title="ordem.campo === c.campo && ordem.dir !== (c.campo === 'data_hora' ? 'desc' : 'asc') ? 'Clique para voltar à ordem padrão' : 'Ordenar por ' + c.nome">
+                      <span x-text="c.rotulo"></span>
+                      <span class="seta" x-show="ordem.campo === c.campo" x-text="ordem.dir === 'asc' ? '▲' : '▼'"></span>
+                    </span>
+                    <button type="button" class="funil" :class="colunaTemFiltroAtivo(c.campo) || menuFiltroAberto === c.campo ? 'on' : ''" :title="'Filtrar ' + c.nome" @click.stop="abrirFiltroColuna(c.campo, $event)">
+                      <svg viewBox="0 0 24 24" class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h18l-7 8.5V19l-4 2v-8.5z"/></svg>
+                    </button>
+                  </span>
+                </th>
+              </template>
+              <th></th>
+            </tr></thead>
+            <tbody>
+              <template x-for="(item, i) in filtrados.slice(0, limite)" :key="item.id">
+                <tr class="linha" :class="siteSel && siteSel.id === item.id ? 'sel' : ''" @click="abrirSite(item)">
+                  <td class="font-mono text-[12px] text-[var(--t3)] whitespace-nowrap" x-text="item.data_hora"></td>
+                  <td><span class="op" :class="'op-' + item.operadora" x-text="item.operadora"></span></td>
+                  <td class="font-semibold whitespace-nowrap" x-text="item.site_id"></td>
+                  <td class="font-mono text-[12.5px] text-[var(--t2)]" x-text="item.id_winity"></td>
+                  <td class="text-[var(--t2)] whitespace-nowrap" x-text="item.municipio_uf || '-'"></td>
+                  <td>
+                    <div class="passos" :title="item.etapa_atual">
+                      <template x-for="n in 4" :key="n"><span :class="n <= passo(item) ? (item.situacao === 'Erro' && n === passo(item) ? 'e' : 'f') : ''"></span></template>
+                    </div>
+                    <div class="text-[11px] text-[var(--t3)] mt-1.5" x-text="etapaBase(item) || '-'"></div>
+                  </td>
+                  <td><span class="st" :class="classeSit(item.situacao)"><span class="dot" :style="'background:' + corSit(item.situacao)"></span><span x-text="item.situacao"></span></span></td>
+                  <td class="text-[12.5px] text-[var(--t3)] max-w-[340px] truncate" :title="item.detalhe_completo || item.ultimo_detalhe" x-text="item.ultimo_detalhe"></td>
+                  <td class="text-right"><i data-lucide="chevron-right" class="w-4 h-4 text-[var(--t3)] inline"></i></td>
+                </tr>
+              </template>
+            </tbody>
+          </table>
+        </div>
+        <div class="flex items-center justify-between px-5 py-3 border-t border-white/[.06]">
+          <span class="sub" id="rodape-tabela" x-text="'Mostrando ' + Math.min(limite, filtrados.length) + ' de ' + filtrados.length + (filtrados.length === 1 ? ' site' : ' sites') + (ordem.campo ? ' · ordenado por ' + nomeColuna(ordem.campo) : '')"></span>
+          <div class="flex items-center gap-2">
+            <button class="btn btn-fan !py-1.5 !text-xs" x-show="filtrados.length > limite" @click="limite += 20">Mostrar mais (+20)</button>
+            <button class="btn btn-fan !py-1.5 !text-xs" x-show="filtrados.length > limite" @click="limite = filtrados.length" x-text="'Mostrar todos (' + filtrados.length + ')'"></button>
+            <button class="btn btn-fan !py-1.5 !text-xs" x-show="filtrados.length <= limite && limite > LIMITE_PADRAO && filtrados.length > LIMITE_PADRAO" x-cloak @click="mostrarMenos()" x-text="'Mostrar menos (' + LIMITE_PADRAO + ')'"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== LOTE ===================== -->
+    <section x-show="aba === 'lote'" x-cloak class="entra">
+      <div class="mb-6">
+        <div class="rotulo mb-2">Sob demanda</div>
+        <h1 class="text-3xl sm:text-4xl font-light tracking-tight">Envio em lote</h1>
+        <p class="sub mt-1">Procura o e-mail de cada site na caixa, baixa os anexos, monta a pasta e segue até a etapa escolhida.</p>
+      </div>
+      <div class="grid grid-cols-1 xl:grid-cols-5 gap-4">
+        <div class="card xl:col-span-2 p-5 space-y-5">
+          <div>
+            <div class="rotulo mb-2">Operadora</div>
+            <div class="seg">
+              <button :class="lote.operadora === 'VIVO' ? 'on' : ''" @click="lote.operadora = 'VIVO'">Vivo</button>
+              <button :class="lote.operadora === 'TIM' ? 'on' : ''" @click="lote.operadora = 'TIM'">TIM</button>
+            </div>
+          </div>
+          <div>
+            <div class="rotulo mb-2">Até onde ir</div>
+            <div class="grid grid-cols-2 gap-2">
+              <template x-for="e in etapasLote" :key="e.id">
+                <button class="opcao" :class="lote.etapa === e.id ? 'on' : ''" @click="lote.etapa = e.id">
+                  <div class="flex items-center justify-between"><span class="font-mono text-[11px] text-[var(--t3)]" x-text="e.n"></span><i :data-lucide="e.icone" class="w-4 h-4 text-[var(--t2)]"></i></div>
+                  <div class="text-[13.5px] font-medium mt-2" x-text="e.nome"></div>
+                  <div class="text-[11.5px] text-[var(--t3)] mt-0.5" x-text="lote.operadora === 'VIVO' ? e.vivo : e.tim"></div>
+                </button>
+              </template>
+            </div>
+          </div>
+          <div>
+            <div class="flex items-center justify-between mb-2"><span class="rotulo">Sites</span><span class="sub" x-text="sitesLote.length + ' na lista'"></span></div>
+            <textarea class="campo font-mono !text-[12.5px] h-40 rolagem" x-model="lote.texto" placeholder="Um site por linha: ID Winity, ID operadora&#10;SPSPL168_COLLO1, SP4GU&#10;PAMJX004_A, PAMJ5"></textarea>
+            <div class="text-[12px] text-amber-300 mt-2" id="lote-sem-id" x-show="sitesLoteIncompletos.length" x-cloak x-text="'⚠ ' + sitesLoteIncompletos.length + ' linha(s) sem ID da operadora (' + sitesLoteIncompletos.map((s) => s.id_winity).join(', ') + '): o servidor devolve ERRO para elas'"></div>
+            <div class="sub mt-2">No servidor não existe modo interativo: o DocuSign do lote segue o “Modo DocuSign” das Configurações (<b class="text-[var(--t2)]" x-text="(modosDocu.find((m) => m.id === config.docu) || {}).nome || config.docu || '-'"></b>).</div>
+          </div>
+          <button class="btn btn-pri w-full !py-3" :disabled="!sitesLote.length || lote.rodando" @click="executarLote()">
+            <i data-lucide="play" class="w-4 h-4" x-show="!lote.rodando"></i><i data-lucide="loader-2" class="w-4 h-4 animate-spin" x-show="lote.rodando"></i>
+            <span x-text="lote.rodando ? 'Processando…' : 'Executar lote'"></span>
+          </button>
+        </div>
+
+        <div class="card xl:col-span-3 p-5">
+          <div class="flex items-center justify-between mb-4">
+            <div class="titulo"><i data-lucide="list-checks" class="w-4 h-4"></i>Resultado</div>
+            <div class="flex gap-2" x-show="lote.resultado">
+              <template x-for="(q, s) in contagemLote" :key="s"><span class="pill"><span class="dot" :style="'background:' + corLote(s)"></span><span x-text="s + ' · ' + q"></span></span></template>
+            </div>
+          </div>
+          <div x-show="!lote.resultado" class="grid place-items-center text-center py-16 border border-dashed border-white/10 rounded-2xl">
+            <div><i data-lucide="inbox" class="w-8 h-8 mx-auto text-[var(--t3)]"></i><div class="mt-3 text-sm text-[var(--t2)]">Nenhum lote executado ainda</div><div class="sub mt-1">Use “Só procurar” para ver o que seria encontrado sem gravar nada.</div></div>
+          </div>
+          <div class="space-y-3" x-show="lote.resultado" id="lote-resultado">
+            <div class="rounded-2xl vidro p-4 text-[12.5px] space-y-1.5" x-show="lote.resultado">
+              <div class="text-[var(--t2)]" id="lote-resumo" x-text="'Lote ' + (lote.resultado?.operadora || '') + ' · etapa ' + (lote.resultado?.etapa || '') + ' · ' + (lote.resultado?.total ?? (lote.resultado?.resultados || []).length) + ' site(s)'"></div>
+              <div class="text-[var(--t2)]" id="lote-segundo-plano" x-show="(lote.resultado?.em_segundo_plano || []).length" x-text="'⏳ Em segundo plano (' + ((lote.resultado?.em_segundo_plano || []).length) + '): ' + (lote.resultado?.em_segundo_plano || []).join(', ') + ' — acompanhe no Terminal'"></div>
+              <div class="text-[var(--t3)]" id="lote-observacao" x-show="lote.resultado?.observacao" x-text="'ℹ ' + (lote.resultado?.observacao || '')"></div>
+            </div>
+            <template x-for="(r, ri) in (lote.resultado ? lote.resultado.resultados : [])" :key="ri + '::' + r.id_winity">
+              <div class="rounded-2xl vidro p-4 entra lote-item">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <div class="flex items-center gap-3"><span class="op" :class="'op-' + (r.operadora || lote.resultado.operadora)" x-text="r.operadora || lote.resultado.operadora"></span><span class="font-semibold" x-text="r.id_operadora || '(sem ID)'"></span><span class="font-mono text-xs text-[var(--t3)]" x-text="r.id_winity"></span></div>
+                  <span class="st" :class="classeLote(r.status)"><span class="dot" :style="'background:' + corLote(r.status)"></span><span x-text="r.status"></span></span>
+                </div>
+                <div class="text-[12.5px] text-[var(--t2)] mt-2 truncate" x-show="r.email" :title="r.email" x-text="'✉ ' + r.email"></div>
+                <div class="flex flex-wrap gap-x-4 gap-y-1 mt-2 text-[12px] text-[var(--t3)]">
+                  <span x-show="r.pasta" class="lote-pasta"><span>📁 </span><span class="font-mono" x-text="r.pasta"></span></span>
+                  <span x-show="r.etapa" class="lote-etapa" x-text="'fila ' + r.etapa"></span>
+                  <span x-show="r.ndd" class="lote-ndd" x-text="'NDD: ' + r.ndd"></span>
+                </div>
+                <div class="flex flex-wrap gap-1.5 mt-2"><template x-for="(a, ai) in (r.anexos_salvos || [])" :key="ai"><span class="chip" x-text="a"></span></template></div>
+                <template x-for="(a, ai) in (r.avisos || [])" :key="ai"><div class="text-[12px] text-amber-300 mt-2" x-text="'⚠ ' + a"></div></template>
+              </div>
+            </template>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== MOVER PASTAS (STAGE) ===================== -->
+    <section x-show="aba === 'mover'" x-cloak class="entra">
+      <div class="mb-6">
+        <div class="rotulo mb-2">Gestão manual de filas</div>
+        <h1 class="text-3xl sm:text-4xl font-light tracking-tight">Mover pastas de stage</h1>
+        <p class="sub mt-1">Transfira uma pasta entre 01_Entrada, 02_Pendencias, 03_Pronto_para_Envio e 04_Concluidos com descrição registrada.</p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-start">
+        <div class="lg:col-span-7 card p-6">
+          <div class="flex flex-wrap items-center gap-2 mb-4">
+            <div class="relative flex-1 min-w-[200px]">
+              <i data-lucide="search" class="w-4 h-4 text-[var(--t3)] absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+              <input class="campo !pl-10" placeholder="Filtrar por site, ID Winity ou pasta…" x-model="mover.busca">
+            </div>
+            <select class="campo !w-auto min-w-[170px]" x-model="mover.filtroEtapa">
+              <option value="">Todos os stages</option>
+              <option value="01_Entrada">01 · Entrada</option>
+              <option value="02_Pendencias">02 · Pendências</option>
+              <option value="03_Pronto_para_Envio">03 · Pronto Envio</option>
+              <option value="04_Concluidos">04 · Concluídos</option>
+            </select>
+          </div>
+
+          <div class="max-h-[480px] overflow-y-auto space-y-2 pr-1">
+            <template x-for="item in pastasMover" :key="item.id">
+              <button type="button"
+                      class="w-full text-left rounded-xl p-3.5 border transition flex items-center justify-between gap-3"
+                      :class="mover.pastaSel === item.pasta_nome ? 'border-[var(--ac)] bg-white/[.08]' : 'border-white/10 bg-white/[.02] hover:bg-white/[.05]'"
+                      @click="selecionarPastaMover(item)">
+                <div class="min-w-0">
+                  <div class="flex items-center gap-2 flex-wrap">
+                    <span class="op" :class="'op-' + item.operadora" x-text="item.operadora"></span>
+                    <span class="font-medium text-sm text-[var(--t1)]" x-text="item.site_id"></span>
+                    <span class="font-mono text-xs text-[var(--t3)]" x-text="item.pasta_nome"></span>
+                  </div>
+                  <div class="text-xs text-[var(--t3)] truncate mt-1" x-text="item.ultimo_detalhe || '-'"></div>
+                </div>
+                <span class="chip shrink-0" x-text="item.etapa_atual"></span>
+              </button>
+            </template>
+            <div x-show="!pastasMover.length" class="text-center py-8 text-sm text-[var(--t3)]">Nenhuma pasta encontrada com esse filtro.</div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 card p-6 space-y-4">
+          <div class="rotulo">Destino e descrição</div>
+          <div class="rounded-xl vidro p-3.5">
+            <div class="text-[11px] uppercase tracking-wider text-[var(--t3)]">Pasta selecionada</div>
+            <div class="font-mono text-sm text-[var(--t1)] mt-1 break-all" x-text="mover.pastaSel || 'Selecione uma pasta na lista ao lado'"></div>
+          </div>
+
+          <div>
+            <div class="text-xs text-[var(--t2)] mb-2">Stage de destino</div>
+            <div class="grid grid-cols-2 gap-2">
+              <template x-for="st in [{id:'01_Entrada',nome:'01 · Entrada'},{id:'02_Pendencias',nome:'02 · Pendências'},{id:'03_Pronto_para_Envio',nome:'03 · Pronto Envio'},{id:'04_Concluidos',nome:'04 · Concluídos'}]" :key="st.id">
+                <button type="button" class="btn justify-center !py-2.5 !text-xs"
+                        :class="mover.destino === st.id ? 'btn-pri' : 'btn-fan'"
+                        @click="mover.destino = st.id" x-text="st.nome"></button>
+              </template>
+            </div>
+          </div>
+
+          <div>
+            <label class="text-xs text-[var(--t2)] block mb-1.5">Descrição (aparece em Último detalhe)</label>
+            <input class="campo" placeholder="Ex.: Já enviado ao DocuSign" x-model="mover.descricao">
+            <div class="flex flex-wrap gap-1.5 mt-2">
+              <button type="button" class="chip hover:bg-white/10" @click="mover.descricao = 'Já enviado ao DocuSign'">Já enviado ao DocuSign</button>
+              <button type="button" class="chip hover:bg-white/10" @click="mover.descricao = 'Resolvido manualmente'">Resolvido manualmente</button>
+              <button type="button" class="chip hover:bg-white/10" @click="mover.descricao = 'Reenviado para conferência'">Reenviado para conferência</button>
+            </div>
+          </div>
+
+          <label class="flex items-center gap-2.5 text-xs text-[var(--t2)] cursor-pointer select-none">
+            <input type="checkbox" class="rounded accent-violet-500" x-model="mover.limparBloqueios">
+            <span>Limpar marcadores de bloqueio ao mover</span>
+          </label>
+
+          <button type="button" class="btn btn-pri w-full justify-center !py-3"
+                  :disabled="!mover.pastaSel || mover.movendo"
+                  @click="moverPastaManual()">
+            <i data-lucide="folder-symlink" class="w-4 h-4"></i>
+            <span x-text="mover.movendo ? 'Movendo pasta…' : 'Mover pasta de stage'"></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONFIGURAÇÕES ===================== -->
+    <section x-show="aba === 'config'" x-cloak class="entra">
+      <div class="flex flex-wrap items-end justify-between gap-4 mb-6">
+        <div>
+          <div class="rotulo mb-2">Parâmetros do worker</div>
+          <h1 class="text-3xl sm:text-4xl font-light tracking-tight">Configurações do vigia</h1>
+          <p class="sub mt-1">Valem a partir do próximo ciclo do n8n.</p>
+        </div>
+        <button class="btn btn-pri" @click="salvarConfig()"><i data-lucide="save" class="w-4 h-4"></i>Salvar alterações</button>
+      </div>
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+        <div class="card p-5">
+          <div class="titulo mb-1"><i data-lucide="git-branch" class="w-4 h-4"></i>Perfil da esteira</div>
+          <div class="sub mb-4">O que o vigia processa a cada ciclo</div>
+          <div class="grid gap-2">
+            <template x-for="p in perfis" :key="p.id">
+              <button class="opcao flex items-center gap-3" :class="config.perfil === p.id ? 'on' : ''" @click="config.perfil = p.id">
+                <span class="w-4 h-4 rounded-full border-2 grid place-items-center flex-none" :style="config.perfil === p.id ? 'border-color:var(--ac)' : 'border-color:rgba(255,255,255,.25)'"><span class="w-1.5 h-1.5 rounded-full" :style="config.perfil === p.id ? 'background:var(--ac)' : ''"></span></span>
+                <span><span class="block text-[13.5px] font-medium" x-text="p.nome"></span><span class="block text-[12px] text-[var(--t3)]" x-text="p.desc"></span></span>
+              </button>
+            </template>
+          </div>
+          <div class="text-[12px] text-amber-300 mt-3" x-show="config.perfil && !perfis.some((p) => p.id === config.perfil)" x-text="'⚠ Perfil atual no servidor: ' + config.perfil + ' (não reconhecido pelo painel) — escolha um acima e salve.'"></div>
+        </div>
+        <div class="card p-5 space-y-5">
+          <div>
+            <div class="titulo mb-1"><i data-lucide="pen-tool" class="w-4 h-4"></i>Modo DocuSign</div>
+            <div class="sub mb-3">Envio direto ou só rascunho para conferência</div>
+            <div class="seg"><template x-for="m in modosDocu" :key="m.id"><button :class="config.docu === m.id ? 'on' : ''" @click="config.docu = m.id" :title="m.desc" x-text="m.nome"></button></template></div>
+            <div class="sub mt-2" x-text="(modosDocu.find((m) => m.id === config.docu) || {}).desc || ''"></div>
+            <div class="text-[12px] text-amber-300 mt-2" x-show="config.docu && !modosDocu.some((m) => m.id === config.docu)" x-text="'⚠ Modo atual no servidor: ' + config.docu + ' — escolha um acima e salve.'"></div>
+          </div>
+          <div>
+            <div class="titulo mb-1"><i data-lucide="file-spreadsheet" class="w-4 h-4"></i>NDD Forge (TIM)</div>
+            <div class="sub mb-3" x-text="['vivo_tim_ndd', 'tim'].includes(config.perfil) ? 'Como a NDD gerada é liberada' : 'Sem efeito no perfil atual: o NDD Forge só roda em “Esteira completa” e “Só TIM”'"></div>
+            <div class="seg"><template x-for="m in [['manual','Manual'],['conferencia','Conferência'],['autonomo','Autônomo']]" :key="m[0]"><button :class="config.ndd === m[0] ? 'on' : ''" @click="config.ndd = m[0]" x-text="m[1]"></button></template></div>
+          </div>
+          <div class="flex items-center justify-between gap-4 pt-1">
+            <div><div class="titulo"><i data-lucide="shield-check" class="w-4 h-4"></i>Esperar Elaborar Kit (Vivo)</div><div class="sub mt-0.5">DocuSign Vivo só sai quando o FLY chegar em Elaborar Kit</div></div>
+            <button class="troca" :class="config.elaborar_kit ? 'on' : ''" @click="config.elaborar_kit = !config.elaborar_kit"></button>
+          </div>
+        </div>
+        <div class="card p-5">
+          <div class="titulo mb-4"><i data-lucide="timer" class="w-4 h-4"></i>Leitura da caixa</div>
+          <div class="grid grid-cols-2 gap-4">
+            <label class="block"><span class="rotulo">Intervalo (min)</span><input type="number" min="1" class="campo mt-2" x-model.number="config.intervalo_min"></label>
+            <label class="block"><span class="rotulo">Horas retroativas</span><input type="number" min="1" class="campo mt-2" x-model.number="config.horas_retroativas"></label>
+          </div>
+          <div class="mt-4"><span class="rotulo">Caixa</span>
+            <select class="campo mt-2" id="cfg-caixa" x-model="config.caixa">
+              <template x-for="c in caixasOpcoes" :key="c.id"><option :value="c.id" x-text="c.nome" :selected="config.caixa === c.id"></option></template>
+            </select>
+            <div class="sub mt-2">A leitura é feita pelo n8n (Graph); este valor fica gravado na configuração do worker.</div>
+          </div>
+        </div>
+        <div class="card p-5">
+          <div class="titulo mb-4"><i data-lucide="server" class="w-4 h-4"></i>Infraestrutura</div>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+            <template x-for="s in servicos" :key="s.nome">
+              <div class="rounded-2xl vidro p-4">
+                <div class="flex items-center gap-2"><span class="dot bg-emerald-400"></span><span class="text-[13px] font-medium" x-text="s.nome"></span></div>
+                <div class="font-mono text-[11.5px] text-[var(--t3)] mt-2" x-text="s.det"></div>
+              </div>
+            </template>
+          </div>
+        </div>
+        <!-- Credenciais do Portal FLY (Vivo) -->
+        <div class="card p-5 lg:col-span-2" id="card-fly-credenciais">
+          <div class="flex flex-wrap items-center justify-between gap-3 mb-2">
+            <div>
+              <div class="titulo flex items-center gap-2">
+                <i data-lucide="key-round" class="w-4 h-4 text-[var(--ac)]"></i>
+                <span>Credenciais do Portal FLY (Vivo)</span>
+              </div>
+              <div class="sub mt-0.5">Acesso ao Keycloak SSO da Vivo · Atualize aqui quando a senha expirar</div>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="tag" :class="flyCreds.fonte === 'arquivo' ? 'tag-concluido' : (flyCreds.fonte === 'env' ? 'tag-andamento' : 'tag-erro')">
+                <i data-lucide="database" class="w-3 h-3 mr-1"></i>
+                <span x-text="flyCreds.fonte === 'arquivo' ? 'Fonte: Arquivo (/data/db)' : (flyCreds.fonte === 'env' ? 'Fonte: Ambiente (.env)' : 'Não configurado')"></span>
+              </span>
+              <template x-if="flyCreds.atualizado_em">
+                <span class="text-[11.5px] text-[var(--t3)] font-mono" x-text="'Atualizado: ' + flyCreds.atualizado_em"></span>
+              </template>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-4">
+            <div>
+              <label class="block">
+                <span class="rotulo">Usuário / Matrícula</span>
+                <div class="relative mt-2">
+                  <input type="text" id="cfg-fly-user" class="campo pr-10 font-mono text-[13px]" placeholder="Ex: 81034935" x-model="flyCreds.usuario" autocomplete="username">
+                  <i data-lucide="user" class="w-4 h-4 absolute right-3 top-1/2 -translate-y-1/2 text-[var(--t3)] pointer-events-none"></i>
+                </div>
+              </label>
+              <div class="sub mt-1.5 text-[11.5px]">Identificador corporativo de acesso ao SSO da Vivo.</div>
+            </div>
+
+            <div>
+              <label class="block">
+                <span class="rotulo">Nova Senha</span>
+                <div class="relative mt-2">
+                  <input :type="flyCreds.mostrarSenha ? 'text' : 'password'" id="cfg-fly-pass" class="campo pr-10 font-mono text-[13px]" :placeholder="flyCreds.senha_configurada ? '●●●●●●●● (em branco mantém atual)' : 'Digite a senha do FLY'" x-model="flyCreds.senha" autocomplete="new-password">
+                  <button type="button" class="absolute right-3 top-1/2 -translate-y-1/2 text-[var(--t3)] hover:text-white transition" @click="flyCreds.mostrarSenha = !flyCreds.mostrarSenha" :title="flyCreds.mostrarSenha ? 'Ocultar senha' : 'Ver senha'">
+                    <i :data-lucide="flyCreds.mostrarSenha ? 'eye-off' : 'eye'" class="w-4 h-4"></i>
+                  </button>
+                </div>
+              </label>
+              <div class="sub mt-1.5 text-[11.5px]">A senha é salva com segurança no servidor e nunca é exposta na tela.</div>
+            </div>
+          </div>
+
+          <!-- Mensagem de status do teste ou salvamento -->
+          <div class="mt-4 p-3 rounded-xl border text-[12.5px] flex items-start gap-2.5" x-show="flyCreds.mensagemTeste" :class="flyCreds.statusTeste === 'sucesso' ? 'bg-emerald-950/40 border-emerald-500/30 text-emerald-300' : 'bg-rose-950/40 border-rose-500/30 text-rose-300'" x-cloak>
+            <i :data-lucide="flyCreds.statusTeste === 'sucesso' ? 'check-circle-2' : 'alert-triangle'" class="w-4 h-4 flex-none mt-0.5"></i>
+            <div class="flex-1 leading-relaxed" x-text="flyCreds.mensagemTeste"></div>
+            <button class="text-[var(--t3)] hover:text-white" @click="flyCreds.mensagemTeste = ''"><i data-lucide="x" class="w-3.5 h-3.5"></i></button>
+          </div>
+
+          <!-- Botões de Ação -->
+          <div class="flex flex-wrap items-center justify-end gap-3 mt-4 pt-3 border-t border-[var(--borda)]">
+            <button class="btn btn-sec" id="btn-testar-fly" @click="testarCredenciaisFly()" :disabled="flyCreds.testando || flyCreds.salvando">
+              <span class="girar w-4 h-4 mr-1.5" x-show="flyCreds.testando" x-cloak></span>
+              <i data-lucide="shield-check" class="w-4 h-4" x-show="!flyCreds.testando"></i>
+              <span x-text="flyCreds.testando ? 'Testando no SSO...' : 'Testar Login'"></span>
+            </button>
+            <button class="btn btn-pri" id="btn-salvar-fly" @click="salvarCredenciaisFly()" :disabled="flyCreds.testando || flyCreds.salvando">
+              <span class="girar w-4 h-4 mr-1.5" x-show="flyCreds.salvando" x-cloak></span>
+              <i data-lucide="save" class="w-4 h-4" x-show="!flyCreds.salvando"></i>
+              <span x-text="flyCreds.salvando ? 'Salvando...' : 'Salvar Credenciais'"></span>
+            </button>
+          </div>
+        </div>
+        <div class="card p-5 lg:col-span-2">
+          <div class="titulo mb-1"><i data-lucide="palette" class="w-4 h-4"></i>Aparência</div>
+          <div class="sub mb-4">Tema do painel · a escolha fica salva neste navegador</div>
+          <div class="grid grid-cols-2 sm:grid-cols-3 xl:grid-cols-5 gap-3">
+            <template x-for="t in temas" :key="t.id">
+              <button class="opcao !p-3" :class="acento === t.id ? 'on' : ''" @click="trocarAcento(t.id)">
+                <div class="h-16 rounded-xl relative overflow-hidden" :style="'background:' + t.fundo + ';box-shadow:inset 0 0 0 1px rgba(127,127,150,.25)'">
+                  <span class="absolute left-2.5 top-2.5 w-10 h-2 rounded-full" :style="'background:' + t.ac"></span>
+                  <span class="absolute left-2.5 top-6 w-16 h-1.5 rounded-full opacity-40" :style="'background:' + t.texto"></span>
+                  <span class="absolute left-2.5 top-9 w-11 h-1.5 rounded-full opacity-25" :style="'background:' + t.texto"></span>
+                  <span class="absolute right-2.5 bottom-2.5 w-7 h-7 rounded-full" :style="'background:' + t.ac"></span>
+                </div>
+                <div class="flex items-center justify-between mt-2.5">
+                  <span class="text-[13px] font-medium" x-text="t.nome"></span>
+                  <span class="w-4 h-4 rounded-full grid place-items-center" :style="acento === t.id ? 'background:var(--ac);color:var(--ac-ink)' : 'box-shadow:inset 0 0 0 1.5px var(--line2)'"><svg x-show="acento === t.id" viewBox="0 0 24 24" class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5L20 7"/></svg></span>
+                </div>
+                <div class="text-[11.5px] text-[var(--t3)] mt-0.5" x-text="t.desc"></div>
+              </button>
+            </template>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONSULTA FLY ===================== -->
+    <section x-show="aba === 'fly'" x-cloak class="entra">
+      <div class="max-w-3xl mx-auto text-center pt-6">
+        <div class="rotulo mb-2">Leitura direta no portal (só consulta)</div>
+        <h1 class="text-3xl sm:text-5xl font-light tracking-tight">Onde está o site no FLY?</h1>
+        <form class="mt-8 flex flex-col sm:flex-row gap-2 p-2 rounded-[22px] border border-white/10 bg-white/[.03]" @submit.prevent="consultarFly()">
+          <div class="relative flex-1">
+            <i data-lucide="search" class="w-5 h-5 absolute left-4 top-1/2 -translate-y-1/2 text-[var(--t3)]"></i>
+            <input class="w-full bg-transparent outline-none pl-12 pr-4 py-3 text-lg placeholder:text-[var(--t3)]" placeholder="Sigla Vivo, ex.: BAMPE" x-model="fly.site">
+          </div>
+          <input class="sm:w-44 bg-white/[.03] border border-white/10 rounded-2xl outline-none px-4 py-3 text-sm placeholder:text-[var(--t3)]" placeholder="ID detentora (opcional)" x-model="fly.det">
+          <button class="btn btn-pri !rounded-2xl !px-6" :disabled="!fly.site || fly.carregando"><span x-text="fly.carregando ? 'Consultando…' : 'Consultar'"></span></button>
+        </form>
+        <div class="flex justify-center gap-2 mt-3 flex-wrap"><template x-for="s in ['BAMPE','SP4GU','MTW73','MALBA']" :key="s"><button class="chip hover:text-white" @click="fly.site = s; consultarFly()" x-text="s"></button></template></div>
+      </div>
+
+      <!-- erro da consulta (HTTP 500 do worker / sem conexão) -->
+      <div class="card p-6 mt-8 entra border border-rose-400/30" id="fly-erro" x-show="fly.erro" x-cloak>
+        <div class="flex items-center gap-3"><span class="st st-err"><span class="dot" style="background:#fb7185"></span>Falha na consulta</span><span class="font-mono text-sm" x-text="fly.consultado"></span></div>
+        <div class="sub mt-3" x-text="fly.erro"></div>
+      </div>
+
+      <!-- processo não localizado no FLY (encontrado: false) -->
+      <div class="card p-6 mt-8 entra" id="fly-nao-encontrado" x-show="fly.r && fly.r.encontrado === false" x-cloak>
+        <div class="flex flex-wrap items-start justify-between gap-4">
+          <div>
+            <div class="rotulo">Site</div>
+            <div class="text-4xl font-light tracking-tight mt-1" x-text="fly.r?.site_id || fly.consultado"></div>
+            <div class="sub mt-1" x-text="fly.r?.mensagem || 'Processo não localizado no FLY'"></div>
+          </div>
+          <div class="text-right">
+            <span class="st st-err !text-[13px] !py-1.5 !px-3"><span class="dot" style="background:#fb7185"></span><span x-text="fly.r?.estagio || 'NÃO ENCONTRADO'"></span></span>
+            <div class="sub mt-2" x-show="fly.r?.acao" x-text="'Ação: ' + fly.r?.acao"></div>
+          </div>
+        </div>
+        <div class="sub mt-4">Confira a sigla Vivo e, se houver mais de um processo, informe o ID detentora (Winity).</div>
+      </div>
+
+      <div class="card p-6 mt-8 entra" id="fly-resultado" x-show="fly.r && fly.r.encontrado !== false" x-cloak>
+        <div class="flex flex-wrap items-start justify-between gap-4">
+          <div>
+            <div class="rotulo">Site</div>
+            <div class="text-4xl font-light tracking-tight mt-1" x-text="fly.r?.sigla_encontrada || fly.r?.site_id || fly.consultado"></div>
+            <div class="sub mt-1 font-mono" x-text="[fly.r?.workflow, fly.r?.status_processo].filter(Boolean).join(' · ') || '-'"></div>
+            <div class="mt-3 text-sm" id="fly-estagio"><span class="rotulo mr-2">Estágio atual</span><b x-text="fly.r?.estagio || '-'"></b><span class="text-[12px] text-amber-300 ml-2" x-show="fly.r?.estagio && idxFly < 0">(fora da régua padrão)</span></div>
+            <div class="mt-1 text-sm" id="fly-acao" x-show="fly.r?.acao_recomendada"><span class="rotulo mr-2">Ação do vigia</span><b class="font-mono" x-text="fly.r?.acao_recomendada"></b></div>
+          </div>
+          <div class="text-right">
+            <span class="st !text-[13px] !py-1.5 !px-3" :class="fly.r?.pronto_docusign ? 'st-ok' : 'st-warn'"><span class="dot" :style="'background:' + (fly.r?.pronto_docusign ? 'var(--ok)' : 'var(--warn)')"></span><span x-text="fly.r?.pronto_docusign ? 'Liberado para DocuSign' : 'DocuSign aguardando'"></span></span>
+            <div class="sub mt-2 max-w-xs" x-text="fly.r?.detalhe"></div>
+          </div>
+        </div>
+        <div class="mt-8 overflow-x-auto rolagem pb-2">
+          <div class="flex gap-1 min-w-[1100px]">
+            <template x-for="(e, i) in estagiosFly" :key="e">
+              <div class="estagio">
+                <div class="h-1.5 rounded-full" :style="'background:' + corEstagio(i)"></div>
+                <div class="mt-3 flex items-center gap-1.5">
+                  <span class="w-5 h-5 rounded-full grid place-items-center text-[10px] font-mono flex-none"
+                        :style="i === idxFly ? 'background:var(--ac);color:var(--ac-ink);box-shadow:0 0 0 4px rgba(var(--ac-rgb),.2)' : (i < idxFly ? 'background:var(--fraco);color:var(--t1)' : 'border:1px solid var(--line2);color:var(--t3)')" x-text="i + 1"></span>
+                </div>
+                <div class="text-[11.5px] mt-2 leading-snug pr-2" :class="i === idxFly ? 'text-white font-semibold' : 'text-[var(--t3)]'" x-text="e"></div>
+              </div>
+            </template>
+          </div>
+          <div class="flex gap-4 mt-5 text-[11.5px] text-[var(--t3)] flex-wrap">
+            <span class="flex items-center gap-1.5"><span class="dot bg-white/20"></span>1–5 sem frente (pasta fica em 01)</span>
+            <span class="flex items-center gap-1.5"><span class="dot" style="background:var(--ac)"></span>6 Liberar RFI: o vigia lança</span>
+            <span class="flex items-center gap-1.5"><span class="dot bg-emerald-400"></span>7+ já lançado · DocuSign a partir de Elaborar Kit</span>
+          </div>
+        </div>
+        <div class="mt-6 flex items-center gap-3 rounded-2xl vidro p-4" x-show="fly.r?.tem_rfi_anexado">
+          <span class="w-10 h-10 rounded-xl grid place-items-center bg-rose-400/10 text-rose-300"><i data-lucide="file-text" class="w-5 h-5"></i></span>
+          <div class="flex-1"><div class="text-sm font-medium" x-text="fly.r?.nome_rfi"></div><div class="sub">RFI anexado no FLY</div></div>
+          <span class="st st-ok"><span class="dot" style="background:var(--ok)"></span>anexado</span>
+        </div>
+        <div class="mt-6 flex items-center gap-3 rounded-2xl vidro p-4" id="fly-sem-rfi" x-show="fly.r && !fly.r.tem_rfi_anexado">
+          <span class="w-10 h-10 rounded-xl grid place-items-center bg-amber-400/10 text-amber-300"><i data-lucide="file-x" class="w-5 h-5"></i></span>
+          <div class="flex-1"><div class="text-sm font-medium">Nenhum RFI oficial anexado no processo</div><div class="sub">O DocuSign Vivo só sai com o RFI do FLY na pasta</div></div>
+          <span class="st st-warn"><span class="dot" style="background:var(--warn)"></span>sem RFI</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TERMINAL ===================== -->
+    <section x-show="aba === 'terminal'" x-cloak class="entra">
+      <div class="flex flex-wrap items-end justify-between gap-4 mb-5">
+        <div>
+          <div class="rotulo mb-2">worker-fly · :8005</div>
+          <h1 class="text-3xl sm:text-4xl font-light tracking-tight">Terminal do servidor</h1>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <div class="seg"><template x-for="o in [['','Tudo'],['VIVO','Vivo'],['TIM','TIM']]" :key="o[0]"><button :class="termOp === o[0] ? 'on' : ''" @click="termOp = o[0]" x-text="o[1]"></button></template></div>
+          <div class="seg"><template x-for="n in ['', 'OK', 'INFO', 'WARN', 'ERRO']" :key="n"><button :class="termNivel === n ? 'on' : ''" @click="termNivel = n" x-text="n || 'Todos'"></button></template></div>
+          <button class="btn btn-pri" :disabled="varrendoManual" @click="checarFilasAgora()">
+            <svg x-show="!varrendoManual" viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+            <svg x-show="varrendoManual" x-cloak viewBox="0 0 24 24" class="w-4 h-4 animate-spin" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12a9 9 0 1 1-6.2-8.56"/></svg>
+            <span x-text="varrendoManual ? 'Checando…' : 'Checar filas agora'"></span>
+          </button>
+          <button class="btn btn-fan" @click="alternarPausa()">
+            <svg x-show="!termPausado" viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 5v14M15 5v14"/></svg>
+            <svg x-show="termPausado" x-cloak viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M7 4l13 8-13 8z"/></svg>
+            <span x-text="termPausado ? 'Retomar (' + pendentes.length + ')' : 'Pausar'"></span>
+          </button>
+          <button class="btn btn-fan" :title="autoScroll ? 'Rolagem automática ligada' : 'Rolagem automática desligada'" @click="autoScroll = !autoScroll; if (autoScroll) rolarTerminal(true)">
+            <svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+            <span x-text="autoScroll ? 'Auto-rolagem' : 'Rolagem livre'"></span>
+          </button>
+          <button class="btn btn-fan" @click="copiarTerminal()">
+            <svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+            <span x-text="copiado ? 'Copiado' : 'Copiar'"></span>
+          </button>
+          <button class="btn btn-fan" @click="limparTerminal()"><i data-lucide="eraser" class="w-4 h-4"></i>Limpar</button>
+        </div>
+      </div>
+      <div class="term relative">
+        <div class="flex items-center justify-between gap-3 px-5 py-3 border-b border-white/[.06] bg-white/[.02]">
+          <div class="flex items-center gap-3 font-mono text-[12px]">
+            <span class="flex gap-1.5"><span class="w-3 h-3 rounded-full bg-[#ff5f57]"></span><span class="w-3 h-3 rounded-full bg-[#febc2e]"></span><span class="w-3 h-3 rounded-full bg-[#28c840]"></span></span>
+            <span class="text-[var(--t3)] hidden sm:inline">val@senjo:~/vigia_stack$</span><span>docker logs -f worker-fly</span>
+            <span class="text-[var(--t3)] hidden md:inline" id="term-contagem" x-text="'· ' + logsFiltrados.length + ' de ' + logs.length + ' linhas' + (termPausado ? ' · pausado (' + pendentes.length + ' acumulados)' : '')"></span>
+          </div>
+          <div class="relative"><input class="campo !py-1.5 !rounded-full !text-xs !w-48 font-mono" placeholder="grep…" x-model="termFiltro"></div>
+        </div>
+        <button class="btn btn-pri ir-fim !py-1.5 !px-3.5 !text-xs" x-show="!autoScroll" x-cloak x-transition @click="irParaFim()">
+          <svg viewBox="0 0 24 24" class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+          <span x-text="'Ir para o fim' + (novosDesdeScroll ? ' (+' + novosDesdeScroll + ')' : '')"></span>
+        </button>
+        <div class="h-[60vh] overflow-y-auto rolagem py-3" x-ref="term" @scroll="aoRolarTerminal()">
+          <template x-for="l in logsFiltrados" :key="l.id">
+            <div class="term-l">
+              <span class="text-[var(--t3)]" x-text="l.timestamp"></span>
+              <span :class="'lv-' + l.nivel" x-text="l.nivel"></span>
+              <span class="term-o text-[var(--t2)] truncate" x-text="l.origem"></span>
+              <span class="text-[#e4e4e7]"><span x-show="l.operadora" class="op !text-[10px] !py-0 mr-2" :class="'op-' + l.operadora" x-text="l.operadora"></span><span x-text="l.mensagem"></span></span>
+            </div>
+          </template>
+          <div class="py-16 text-center text-[var(--t3)] italic font-mono text-[12px]" id="term-vazio" x-show="!logsFiltrados.length" x-text="logs.length ? 'Nenhuma linha bate com o filtro atual' : 'Aguardando novos registros de /vigia/logs…'"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== GAVETA DO SITE ===================== -->
+  <div class="veu" x-show="gaveta" x-transition.opacity x-cloak @click="gaveta = false"></div>
+  <aside class="drawer rolagem" x-show="gaveta" x-cloak
+         x-transition:enter="transition ease-out duration-300" x-transition:enter-start="translate-x-[110%]" x-transition:enter-end="translate-x-0"
+         x-transition:leave="transition ease-in duration-200" x-transition:leave-start="translate-x-0" x-transition:leave-end="translate-x-[110%]"
+         @keydown.escape.window="gaveta = false">
+    <template x-if="siteSel">
+      <div class="p-6">
+        <div class="flex items-start justify-between gap-3">
+          <div>
+            <div class="flex items-center gap-2"><span class="op" :class="'op-' + siteSel.operadora" x-text="siteSel.operadora"></span><span class="st" :class="classeSit(siteSel.situacao)"><span class="dot" :style="'background:' + corSit(siteSel.situacao)"></span><span x-text="siteSel.situacao"></span></span></div>
+            <div class="text-4xl font-light tracking-tight mt-3" x-text="siteSel.site_id"></div>
+            <div class="font-mono text-xs text-[var(--t3)] mt-1" id="gav-ids" x-text="'Winity ' + (siteSel.id_winity || '-') + ' · Cliente ' + (siteSel.id_operadora || '-') + ' · ' + (siteSel.municipio_uf || '-')"></div>
+          </div>
+          <button class="w-9 h-9 rounded-full grid place-items-center border border-white/10 hover:bg-white/10" @click="gaveta = false"><i data-lucide="x" class="w-4 h-4"></i></button>
+        </div>
+
+        <div class="grid grid-cols-2 gap-3 mt-6">
+          <div class="rounded-2xl vidro p-4"><div class="rotulo">Etapa</div><div class="mt-1.5 font-medium" x-text="siteSel.etapa_atual"></div></div>
+          <div class="rounded-2xl vidro p-4"><div class="rotulo">Atualizado</div><div class="mt-1.5 font-mono text-sm" x-text="siteSel.data_hora"></div></div>
+          <div class="col-span-2 rounded-2xl vidro p-4">
+            <div class="rotulo">Último detalhe</div>
+            <div class="mt-1.5 text-sm font-medium text-[var(--t1)]" x-text="siteSel.ultimo_detalhe || '-'"></div>
+            <div class="mt-1 text-xs font-mono text-[var(--ac)]" x-show="siteSel.estagio_fly" x-text="'Estágio no FLY: ' + siteSel.estagio_fly"></div>
+            <div class="mt-1.5 text-[12.5px] text-[var(--t3)] break-words whitespace-pre-line" x-show="siteSel.detalhe_completo && siteSel.detalhe_completo !== siteSel.ultimo_detalhe" x-text="siteSel.detalhe_completo"></div>
+          </div>
+          <div class="col-span-2 rounded-2xl vidro p-4" id="gav-pasta"><div class="rotulo">Pasta no servidor</div><div class="mt-1.5 font-mono text-[12px] text-[var(--t2)] break-all" x-text="(pastaAberta || pastaDo(siteSel) || '-') + (etapaPasta ? '  ·  ' + etapaPasta : '')"></div></div>
+          <div class="col-span-2 rounded-2xl vidro p-4" id="gav-assunto" x-show="siteSel.assunto"><div class="rotulo">Assunto do e-mail</div><div class="mt-1.5 text-[12.5px] text-[var(--t2)] break-words" x-text="siteSel.assunto"></div></div>
+          <div class="col-span-2 rounded-2xl vidro p-4" id="gav-envelope" x-show="siteSel.envelope_id"><div class="rotulo">Envelope DocuSign</div><div class="mt-1.5 font-mono text-[12px] text-[var(--ac)] break-all" x-text="siteSel.envelope_id"></div></div>
+        </div>
+
+        <div class="flex gap-2 mt-4">
+          <button class="btn btn-pri flex-1" id="btn-docusign" :disabled="!docuLiberado || enviandoDocu" :title="motivoDocu" @click="dispararDocusign()"><i data-lucide="send" class="w-4 h-4"></i><span x-text="enviandoDocu ? 'Disparando…' : (motivoDocu || (modoRascunho ? 'Criar rascunho DocuSign (' + config.docu + ')' : 'Enviar ao DocuSign'))"></span></button>
+          <button class="btn btn-cla" id="btn-gav-fly" :disabled="siteSel.operadora !== 'VIVO'" :title="siteSel.operadora !== 'VIVO' ? 'Consulta FLY é só para sites Vivo' : 'Consultar o estágio no FLY'" @click="fly.site = (siteSel.id_operadora && siteSel.id_operadora !== '-' ? siteSel.id_operadora : siteSel.site_id); fly.det = (siteSel.id_winity && siteSel.id_winity !== '-' ? siteSel.id_winity : ''); gaveta = false; irPara('fly'); consultarFly()"><i data-lucide="radar" class="w-4 h-4"></i>FLY</button>
+        </div>
+        <!-- Botão Energia Responsabilidade do Cliente (somente Vivo na fila 02_Pendencias) -->
+        <div class="mt-2" x-show="podeEnergiaCliente" x-cloak>
+          <button class="btn btn-fan w-full !py-2.5 !text-[13px] border border-amber-400/30 hover:border-amber-400/60 text-amber-300 hover:bg-amber-400/[.08]"
+                  id="btn-energia-cliente"
+                  :disabled="enviandoEnergiaCliente"
+                  title="Liberar site Vivo sem template: no FLY Tipo de Energia = Nenhum"
+                  @click="marcarEnergiaCliente()">
+            <i data-lucide="zap" class="w-4 h-4 text-amber-400" x-show="!enviandoEnergiaCliente"></i>
+            <svg x-show="enviandoEnergiaCliente" x-cloak viewBox="0 0 24 24" class="w-4 h-4 animate-spin text-amber-400" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12a9 9 0 1 1-6.2-8.56"/></svg>
+            <span x-text="enviandoEnergiaCliente ? 'Liberando no servidor…' : '⚡ Responsabilidade cliente'"></span>
+          </button>
+        </div>
+
+        <div class="titulo mt-8 mb-4"><i data-lucide="git-commit-vertical" class="w-4 h-4"></i>Linha do tempo <span class="sub font-normal ml-1" x-text="'· ' + linhaTempo.length + ' eventos'"></span></div>
+        <div class="tl">
+          <template x-for="(ev, ei) in linhaTempo" :key="ei + '::' + ev.data_hora + ev.status">
+            <div class="tl-i">
+              <div class="flex items-center gap-2"><span class="chip !py-0.5" x-text="ev.etapa"></span><span class="font-mono text-[11px] text-[var(--t3)]" x-text="ev.data_hora"></span></div>
+              <div class="text-sm mt-1.5" x-text="ev.status"></div>
+              <div class="text-[12px] text-[var(--t3)] mt-0.5" x-show="ev.detalhe" x-text="ev.detalhe"></div>
+            </div>
+          </template>
+        </div>
+        <div class="sub italic" id="gav-tl-vazia" x-show="!linhaTempo.length">Nenhum evento registrado nesta pasta.</div>
+
+        <div class="flex items-center justify-between mt-6 mb-3"><div class="titulo"><i data-lucide="folder-open" class="w-4 h-4"></i>Arquivos da pasta</div><span class="sub" x-text="arquivos.length + ' itens'"></span></div>
+        <div class="space-y-2" id="gav-arquivos">
+          <template x-for="a in arquivos" :key="a.nome">
+            <div class="arq flex items-center gap-3 rounded-2xl border p-3" :data-nome="a.nome" :data-tipo="tipoMarcador(a)"
+                 :class="tipoMarcador(a) === 'bloqueio' ? 'border-amber-400/30 bg-amber-400/[.06] shadow-[0_0_30px_-12px_rgba(251,191,36,.5)]' : (tipoMarcador(a) === 'liberacao' ? 'border-emerald-400/30 bg-emerald-400/[.05]' : tipoMarcador(a) === 'pendencia' ? 'border-sky-400/30 bg-sky-400/[.05]' : (tipoMarcador(a) === 'info' ? 'border-white/10 bg-white/[.02]' : 'vidro border-transparent'))">
+              <span class="w-9 h-9 rounded-xl grid place-items-center flex-none" :class="tipoMarcador(a) === 'bloqueio' ? 'bg-amber-400/15 text-amber-300' : (tipoMarcador(a) === 'liberacao' ? 'bg-emerald-400/10 text-emerald-300' : tipoMarcador(a) === 'pendencia' ? 'bg-sky-400/10 text-sky-300' : (tipoMarcador(a) === 'info' ? 'bg-white/5 text-[var(--t2)]' : (/\.xlsx$/i.test(a.nome) ? 'bg-emerald-400/10 text-emerald-300' : 'bg-rose-400/10 text-rose-300')))">
+                <i :data-lucide="tipoMarcador(a) === 'bloqueio' ? 'lock' : (tipoMarcador(a) === 'liberacao' ? 'unlock' : tipoMarcador(a) === 'pendencia' ? 'clock' : (tipoMarcador(a) === 'info' ? 'info' : (/\.xlsx$/i.test(a.nome) ? 'file-spreadsheet' : 'file-text')))" class="w-4 h-4"></i>
+              </span>
+              <div class="min-w-0 flex-1"><div class="text-[13px] truncate" :title="a.nome" x-text="a.nome"></div><div class="text-[11.5px] leading-snug" :class="tipoMarcador(a) ? 'text-[var(--t2)]' : 'font-mono text-[11px] text-[var(--t3)]'" x-text="descArquivo(a)"></div></div>
+              <button class="btn !py-1.5 !px-3 !text-xs" :class="tipoMarcador(a) === 'bloqueio' ? 'bg-amber-400 text-black' : 'btn-fan'" :disabled="excluindo === a.nome" @click="excluirArquivo(a)" x-text="excluindo === a.nome ? '…' : ({ bloqueio: 'Liberar', pendencia: 'Remover', liberacao: 'Desfazer', info: 'Remover' }[tipoMarcador(a)] || 'Excluir')"></button>
+            </div>
+          </template>
+        </div>
+        <div class="sub italic" id="gav-arq-vazia" x-show="!arquivos.length" x-text="pastaAberta ? 'Nenhum arquivo físico nesta pasta.' : 'Pasta não encontrada nas filas do servidor.'"></div>
+
+        <label class="mt-4 flex flex-col items-center justify-center gap-2 rounded-2xl border border-dashed border-white/15 p-6 text-center cursor-pointer hover:border-[rgba(var(--ac-rgb),.7)] hover:bg-white/[.02] transition"
+               :class="enviandoArquivo ? 'opacity-60 pointer-events-none' : ''"
+               @dragover.prevent @drop.prevent="anexar($event.dataTransfer.files[0])">
+          <i data-lucide="upload-cloud" class="w-6 h-6 text-[var(--t2)]" x-show="!enviandoArquivo"></i>
+          <svg x-show="enviandoArquivo" x-cloak viewBox="0 0 24 24" class="w-6 h-6 animate-spin text-[var(--t2)]" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12a9 9 0 1 1-6.2-8.56"/></svg>
+          <div class="text-sm" x-text="enviandoArquivo ? 'Enviando ao servidor…' : 'Arraste o template (.xlsx) ou o PPI (.pdf)'"></div>
+          <div class="sub" x-text="'ou clique para escolher · vai para ' + (etapaPasta || 'a fila do site') + ' · o servidor revalida na hora'"></div>
+          <input type="file" class="hidden" accept=".xlsx,.pdf" @change="anexar($event.target.files[0]); $event.target.value = ''">
+        </label>
+      </div>
+    </template>
+  </aside>
+
+  <!-- aviso -->
+  <div class="toast" x-show="aviso" x-cloak x-transition>
+    <div class="pill !border-0 !py-2.5 !px-4 !text-[13px] shadow-2xl max-w-[90vw]" :class="avisoErro ? '!bg-[#fb7185] !text-[#1a0508]' : '!bg-[#f5f5f7] !text-[#09090b]'">
+      <svg x-show="!avisoErro" viewBox="0 0 24 24" class="w-4 h-4 flex-none" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>
+      <svg x-show="avisoErro" viewBox="0 0 24 24" class="w-4 h-4 flex-none" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8v5M12 16.5v.01M10.3 3.9L2.4 18a2 2 0 0 0 1.7 3h15.8a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg>
+      <span x-text="aviso"></span>
+    </div>
+  </div>
+
+  <!-- filtro estilo Excel: fixo na tela, fora dos cartões (que têm transform/overflow) -->
+  <div class="filtro-pop" x-show="menuFiltroAberto" x-cloak x-ref="popupFiltro" role="dialog"
+       @click.outside="if (!$event.target.closest('.funil')) fecharFiltro()" @keydown.escape.window="fecharFiltro()"
+       :style="`top:${posicaoMenu.top}px;left:${posicaoMenu.left}px;max-height:${posicaoMenu.maxH || 380}px;visibility:${posicaoMenu.pronto ? 'visible' : 'hidden'}`">
+    <div class="flex items-center justify-between pb-2 mb-1 fp-sep !border-t-0" style="border-bottom:1px solid var(--line)">
+      <div class="rotulo !text-[10.5px]" x-text="'Filtro · ' + nomeColuna(menuFiltroAberto)"></div>
+      <button type="button" class="w-6 h-6 rounded-full grid place-items-center text-[var(--t3)] hover:text-[var(--t1)]" @click="fecharFiltro()">
+        <svg viewBox="0 0 24 24" class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <div class="space-y-0.5 py-1.5">
+      <button type="button" class="fp-op" :class="ordem.campo === menuFiltroAberto && ordem.dir === 'asc' ? 'on' : ''" @click="ordenarPor(menuFiltroAberto, 'asc'); fecharFiltro()">
+        <span class="font-mono text-[10px] text-[var(--ac)]">▲</span><span x-text="menuFiltroAberto === 'data_hora' ? 'Mais antigos primeiro' : 'Ordenar de A a Z'"></span>
+      </button>
+      <button type="button" class="fp-op" :class="ordem.campo === menuFiltroAberto && ordem.dir === 'desc' ? 'on' : ''" @click="ordenarPor(menuFiltroAberto, 'desc'); fecharFiltro()">
+        <span class="font-mono text-[10px] text-[var(--ac)]">▼</span><span x-text="menuFiltroAberto === 'data_hora' ? 'Mais novos primeiro' : 'Ordenar de Z a A'"></span>
+      </button>
+    </div>
+    <div class="py-2 fp-sep">
+      <input type="text" class="campo !py-1.5 !px-3 !text-[12.5px] !rounded-xl" x-ref="buscaFiltroInput" x-model="buscaNoFiltro" placeholder="Pesquisar valores…">
+    </div>
+    <div class="flex-1 overflow-y-auto rolagem min-h-0 py-1 fp-sep">
+      <label class="fp-v font-semibold !text-[var(--t1)]" x-show="valoresVisiveisFiltro.length > 0">
+        <input type="checkbox" :checked="estadoSelecionarTudo === 'todos'" x-effect="$el.indeterminate = (estadoSelecionarTudo === 'parcial')"
+               @change="alternarTodosValores(menuFiltroAberto, $event.target.checked)">
+        <span x-text="buscaNoFiltro ? '(Selecionar os resultados)' : '(Selecionar tudo)'"></span>
+      </label>
+      <template x-for="val in valoresVisiveisFiltro" :key="menuFiltroAberto + '::' + val">
+        <label class="fp-v" :title="val">
+          <input type="checkbox" :checked="valorEstaSelecionado(menuFiltroAberto, val)" @change="alternarValor(menuFiltroAberto, val)">
+          <span :class="val === '(Vazio)' ? 'italic text-[var(--t3)]' : ''" x-text="val"></span>
+        </label>
+      </template>
+      <div class="sub text-center py-3" x-show="!valoresVisiveisFiltro.length">Nenhum valor encontrado</div>
+    </div>
+    <div class="pt-2 fp-sep flex items-center justify-between gap-2">
+      <button type="button" class="fp-op !w-auto !text-[12px]" :class="colunaTemFiltroAtivo(menuFiltroAberto) ? '' : 'opacity-40 pointer-events-none'" @click="limparFiltroColuna(menuFiltroAberto)">Limpar filtro desta coluna</button>
+      <button type="button" class="btn btn-fan !py-1 !px-3 !text-[12px]" @click="fecharFiltro()">OK</button>
+    </div>
+  </div>
+
+</div>
+
+<script>
+// número que conta até o valor novo (e pisca quando muda depois da primeira vez)
+// Regras (bug de produção 09/11): na carga o valor nasce 0 e o fetch chega depois; uma animação antiga nunca pode
+// sobreviver à nova, senão ela termina por último e grava o valor velho (o painel travava tudo em "0").
+function animarNumero(el, alvo, sufixo) {
+  sufixo = sufixo || ''; alvo = Number(alvo) || 0;
+  // parte do número que está NA TELA (pode estar no meio de uma animação), não do último alvo
+  const naTela = parseFloat(el.textContent);
+  const de = el.dataset.v === undefined ? 0 : (Number.isFinite(naTela) ? naTela : Number(el.dataset.v) || 0);
+  if (el.dataset.v !== undefined && Number(el.dataset.v) === alvo) return;
+  const primeira = el.dataset.v === undefined || el.dataset.vazio === '1';
+  el.dataset.v = alvo;
+  if (el._raf) { cancelAnimationFrame(el._raf); el._raf = 0; }
+  // 0 → 0 (carga antes da API responder): só escreve, sem laço; a próxima mudança ainda conta como "primeira"
+  if (de === alvo) { el.textContent = alvo + sufixo; el.dataset.vazio = alvo === 0 ? '1' : ''; return; }
+  el.dataset.vazio = '';
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { el.textContent = alvo + sufixo; return; }
+  if (!primeira) { el.classList.remove('pisca'); void el.offsetWidth; el.classList.add('pisca'); }
+  const t0 = performance.now(), dur = primeira ? 1400 : 800;
+  const passo = (t) => {
+    const p = Math.min(1, (t - t0) / dur); const e = p === 1 ? 1 : 1 - Math.pow(2, -10 * p);
+    el.textContent = Math.round(de + (alvo - de) * e) + sufixo;
+    el._raf = p < 1 ? requestAnimationFrame(passo) : 0;
+  };
+  el._raf = requestAnimationFrame(passo);
+}
+function painel() {
+  const ESTAGIOS = ['Validar SCI', 'Assinar FCU Sharing', 'Elaborar Projeto Executivo', 'Revisar FCU', 'Assinar FCU Obtenção', 'Liberar RFI',
+    'Aceitar Site', 'Revisar RFI', 'Elaborar Kit', 'Validar Kit', 'Revisar Docs Kit', 'Validar Contrato', 'SAP', 'Concluído'];
+  const COR_SIT = { 'Concluído': '#34d399', 'Aguardando': '#fbbf24', 'Em andamento': 'var(--ac)', 'Erro': '#fb7185' };
+  const graficos = {};
+  const logsVistos = new Set();
+  let seqGaveta = 0;
+  // marcadores que o worker grava nas pastas (main.py / retomada_vivo.py / run_docusign.py / docusign_motor_api.py)
+  const MARCADORES = {
+    '.sem_frente_no_fly.txt': { tipo: 'pendencia', desc: "Sem frente no FLY · aguardando o estágio 'Liberar RFI' (o worker reconfere e apaga sozinho)",
+      remover: 'O worker grava de novo na próxima conferência se o FLY ainda estiver antes de "Liberar RFI".' },
+    '.sem_template_energia.txt': { tipo: 'pendencia', desc: 'Pendência de template de energia · anexe o .xlsx do Template Medidor de Energia',
+      remover: 'Remover NÃO sana a pendência: o caminho certo é anexar o template (.xlsx) aqui na gaveta.' },
+    '.energia_responsabilidade_cliente.txt': { tipo: 'liberacao', desc: 'Energia de responsabilidade do cliente · sem template (Tipo de Energia Instalada = Nenhum)',
+      remover: 'Apagar o marcador faz o site voltar a exigir template de energia.' },
+    '.aguardando_template.txt': { tipo: 'pendencia', desc: 'Pendência de template de energia · aguardando o .xlsx para retomar sozinho (01 + FLY)',
+      remover: 'Este arquivo guarda a assinatura dos .xlsx que já estavam na pasta; sem ele a retomada automática pode não reconhecer o template novo. Prefira anexar o template.' },
+    '.sem_id_tim.txt': { tipo: 'pendencia', desc: 'Pendência · e-mail TIM sem ID da operadora' },
+    '.sem_id_vivo.txt': { tipo: 'pendencia', desc: 'Pendência · e-mail Vivo sem ID da operadora' },
+    '.pendencia_gatekeeper.txt': { tipo: 'bloqueio', desc: 'Pendência do gatekeeper · documentação reprovada na triagem' },
+    '.aguardando_elaborar_kit_docusign_bloqueado.txt': { tipo: 'bloqueio', desc: "Aguardando 'Elaborar Kit' no FLY · segura o DocuSign Vivo",
+      remover: 'Liberar grava .elaborar_kit_conferido.txt e o DocuSign pode sair na hora.' },
+    '.sem_rfi_docusign_bloqueado.txt': { tipo: 'bloqueio', desc: 'Sem documento RFI oficial · segura o DocuSign (anexe o PDF do RFI)' },
+    '.sem_ndd_docusign_bloqueado.txt': { tipo: 'bloqueio', desc: 'Sem planilha [NDD] · segura o DocuSign TIM (anexe o [NDD].xlsx)' },
+    '.conferir_ndd_docusign_bloqueado.txt': { tipo: 'bloqueio', desc: 'NDD aguardando conferência · segura o DocuSign' },
+    '.conferir_candidato_docusign_bloqueado.txt': { tipo: 'bloqueio', desc: 'Candidato divergente · conferir antes do DocuSign' },
+    '.rfi_de_outro_site_bloqueado.txt': { tipo: 'bloqueio', desc: 'RFI de outro site na pasta · segura o DocuSign' },
+    '.bloqueado_nao_liberar_rfi.txt': { tipo: 'bloqueio', desc: "FLY não pôde liberar o RFI · segura o DocuSign" },
+    '.elaborar_kit_conferido.txt': { tipo: 'liberacao', desc: 'Liberação do Elaborar Kit · necessária para o DocuSign Vivo' },
+    '.docusign_envelope.txt': { tipo: 'info', desc: 'Envelope DocuSign já enviado · guarda o ID do envelope',
+      remover: 'É o registro do envelope enviado. Sem ele não fica rastro do envio nesta pasta.' },
+    '.docusign_rascunho.txt': { tipo: 'info', desc: 'Rascunho DocuSign já criado · evita repetir no modo rascunho' },
+    '.docusign_falhou.txt': { tipo: 'info', desc: 'Última tentativa de DocuSign falhou · o automático espera 15 min (máx. 12 tentativas)' },
+  };
+  return {
+    abas: [
+      { id: 'visao', nome: 'Visão geral', icone: 'layout-dashboard' },
+      { id: 'lote', nome: 'Envio em lote', icone: 'layers' },
+      { id: 'mover', nome: 'Mover pastas', icone: 'folder-symlink' },
+      { id: 'config', nome: 'Configurações', icone: 'sliders-horizontal' },
+      { id: 'fly', nome: 'Consulta FLY', icone: 'radar' },
+      { id: 'terminal', nome: 'Terminal', icone: 'terminal' },
+    ],
+    aba: 'visao', ativo: false, carregando: false, health: { status: 'OFFLINE' }, pastas: {}, historico: [], config: {},
+    logs: [], pendentes: [], ultimoLog: null, termPausado: false, termNivel: '', termFiltro: '', termOp: '',
+    autoScroll: true, novosDesdeScroll: 0, copiado: false, varrendoManual: false,
+    busca: '', filtroOp: '', filtroSit: '', filtroFila: '', ordem: { campo: null, dir: 'desc' }, LIMITE_PADRAO: 15, limite: 15, periodo: 'tudo', segundos: 0, agrupamento: 'por dia', ultimaLeitura: '-',
+    filtrosExcel: {}, menuFiltroAberto: null, buscaNoFiltro: '', posicaoMenu: { top: 0, left: 0, maxH: 380, pronto: false },
+    colunas: [
+      { campo: 'data_hora', rotulo: 'Data', nome: 'Data/hora' },
+      { campo: 'operadora', rotulo: 'Operadora', nome: 'Operadora' },
+      { campo: 'site_id', rotulo: 'Site', nome: 'Site' },
+      { campo: 'id_winity', rotulo: 'ID Winity', nome: 'ID Winity' },
+      { campo: 'municipio_uf', rotulo: 'Município', nome: 'Município/UF' },
+      { campo: 'etapa_atual', rotulo: 'Progresso', nome: 'Etapa' },
+      { campo: 'situacao', rotulo: 'Situação', nome: 'Situação' },
+      { campo: 'ultimo_detalhe', rotulo: 'Último detalhe', nome: 'Último detalhe' },
+    ],
+    siteSel: null, gaveta: false, linhaTempo: [], arquivos: [], pastaAberta: '', etapaPasta: '', enviandoDocu: false, enviandoArquivo: false, enviandoEnergiaCliente: false, excluindo: '', aviso: '', avisoErro: false,
+    lote: { operadora: 'VIVO', etapa: 'buscar', texto: 'SPSPL168_COLLO1, SP4GU\nPAMJX004_A, PAMJ5\nMSCMP009_B, SN-CGM9J5\nNAOEXISTE001, ZZZZ9', rodando: false, resultado: null },
+    mover: { busca: '', filtroEtapa: '', pastaSel: '', destino: '04_Concluidos', descricao: '', limparBloqueios: true, movendo: false },
+    fly: { site: '', det: '', carregando: false, r: null, erro: '', consultado: '' },
+    flyCreds: {
+      usuario: '',
+      senha: '',
+      mostrarSenha: false,
+      senha_configurada: false,
+      senha_tamanho: 0,
+      fonte: '',
+      atualizado_em: '',
+      salvando: false,
+      testando: false,
+      statusTeste: '',
+      mensagemTeste: '',
+    },
+    acento: 'violeta', estagiosFly: ESTAGIOS,
+    temas: [
+      { id: 'violeta', nome: 'Violeta', desc: 'Padrão · escuro', fundo: 'linear-gradient(135deg,#0c0a18,#1d1236)', ac: 'linear-gradient(90deg,#8b5cf6,#d946ef)', texto: '#ffffff' },
+      { id: 'winity', nome: 'Winity', desc: 'Cores da marca', fundo: 'linear-gradient(135deg,#06051c,#1b196b)', ac: '#36ebc7', texto: '#ffffff' },
+      { id: 'claro', nome: 'Claro', desc: 'Fundo branco', fundo: 'linear-gradient(135deg,#ffffff,#eceef5)', ac: 'linear-gradient(90deg,#9d85f2,#c4a4f5)', texto: '#0d0d17' },
+      { id: 'ambar', nome: 'Âmbar', desc: 'Escuro · laranja', fundo: 'linear-gradient(135deg,#0b0a09,#21160c)', ac: 'linear-gradient(90deg,#ff7a1a,#ffb547)', texto: '#ffffff' },
+      { id: 'grafite', nome: 'Grafite', desc: 'Monocromático', fundo: 'linear-gradient(135deg,#0a0a0b,#1f1f24)', ac: '#e4e4e7', texto: '#ffffff' },
+    ],
+    etapasLote: [
+      { id: 'buscar', n: '[0]', nome: 'Só procurar', icone: 'search', vivo: 'Não grava nada', tim: 'Não grava nada' },
+      { id: 'pastas', n: '[1]', nome: 'Criar pastas', icone: 'folder-plus', vivo: 'E-mail + anexos', tim: 'E-mail + anexos' },
+      { id: 'fly', n: '[2]', nome: 'Até o FLY', icone: 'plane', vivo: 'Pastas + FLY', tim: 'Pastas + PPI + NDD' },
+      { id: 'docusign', n: '[3]', nome: 'Até o DocuSign', icone: 'send', vivo: 'Pastas + FLY + DocuSign', tim: 'PPI + NDD + DocuSign' },
+    ],
+    // valores aceitos pelo servidor (vigia_worker_core.carregar_config_vigia / pasta_apta_docusign)
+    perfis: [
+      { id: 'vivo_tim_ndd', nome: 'Esteira completa Vivo + TIM', desc: 'Triagem, FLY, NDD Forge automático e DocuSign' },
+      { id: 'vivo_tim', nome: 'Vivo + TIM · NDD manual', desc: 'Triagem, FLY e DocuSign; a NDD da TIM entra à mão' },
+      { id: 'vivo', nome: 'Só Vivo', desc: 'Triagem, gatekeeper, FLY e DocuSign Vivo' },
+      { id: 'tim', nome: 'Só TIM', desc: 'Triagem, PPI do Sytex, NDD e DocuSign TIM' },
+    ],
+    modosDocu: [
+      { id: 'direto', nome: 'Enviar direto', desc: 'O envelope sai para assinatura e a pasta vai para 04' },
+      { id: 'sem_enviar', nome: 'Só rascunho', desc: 'Cria o rascunho para conferência; a pasta fica em 03' },
+      { id: 'interativo', nome: 'Interativo', desc: 'No servidor não há confirmação S/N/E: vira rascunho sem enviar e sem mover (igual a “Só rascunho”)' },
+    ],
+    // caixas aceitas na configuração (mesmas do app do vigia + teste); valor desconhecido do servidor é preservado
+    get caixasOpcoes() {
+      const base = [{ id: 'oficial', nome: 'especialista@empresa.example (oficial)' }, { id: 'pessoal', nome: 'Caixa pessoal' }, { id: 'outra', nome: 'Outra caixa…' }, { id: 'teste', nome: 'Caixa de teste' }];
+      const atual = this.config && this.config.caixa;
+      return atual && !base.some((c) => c.id === atual) ? base.concat([{ id: atual, nome: atual + ' (valor atual no servidor)' }]) : base;
+    },
+    servicos: [{ nome: 'worker-fly', det: 'FastAPI :8005' }, { nome: 'n8n', det: 'Graph · 2 min' }, { nome: 'vpn-vivo', det: 'proxy :8888' }],
+    filas: [
+      { chave: '01_Entrada', num: '01', nome: 'Entrada', desc: 'Triagem · aguardando FLY', cor: '#60a5fa' },
+      { chave: '02_Pendencias', num: '02', nome: 'Pendências', desc: 'Sem template · sem ID', cor: '#fbbf24' },
+      { chave: '03_Pronto_para_Envio', num: '03', nome: 'Pronto', desc: 'DocuSign · Elaborar Kit', cor: '#a78bfa' },
+      { chave: '04_Concluidos', num: '04', nome: 'Concluídos', desc: 'Envelope enviado', cor: '#34d399' },
+    ],
+
+    async iniciar() {
+      try { this.acento = localStorage.getItem('vigia_tema') || 'violeta'; } catch (e) { this.acento = 'violeta'; }
+      document.documentElement.dataset.acento = this.acento;
+      await this.carregar();
+      await this.buscarLogs();
+      // health 60 s · dados 30 s · logs 3 s · config só no início e depois de salvar; pula ciclos com a aba do navegador oculta
+      setInterval(() => { if (!document.hidden) this.carregarHealth(); }, 60000);
+      setInterval(() => { if (!document.hidden) this.carregarDados(); }, 30000);
+      setInterval(() => { if (!document.hidden) this.buscarLogs(); }, 3000);
+      setInterval(() => { this.segundos += 1; }, 1000);
+      document.addEventListener('visibilitychange', () => { if (!document.hidden && this.segundos >= 30) this.carregarDados(); });
+      const reposicionar = (e) => {
+        if (!this.menuFiltroAberto) return;
+        if (e && e.target instanceof Node && this.$refs.popupFiltro && this.$refs.popupFiltro.contains(e.target)) return;
+        this.posicionarFiltro();
+      };
+      window.addEventListener('scroll', reposicionar, true);
+      window.addEventListener('resize', reposicionar);
+      // luz que segue o mouse nos cartões
+      document.addEventListener('pointermove', (e) => {
+        const c = e.target.closest && e.target.closest('.card, .vidro'); if (!c) return;
+        const r = c.getBoundingClientRect();
+        c.style.setProperty('--mx', (e.clientX - r.left) + 'px'); c.style.setProperty('--my', (e.clientY - r.top) + 'px');
+      }, { passive: true });
+      this.$watch('aba', () => this.icones());
+      this.$watch('filtrados', () => this.icones());
+    },
+    icones() { this.$nextTick(() => window.lucide && lucide.createIcons()); },
+    irPara(id) { this.aba = id; if (id === 'visao') this.$nextTick(() => this.desenharGraficos()); if (id === 'terminal') this.rolarTerminal(); },
+    avisar(t, erro) { this.aviso = t; this.avisoErro = !!erro; clearTimeout(this._t); this._t = setTimeout(() => (this.aviso = ''), erro ? 5200 : 2600); },
+    // POST JSON que não engole erro: devolve { ok, status, dados } e extrai o "detail" do FastAPI (400/404/409/422)
+    async postar(url, corpo) {
+      try {
+        const r = await fetch(url, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: corpo === undefined ? undefined : JSON.stringify(corpo) });
+        let dados = {}; try { dados = await r.json(); } catch (e) {}
+        return { ok: r.ok, status: r.status, dados, erro: r.ok ? '' : this.textoErro(dados, r.status) };
+      } catch (e) { return { ok: false, status: 0, dados: {}, erro: 'Sem conexão com o servidor' }; }
+    },
+    textoErro(d, status) {
+      const det = d && d.detail;
+      if (Array.isArray(det)) return 'Dados inválidos (' + status + '): ' + det.map((x) => (x.loc || []).slice(-1)[0] + ' ' + (x.msg || '')).join('; ');
+      return (det || (d && (d.mensagem || d.erro)) || 'Erro ' + status);
+    },
+    trocarAcento(a) {
+      this.acento = a; document.documentElement.dataset.acento = a;
+      try { localStorage.setItem('vigia_tema', a); } catch (e) {}
+      Object.keys(graficos).forEach((k) => { graficos[k].destroy(); delete graficos[k]; });
+      this.$nextTick(() => this.desenharGraficos());
+    },
+
+    j(u, d) { return fetch(u).then((r) => (r.ok ? r.json() : d)).catch(() => d); },
+    // carga inicial completa (config só aqui e depois de salvar)
+    async carregar() {
+      this.carregando = true;
+      const [cfg, creds] = await Promise.all([this.j('/vigia/config', null), this.j('/vigia/fly-credenciais', null), this.carregarDados(), this.carregarHealth()]);
+      if (cfg) this.aplicarConfig(cfg);
+      if (creds) this.aplicarFlyCreds(creds);
+      this.carregando = false;
+    },
+    aplicarFlyCreds(dados) {
+      if (!dados) return;
+      this.flyCreds.usuario = dados.usuario || '';
+      this.flyCreds.senha_configurada = !!dados.senha_configurada;
+      this.flyCreds.senha_tamanho = dados.senha_tamanho || 0;
+      this.flyCreds.fonte = dados.fonte || '';
+      this.flyCreds.atualizado_em = dados.atualizado_em || '';
+      this.flyCreds.senha = '';
+    },
+    aplicarConfig(cfg) {
+      const c = Object.assign({}, cfg);
+      delete c.ids_processados; delete c.data_corte_iso; // só leitura (o servidor ignora ao salvar)
+      if (typeof c.perfil === 'string') c.perfil = c.perfil.trim().toLowerCase();
+      if (typeof c.docu === 'string') c.docu = c.docu.trim().toLowerCase();
+      this.config = c;
+    },
+    async carregarHealth() { this.health = await this.j('/health', { status: 'OFFLINE' }); },
+    async carregarDados() {
+      const [st, dash, hist] = await Promise.all([this.j('/vigia/status', null), this.j('/vigia/dashboard-dados', null), this.j('/vigia/historico-tabela', null)]);
+      if (st) this.ativo = !!st.ativo;
+      if (dash) this.pastas = dash.pastas || {};
+      if (Array.isArray(hist)) this.historico = hist;
+      this.ultimaLeitura = new Date().toLocaleTimeString('pt-BR'); this.segundos = 0;
+      this.$nextTick(() => { this.desenharGraficos(); this.icones(); });
+    },
+    async buscarLogs() {
+      const url = this.ultimoLog ? `/vigia/logs?desde_id=${encodeURIComponent(this.ultimoLog)}` : '/vigia/logs?limit=150';
+      try {
+        const r = await fetch(url); if (!r.ok) return;
+        const recebidos = (await r.json()).logs || [];
+        if (!recebidos.length) return;
+        this.ultimoLog = recebidos[recebidos.length - 1].id;
+        // se o desde_id saiu do buffer do servidor (deque cheio/reinício), ele devolve as últimas 150 de novo: descarta repetidas
+        const novos = recebidos.filter((l) => l && l.id && !logsVistos.has(l.id));
+        novos.forEach((l) => logsVistos.add(l.id));
+        if (logsVistos.size > 4000) { const resto = [...logsVistos].slice(-2000); logsVistos.clear(); resto.forEach((id) => logsVistos.add(id)); }
+        if (!novos.length) return;
+        if (this.termPausado) {
+          this.pendentes.push(...novos);
+          if (this.pendentes.length > 500) this.pendentes = this.pendentes.slice(-500);
+          return;
+        }
+        this.logs.push(...novos); if (this.logs.length > 1500) this.logs = this.logs.slice(-1500);
+        if (!this.autoScroll) this.novosDesdeScroll += novos.length;
+        else if (this.aba === 'terminal') this.rolarTerminal();
+      } catch (e) {}
+    },
+    rolarTerminal(forcar) {
+      if (forcar) { this.autoScroll = true; this.novosDesdeScroll = 0; }
+      if (!this.autoScroll) return;
+      this.$nextTick(() => { const t = this.$refs.term; if (t) t.scrollTop = t.scrollHeight; });
+    },
+    aoRolarTerminal() {
+      const t = this.$refs.term; if (!t || !t.clientHeight) return;
+      this.autoScroll = t.scrollHeight - t.scrollTop - t.clientHeight < 40;
+      if (this.autoScroll) this.novosDesdeScroll = 0;
+    },
+    irParaFim() { this.rolarTerminal(true); },
+    alternarPausa() {
+      this.termPausado = !this.termPausado;
+      if (!this.termPausado && this.pendentes.length) {
+        this.logs.push(...this.pendentes); this.pendentes = [];
+        if (this.logs.length > 1500) this.logs = this.logs.slice(-1500);
+        this.rolarTerminal();
+      }
+    },
+    limparTerminal() { this.logs = []; this.pendentes = []; this.novosDesdeScroll = 0; this.autoScroll = true; },
+    get logsFiltrados() {
+      const f = (this.termFiltro || '').trim().toLowerCase();
+      return this.logs.filter((l) => (!this.termNivel || l.nivel === this.termNivel) && (!this.termOp || l.operadora === this.termOp) &&
+        (!f || `${l.timestamp} ${l.nivel} ${l.origem} ${l.operadora || ''} ${l.mensagem}`.toLowerCase().includes(f)));
+    },
+    async copiarTerminal() {
+      const txt = this.logsFiltrados.map((l) => `${l.timestamp} [${l.nivel}] [${l.operadora || '-'}] [${l.origem}] ${l.mensagem}`).join('\n');
+      let ok = false;
+      try { if (navigator.clipboard && window.isSecureContext) { await navigator.clipboard.writeText(txt); ok = true; } } catch (e) {}
+      if (!ok) { // HTTP na Tailnet: clipboard API indisponível → textarea + execCommand
+        const ta = document.createElement('textarea'); ta.value = txt; ta.setAttribute('readonly', '');
+        ta.style.cssText = 'position:fixed;top:-9999px;opacity:0'; document.body.appendChild(ta); ta.select();
+        try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+        ta.remove();
+      }
+      if (ok) { this.copiado = true; setTimeout(() => (this.copiado = false), 1800); this.avisar(this.logsFiltrados.length + ' linhas copiadas'); }
+      else this.avisar('Não foi possível copiar (navegador bloqueou)', true);
+    },
+    async checarFilasAgora() {
+      if (this.varrendoManual) return;
+      this.varrendoManual = true;
+      const r = await this.postar('/vigia/varredura-manual');
+      if (!r.ok || r.dados.status === 'ERRO') this.avisar('Falha ao checar filas: ' + (r.erro || r.dados.erro || 'erro'), true);
+      else this.avisar('Filas checadas · n8n acionado');
+      await this.buscarLogs(); await this.carregarDados();
+      setTimeout(() => (this.varrendoManual = false), 1000);
+    },
+
+    // ---------- números ----------
+    get kpis() {
+      const conta = (s) => this.historico.filter((h) => h.situacao === s).length;
+      const pronto = (this.pastas['03_Pronto_para_Envio'] || []).length;
+      return [
+        { rotulo: 'Sites na esteira', valor: this.historico.length, icone: 'radio-tower', cor: 'var(--ac)', tag: 'total', nota: 'Vivo + TIM', serie: this.serie14(() => true, true) },
+        { rotulo: 'Concluídos', valor: conta('Concluído'), icone: 'check-circle-2', cor: '#34d399', tag: this.pctConcluido + '%', nota: 'envelope enviado', serie: this.serie14((h) => h.situacao === 'Concluído', true) },
+        { rotulo: 'Prontos p/ DocuSign', valor: pronto, icone: 'send', cor: '#a78bfa', tag: 'fila 03', nota: 'aguardam envio', serie: this.serie14((h) => this.passo(h) === 3 && h.situacao !== 'Concluído') },
+        { rotulo: 'Com erro', valor: conta('Erro'), icone: 'alert-octagon', cor: '#fb7185', tag: conta('Aguardando') + ' aguardando', nota: 'precisam de ação', serie: this.serie14((h) => h.situacao !== 'Concluído') },
+      ];
+    },
+    // quantidade por dia nos últimos 14 dias (acumulada quando pedido)
+    serie14(filtro, acumulada) {
+      const DIA = 86400000; const hoje = new Date(); hoje.setHours(0, 0, 0, 0);
+      const dataDe = (s) => { const m = /(\d+)\/(\d+)\/(\d+)/.exec(s || ''); return m ? new Date(+m[3], +m[2] - 1, +m[1]).getTime() : null; };
+      const base = this.historico.filter(filtro).map((h) => dataDe(h.data_hora)).filter((t) => t !== null);
+      const out = []; let soma = acumulada ? base.filter((t) => t < hoje.getTime() - 13 * DIA).length : 0;
+      for (let i = 13; i >= 0; i--) { const t = hoje.getTime() - i * DIA; const n = base.filter((x) => x >= t && x < t + DIA).length; soma = acumulada ? soma + n : n; out.push(soma); }
+      return out;
+    },
+    spark(v, area) {
+      if (!v || !v.length) return '';
+      const max = Math.max(...v), min = Math.min(...v), amp = max - min || 1;
+      const pts = v.map((y, i) => [i * (100 / (v.length - 1)), 31 - ((y - min) / amp) * 27]);
+      let d = 'M' + pts[0][0] + ' ' + pts[0][1];
+      for (let i = 1; i < pts.length; i++) { const [x0, y0] = pts[i - 1], [x1, y1] = pts[i], cx = (x0 + x1) / 2; d += ` C${cx} ${y0} ${cx} ${y1} ${x1} ${y1}`; }
+      return area ? d + ' L100 34 L0 34 Z' : d;
+    },
+    pctFila(chave) {
+      const tot = Object.values(this.pastas).reduce((a, l) => a + (l || []).length, 0);
+      return tot ? Math.round(100 * ((this.pastas[chave] || []).length) / tot) : 0;
+    },
+    get situacoes() { return Object.keys(COR_SIT).map((n) => ({ nome: n, cor: COR_SIT[n], qtd: this.historico.filter((h) => h.situacao === n).length })); },
+    get pctConcluido() { const t = this.historico.length; return t ? Math.round(100 * this.historico.filter((h) => h.situacao === 'Concluído').length / t) : 0; },
+    get totalOp() { return { VIVO: this.historico.filter((h) => h.operadora === 'VIVO').length, TIM: this.historico.filter((h) => h.operadora === 'TIM').length }; },
+    get filtrados() {
+      const b = this.semAcento((this.busca || '').trim());
+      const filtros = Object.entries(this.filtrosExcel).filter(([, exc]) => exc && exc.length);
+      const lista = this.historico.filter((h) => {
+        if (this.filtroOp && h.operadora !== this.filtroOp) return false;
+        if (this.filtroSit && h.situacao !== this.filtroSit) return false;
+        if (this.filtroFila && this.filaDo(h) !== this.filtroFila) return false;
+        if (b && !this.semAcento([h.site_id, h.id_winity, h.id_operadora, h.municipio_uf, h.assunto, h.ultimo_detalhe, h.detalhe_completo, h.estagio_fly].filter(Boolean).join(' ')).includes(b)) return false;
+        for (const [col, exc] of filtros) if (exc.includes(this.valorCelula(h, col))) return false;
+        return true;
+      });
+      const { campo, dir } = this.ordem;
+      if (!campo) return lista; // ordem natural da esteira
+      // ordenação estável: empate mantém a ordem natural (índice original), nunca troca itens de lugar à toa
+      const d = dir === 'asc' ? 1 : -1;
+      return lista.map((h, i) => [h, this.valorCelula(h, campo), i])
+        .sort((x, y) => this.comparar(campo, x[1], y[1], d) || x[2] - y[2])
+        .map((t) => t[0]);
+    },
+    // cabeçalho: 1º clique = direção padrão (data: mais novos; demais: A-Z), 2º = inversa, 3º = volta à ordem da esteira.
+    // popup (forcada): aplica exatamente a direção escolhida, como no Excel.
+    ordenarPor(c, forcada) {
+      const primeira = c === 'data_hora' ? 'desc' : 'asc';
+      if (forcada) this.ordem = { campo: c, dir: forcada };
+      else if (this.ordem.campo !== c) this.ordem = { campo: c, dir: primeira };
+      else if (this.ordem.dir === primeira) this.ordem = { campo: c, dir: primeira === 'asc' ? 'desc' : 'asc' };
+      else this.ordem = { campo: null, dir: 'desc' };
+    },
+    mostrarMenos() {
+      this.limite = this.LIMITE_PADRAO;
+      this.$nextTick(() => { const t = document.getElementById('tabela-sites'); t && t.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
+    },
+    // ---------- filtro estilo Excel ----------
+    nomeColuna(c) { return (this.colunas.find((x) => x.campo === c) || {}).nome || c || ''; },
+    abrirFiltroColuna(c, ev) {
+      if (this.menuFiltroAberto === c) { this.fecharFiltro(); return; }
+      this._botaoFiltro = ev && ev.currentTarget || null;
+      this.buscaNoFiltro = '';
+      this.posicaoMenu = { top: 0, left: 0, maxH: 380, pronto: false }; // renderiza invisível para medir
+      this.menuFiltroAberto = c;
+      this.$nextTick(() => { this.posicionarFiltro(); this.$refs.buscaFiltroInput && this.$refs.buscaFiltroInput.focus({ preventScroll: true }); });
+    },
+    posicionarFiltro() {
+      const pop = this.$refs.popupFiltro, btn = this._botaoFiltro;
+      if (!pop || !btn || !btn.isConnected) { this.fecharFiltro(); return; }
+      const r = btn.getBoundingClientRect();
+      if (r.width === 0 && r.height === 0) { this.fecharFiltro(); return; }
+      const M = 8, GAP = 6, vw = document.documentElement.clientWidth, vh = document.documentElement.clientHeight;
+      const w = pop.offsetWidth || 288;
+      const abaixo = vh - r.bottom - GAP - M, acima = r.top - GAP - M;
+      let top, maxH;
+      if (abaixo >= 240 || abaixo >= acima) { top = r.bottom + GAP; maxH = Math.min(440, Math.max(180, abaixo)); }
+      else { maxH = Math.min(440, Math.max(180, acima)); top = r.top - GAP - Math.min(pop.offsetHeight || 360, maxH); }
+      const left = Math.min(Math.max(r.left - 8, M), vw - w - M);
+      top = Math.max(M, Math.min(top, vh - 140));
+      this.posicaoMenu = { top: Math.round(top), left: Math.round(left), maxH: Math.round(maxH), pronto: true };
+    },
+    fecharFiltro() { this.menuFiltroAberto = null; this.buscaNoFiltro = ''; this.posicaoMenu = { top: 0, left: 0, maxH: 380, pronto: false }; this._botaoFiltro = null; },
+    valorCelula(h, c) {
+      let v = h ? h[c] : '';
+      if (c === 'etapa_atual') v = this.etapaBase(h);
+      const s = v === undefined || v === null ? '' : String(v).trim();
+      return s === '' || s === '-' ? '(Vazio)' : s;
+    },
+    semAcento(s) { return String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); },
+    chaveOrdenacao(c, s) {
+      if (s === '' || s === '(Vazio)') return null;
+      if (c === 'data_hora') {
+        const m = s.match(/^(\d{2})\/(\d{2})\/(\d{4})(?:\s+(\d{2}):(\d{2})(?::(\d{2}))?)?/);
+        if (m) return new Date(+m[3], m[2] - 1, +m[1], +(m[4] || 0), +(m[5] || 0), +(m[6] || 0)).getTime();
+        const t = Date.parse(s); if (!isNaN(t)) return t;
+      }
+      if (c === 'etapa_atual') { const i = ['Entrada', 'Pendências', 'FLY', 'Sytex/NDD', 'Pronto Envio', 'DocuSign', 'Concluídos'].indexOf(s); return i >= 0 ? i : s; }
+      return s;
+    },
+    comparar(c, a, b, dir = 1) {
+      const ka = this.chaveOrdenacao(c, a), kb = this.chaveOrdenacao(c, b);
+      if (ka === null && kb === null) return 0;
+      if (ka === null) return 1; // vazios sempre no fim
+      if (kb === null) return -1;
+      const r = typeof ka === 'number' && typeof kb === 'number' ? ka - kb : String(ka).localeCompare(String(kb), 'pt-BR', { numeric: true, sensitivity: 'base' });
+      return r * dir;
+    },
+    obterTodosValores(c) {
+      if (!c) return [];
+      return [...new Set(this.historico.map((h) => this.valorCelula(h, c)))].sort((a, b) => this.comparar(c, a, b));
+    },
+    get valoresVisiveisFiltro() {
+      const c = this.menuFiltroAberto; if (!c) return [];
+      const todos = this.obterTodosValores(c), b = this.semAcento(this.buscaNoFiltro.trim());
+      return b ? todos.filter((v) => this.semAcento(v).includes(b)) : todos;
+    },
+    get estadoSelecionarTudo() {
+      const c = this.menuFiltroAberto, vis = this.valoresVisiveisFiltro;
+      if (!c || !vis.length) return 'todos';
+      const n = vis.filter((v) => this.valorEstaSelecionado(c, v)).length;
+      return n === vis.length ? 'todos' : n === 0 ? 'nenhum' : 'parcial';
+    },
+    valorEstaSelecionado(c, v) { return !(this.filtrosExcel[c] || []).includes(v); },
+    definirExclusoes(c, lista) { const novo = { ...this.filtrosExcel }; if (lista.length) novo[c] = lista; else delete novo[c]; this.filtrosExcel = novo; this.limite = Math.max(this.limite, this.LIMITE_PADRAO); },
+    alternarValor(c, v) { const exc = new Set(this.filtrosExcel[c] || []); exc.has(v) ? exc.delete(v) : exc.add(v); this.definirExclusoes(c, [...exc]); },
+    // age só sobre os valores visíveis (respeita a pesquisa, como no Excel)
+    alternarTodosValores(c, marcar) { const exc = new Set(this.filtrosExcel[c] || []); for (const v of this.valoresVisiveisFiltro) marcar ? exc.delete(v) : exc.add(v); this.definirExclusoes(c, [...exc]); },
+    limparFiltroColuna(c) { this.definirExclusoes(c, []); },
+    colunaTemFiltroAtivo(c) { return (this.filtrosExcel[c] || []).length > 0; },
+    temFiltroAtivo() { return !!(this.busca || this.filtroOp || this.filtroSit || this.filtroFila) || Object.keys(this.filtrosExcel).some((c) => this.colunaTemFiltroAtivo(c)); },
+    limparTodosFiltros() { this.busca = ''; this.filtroOp = ''; this.filtroSit = ''; this.filtroFila = ''; this.filtrosExcel = {}; this.ordem = { campo: null, dir: 'desc' }; this.limite = this.LIMITE_PADRAO; this.fecharFiltro(); },
+    // etapa do servidor vem como "01 · Entrada", "03 · Pronto Envio"…; o formato curto ("FLY", "DocuSign") também é aceito
+    etapaBase(h) { return String((h && h.etapa_atual) || '').replace(/^\s*\d+\s*[·.\-–]\s*/, '').trim(); },
+    passo(h) {
+      if (h.situacao === 'Concluído') return 4;
+      const porPasta = { '01_Entrada': 1, '02_Pendencias': 1, '03_Pronto_para_Envio': 3, '04_Concluidos': 4 }[h.etapa_pasta];
+      const e = this.etapaBase(h);
+      const porEtapa = { 'Entrada': 1, 'Pendências': 1, 'Pendencias': 1, 'FLY': 2, 'Sytex': 2, 'NDD': 2, 'Sytex/NDD': 2, 'Pronto Envio': 3, 'Pronto para Envio': 3, 'DocuSign': 3, 'Concluídos': 4, 'Concluidos': 4 }[e];
+      return porEtapa || porPasta || 1;
+    },
+    classeSit(s) { return { 'Concluído': 'st-ok', 'Aguardando': 'st-warn', 'Em andamento': 'st-run', 'Erro': 'st-err' }[s] || 'st-run'; },
+    corSit(s) { return COR_SIT[s] || 'var(--ac)'; },
+
+    // ---------- gráficos ----------
+    desenharGraficos() {
+      if (!window.Chart || this.aba !== 'visao') return;
+      const css = getComputedStyle(document.documentElement);
+      const v = (n) => css.getPropertyValue(n).trim();
+      Chart.defaults.color = v('--t3'); Chart.defaults.font.family = 'Geist'; Chart.defaults.borderColor = v('--line');
+      const rosca = document.getElementById('graf-rosca');
+      if (rosca) {
+        const dados = this.situacoes.map((s) => s.qtd);
+        const cores = this.situacoes.map((s) => s.cor.startsWith('var') ? v('--ac') : s.cor);
+        if (graficos.rosca) { graficos.rosca.data.datasets[0].data = dados; graficos.rosca.data.datasets[0].backgroundColor = cores; graficos.rosca.update(); }
+        else graficos.rosca = new Chart(rosca, { type: 'doughnut', data: { labels: this.situacoes.map((s) => s.nome), datasets: [{ data: dados, backgroundColor: cores, borderWidth: 0, borderRadius: 6, spacing: 3 }] },
+          plugins: [{ id: 'brilho', beforeDatasetDraw(c) { c.ctx.save(); const cs = getComputedStyle(document.documentElement); c.ctx.shadowColor = cs.getPropertyValue('--sombra-graf').trim(); c.ctx.shadowBlur = Number(cs.getPropertyValue('--sombra-graf-blur')) || 0; c.ctx.shadowOffsetY = Number(cs.getPropertyValue('--sombra-graf-y')) || 0; },
+                      afterDatasetDraw(c) { c.ctx.restore(); } }],
+          options: { cutout: '78%', responsive: true, maintainAspectRatio: true, plugins: { legend: { display: false }, tooltip: { backgroundColor: v('--s2'), titleColor: v('--t1'), bodyColor: v('--t2'), borderColor: v('--line2'), borderWidth: 1, padding: 10 } } } });
+      }
+      const barras = document.getElementById('graf-barras');
+      if (barras) {
+        // Período: "tudo" vai do primeiro registro do histórico até hoje (barras por mês se passar de 60 dias)
+        const DIA = 86400000; const hoje = new Date(); hoje.setHours(0, 0, 0, 0);
+        const dataDe = (s) => { const m = /(\d+)\/(\d+)\/(\d+)/.exec(s || ''); return m ? new Date(+m[3], +m[2] - 1, +m[1]).getTime() : null; };
+        const datas = this.historico.map((h) => ({ op: h.operadora, t: dataDe(h.data_hora) })).filter((x) => x.t !== null);
+        let inicio = this.periodo === 'tudo' ? Math.min(hoje.getTime(), ...datas.map((x) => x.t)) : hoje.getTime() - (Number(this.periodo) - 1) * DIA;
+        const totalDias = Math.round((hoje.getTime() - inicio) / DIA) + 1;
+        const porMes = totalDias > 60;
+        this.agrupamento = porMes ? 'por mês' : 'por dia';
+        const rot = [], vivo = [], tim = [];
+        if (porMes) {
+          const MESES = ['Jan', 'Fev', 'Mar', 'Abr', 'Mai', 'Jun', 'Jul', 'Ago', 'Set', 'Out', 'Nov', 'Dez'];
+          const dIni = new Date(inicio);
+          let ano = dIni.getFullYear(), mes = dIni.getMonth();
+          const anoFim = hoje.getFullYear(), mesFim = hoje.getMonth();
+          while (ano < anoFim || (ano === anoFim && mes <= mesFim)) {
+            const tIni = new Date(ano, mes, 1).getTime();
+            const tFim = new Date(ano, mes + 1, 1).getTime();
+            rot.push(`${MESES[mes]}/${String(ano).slice(-2)}`);
+            const noBalde = (x) => x.t >= tIni && x.t < tFim;
+            vivo.push(datas.filter((x) => x.op === 'VIVO' && noBalde(x)).length);
+            tim.push(datas.filter((x) => x.op === 'TIM' && noBalde(x)).length);
+            mes++; if (mes > 11) { mes = 0; ano++; }
+          }
+        } else {
+          for (let t = inicio; t <= hoje.getTime(); t += DIA) {
+            const d = new Date(t);
+            rot.push(`${String(d.getDate()).padStart(2, '0')}/${String(d.getMonth() + 1).padStart(2, '0')}`);
+            const noBalde = (x) => x.t >= t && x.t < t + DIA;
+            vivo.push(datas.filter((x) => x.op === 'VIVO' && noBalde(x)).length);
+            tim.push(datas.filter((x) => x.op === 'TIM' && noBalde(x)).length);
+          }
+        }
+        // barras com degradê vertical (cor cheia no topo, some na base)
+        const degrade = (cor) => (c) => {
+          const { ctx, chartArea } = c.chart; if (!chartArea) return cor;
+          const g = ctx.createLinearGradient(0, chartArea.top, 0, chartArea.bottom);
+          g.addColorStop(0, cor); g.addColorStop(1, cor + '33'); return g;
+        };
+        const largBarra = porMes ? 44 : 22;
+        const ds = [{ label: 'Vivo', data: vivo, backgroundColor: degrade(v('--vivo')), borderColor: v('--vivo'), borderWidth: { top: 2 }, borderRadius: 8, borderSkipped: false, maxBarThickness: largBarra },
+          { label: 'TIM', data: tim, backgroundColor: degrade(v('--tim')), borderColor: v('--tim'), borderWidth: { top: 2 }, borderRadius: 8, borderSkipped: false, maxBarThickness: largBarra }];
+        if (graficos.barras) { graficos.barras.data.labels = rot; graficos.barras.data.datasets = ds; graficos.barras.update(); }
+        else graficos.barras = new Chart(barras, { type: 'bar', data: { labels: rot, datasets: ds },
+          options: { responsive: true, maintainAspectRatio: false, interaction: { mode: 'index', intersect: false },
+            animation: { duration: 900, easing: 'easeOutQuart', delay: (c) => (c.type === 'data' && c.mode === 'default' ? c.dataIndex * 18 + c.datasetIndex * 60 : 0) },
+            scales: { x: { stacked: true, grid: { display: false } }, y: { stacked: true, beginAtZero: true, ticks: { precision: 0 }, border: { display: false } } },
+            plugins: { legend: { display: false }, tooltip: { backgroundColor: v('--s2'), titleColor: v('--t1'), bodyColor: v('--t2'), borderColor: v('--line2'), borderWidth: 1, padding: 10 } } } });
+      }
+    },
+
+    // ---------- ações ----------
+    async alternarVigia() {
+      const ligar = !this.ativo;
+      // VigiaStatusRequest exige "ligar" (bool); "ativo" vai junto por compatibilidade
+      const r = await this.postar('/vigia/status', { ligar, ativo: ligar });
+      if (!r.ok) { this.avisar('Não foi possível ' + (ligar ? 'ligar' : 'desligar') + ' o vigia: ' + r.erro, true); return; }
+      this.ativo = !!r.dados.ativo; this.avisar(this.ativo ? 'Vigia ligado' : 'Vigia desligado');
+    },
+    // botão do topo: varredura manual + releitura (sem recarregar a config, para não apagar edição não salva)
+    async ciclo() {
+      this.carregando = true;
+      const r = await this.postar('/vigia/varredura-manual');
+      await Promise.all([this.carregarDados(), this.carregarHealth(), this.buscarLogs()]);
+      this.carregando = false;
+      if (!r.ok || r.dados.status === 'ERRO') this.avisar('Falha no ciclo: ' + (r.erro || r.dados.erro || 'erro'), true); else this.avisar('Ciclo disparado');
+    },
+    // ---------- fluxo das filas: cartão filtra a tabela, chip abre a pasta ----------
+    siglaPasta(nome) { return String(nome || '').split('_').slice(-1)[0]; },
+    nomeFila(chave) { const f = this.filas.find((x) => x.chave === chave); return f ? f.num + ' · ' + f.nome : chave; },
+    filaDo(h) {
+      if (h.etapa_pasta) return h.etapa_pasta;
+      const nome = h.pasta_nome; if (!nome) return '';
+      for (const [k, lista] of Object.entries(this.pastas)) if ((lista || []).some((x) => x.pasta_nome === nome)) return k;
+      return '';
+    },
+    filtrarFila(chave, forcar) {
+      this.filtroFila = !forcar && this.filtroFila === chave ? '' : chave;
+      this.limite = Math.max(this.limite, this.LIMITE_PADRAO);
+      if (this.filtroFila) this.$nextTick(() => { const t = document.getElementById('tabela-sites'); t && t.scrollIntoView({ behavior: 'smooth' }); });
+    },
+    abrirPasta(nome, fila) {
+      const item = this.historico.find((h) => h.pasta_nome === nome) || this.historico.find((h) => this.pastaDo(h) === nome);
+      if (item) { this.abrirSite(item); return; }
+      // pasta nas filas sem linha no histórico: abre a gaveta só com o que se sabe da pasta
+      const sig = this.siglaPasta(nome);
+      this.abrirSite({ id: 'pasta:' + nome, pasta_nome: nome, etapa_pasta: fila, site_id: sig, id_operadora: sig, id_winity: '-',
+        operadora: /^SN-/i.test(sig) ? 'TIM' : 'VIVO', situacao: 'Aguardando', etapa_atual: this.nomeFila(fila), data_hora: '-', ultimo_detalhe: 'Pasta sem linha no histórico' });
+    },
+    pastaDo(item) {
+      if (item.pasta_nome) return item.pasta_nome; // o histórico do servidor já traz a pasta
+      const idw = item.id_winity && item.id_winity !== '-' ? item.id_winity : '';
+      const ido = item.id_operadora && item.id_operadora !== '-' ? item.id_operadora : '';
+      for (const lista of Object.values(this.pastas)) {
+        const p = (lista || []).find((x) => (idw && x.pasta_nome.includes(idw)) || (ido && x.pasta_nome.endsWith('_' + ido)));
+        if (p) return p.pasta_nome;
+      }
+      return [idw, ido].filter(Boolean).join('_');
+    },
+    async abrirSite(item) {
+      this.siteSel = item; this.gaveta = true; this.linhaTempo = []; this.arquivos = [];
+      this.pastaAberta = ''; this.etapaPasta = item.etapa_pasta || '';
+      await this.recarregarGaveta();
+    },
+    async recarregarGaveta() {
+      if (!this.siteSel) return;
+      const nome = this.pastaDo(this.siteSel); if (!nome) return;
+      const pasta = encodeURIComponent(nome), meu = ++seqGaveta;
+      const [lt, ar] = await Promise.all([this.j(`/vigia/linha-tempo/${pasta}`, {}), this.j(`/vigia/arquivos/${pasta}`, null)]);
+      if (meu !== seqGaveta) return; // outro site foi aberto enquanto esta resposta chegava
+      this.linhaTempo = (lt && lt.eventos) || [];
+      if (ar) { this.arquivos = ar.arquivos || []; this.pastaAberta = ar.pasta_nome || nome; this.etapaPasta = ar.etapa || this.etapaPasta; }
+      else { this.arquivos = []; this.pastaAberta = ''; }
+      this.icones();
+    },
+    // o servidor marca como is_bloqueio todo ".*.txt"; aqui separa o que de fato segura o DocuSign (pasta_apta_docusign)
+    // do que é só informativo — o .elaborar_kit_conferido.txt é a LIBERAÇÃO do Elaborar Kit, não um bloqueio
+    // tipos: 'bloqueio' = segura o DocuSign (pasta_apta_docusign) · 'pendencia' = segura a fila 01/02 (FLY, template, ID)
+    //        'liberacao' = libera o Elaborar Kit · 'info' = registro do que já aconteceu
+    tipoMarcador(a) {
+      const n = String((a && a.nome) || '');
+      const ehMarcador = (n.startsWith('.') && /\.txt$/i.test(n)) || /bloqueado/i.test(n) || !!(a && a.is_bloqueio);
+      if (!ehMarcador) return '';
+      const cat = MARCADORES[n];
+      if (n === '.aguardando_elaborar_kit_docusign_bloqueado.txt') return this.config.elaborar_kit === false ? 'info' : 'bloqueio';
+      if (cat) return cat.tipo;
+      // mesmos padrões do pasta_apta_docusign (main.py)
+      if (/bloqueado/i.test(n) || /^\.(pendencia_|bloqueado_).*\.txt$/i.test(n)) return 'bloqueio';
+      // padrões que o servidor limpa quando a pendência da fila é sanada (.sem_*, .aguardando_*)
+      if (/^\.(sem_|aguardando_)/i.test(n)) return 'pendencia';
+      return 'info';
+    },
+    descMarcador(a) {
+      const n = String((a && a.nome) || ''), cat = MARCADORES[n];
+      if (n === '.aguardando_elaborar_kit_docusign_bloqueado.txt' && this.config.elaborar_kit === false) return 'Elaborar Kit desligado nas Configurações: o servidor remove ao disparar';
+      if (cat) return cat.desc;
+      return { bloqueio: 'Marcador de bloqueio · segura o DocuSign', pendencia: 'Pendência da fila · o site não avança até ser resolvida', liberacao: 'Liberação', info: 'Marcador informativo · não segura o envio manual' }[this.tipoMarcador(a)] || '';
+    },
+    descArquivo(a) {
+      if (this.tipoMarcador(a)) return this.descMarcador(a);
+      const kb = Number(a.tamanho_kb); return (Number.isFinite(kb) ? kb.toLocaleString('pt-BR') + ' KB' : '-') + (a.mtime ? ' · ' + a.mtime : '');
+    },
+    get temBloqueio() { return this.arquivos.some((a) => this.tipoMarcador(a) === 'bloqueio'); },
+    get modoRascunho() { return ['sem_enviar', 'interativo'].includes(this.config.docu); },
+    // o run_docusign.py --site só processa pastas de 03_Pronto_para_Envio
+    get motivoDocu() {
+      if (!this.pastaAberta) return 'Pasta não encontrada nas filas';
+      if (this.etapaPasta === '04_Concluidos') return 'Já concluído (fila 04)';
+      if (this.etapaPasta && this.etapaPasta !== '03_Pronto_para_Envio') return 'Só na fila 03 · hoje em ' + this.etapaPasta.slice(0, 2);
+      if (this.temBloqueio) return 'Bloqueado por marcador';
+      return '';
+    },
+        get podeEnergiaCliente() {
+      if (!this.siteSel || this.siteSel.operadora !== 'VIVO') return false;
+      const etapa = this.etapaPasta || this.siteSel.etapa_pasta || '';
+      if (etapa !== '02_Pendencias') return false;
+      if (this.arquivos && this.arquivos.some((a) => a.nome === '.energia_responsabilidade_cliente.txt')) return false;
+      return true;
+    },
+    get docuLiberado() { return !this.motivoDocu; },
+    async excluirArquivo(a) {
+      const pasta = this.pastaAberta || this.pastaDo(this.siteSel);
+      const tipo = this.tipoMarcador(a);
+      const cat = MARCADORES[a.nome];
+      const extra = cat && cat.remover ? '\n\n' + cat.remover : '';
+      const msg = tipo === 'bloqueio'
+        ? `Remover o marcador "${a.nome}" de ${pasta}?\n(${this.descMarcador(a)})\n\nSe a pasta estiver em 03 e não houver outro bloqueio, o DocuSign pode sair na hora.` + extra
+        : tipo === 'pendencia'
+          ? `Remover a pendência "${a.nome}" de ${pasta}?\n(${this.descMarcador(a)})` + extra
+          : tipo === 'liberacao'
+            ? `Apagar a LIBERAÇÃO do Elaborar Kit "${a.nome}" de ${pasta}?\n\nSem ela o DocuSign Vivo volta a esperar o Elaborar Kit.`
+            : tipo === 'info'
+              ? `Remover o marcador "${a.nome}" de ${pasta}?\n(${this.descMarcador(a)})` + extra
+              : `Excluir "${a.nome}" de ${pasta}?\n\nO arquivo é apagado do servidor.`;
+      if (!confirm(msg)) return;
+      this.excluindo = a.nome;
+      const r = await this.postar('/vigia/excluir-arquivo', { pasta_nome: pasta, nome_arquivo: a.nome });
+      this.excluindo = '';
+      if (!r.ok) { this.avisar('Não excluído: ' + r.erro, true); return; }
+      this.avisar({ bloqueio: 'Bloqueio removido', pendencia: 'Pendência removida', liberacao: 'Liberação do Elaborar Kit apagada', info: 'Marcador removido' }[tipo] || 'Arquivo excluído');
+      await Promise.all([this.recarregarGaveta(), this.carregarDados()]);
+    },
+    lerBase64(f) {
+      return new Promise((ok, falha) => {
+        const fr = new FileReader();
+        fr.onload = () => ok(String(fr.result).split(',')[1] || '');
+        fr.onerror = () => falha(fr.error);
+        fr.readAsDataURL(f);
+      });
+    },
+    async anexar(f) {
+      if (!f || this.enviandoArquivo) return;
+      if (!/\.(xlsx|pdf)$/i.test(f.name)) { this.avisar('Só .xlsx (template) ou .pdf (PPI/RFI)', true); return; }
+      const pasta = this.pastaAberta || this.siteSel.pasta_nome;
+      const etapa = this.etapaPasta || this.siteSel.etapa_pasta;
+      if (!pasta || !etapa) { this.avisar('Pasta do site não encontrada nas filas do servidor', true); return; }
+      this.enviandoArquivo = true;
+      try {
+        const conteudo_base64 = await this.lerBase64(f);
+        const r = await this.postar('/vigia/anexar-arquivo', { etapa, pasta_nome: pasta, nome_arquivo: f.name, conteudo_base64 });
+        if (!r.ok) { this.avisar('Arquivo não anexado: ' + r.erro, true); return; }
+        this.avisar(r.dados.status === 'SANADO' ? 'Pendência sanada: ' + (r.dados.mensagem || 'site voltou para 01 e o FLY foi acionado') : (r.dados.mensagem || 'Arquivo anexado: ' + f.name));
+        if (r.dados.status === 'SANADO') this.etapaPasta = '01_Entrada';
+        await Promise.all([this.recarregarGaveta(), this.carregarDados()]);
+      } catch (e) { this.avisar('Falha ao ler o arquivo: ' + (e && e.message || e), true); }
+      finally { this.enviandoArquivo = false; }
+    },
+    async dispararDocusign() {
+      const pasta = this.pastaAberta || this.siteSel.pasta_nome;
+      // sem pasta_nome o servidor dispara TODOS_APTOS: nunca enviar vazio
+      if (!pasta) { this.avisar('Pasta do site não encontrada: DocuSign não disparado', true); return; }
+      const modo = this.config.docu || 'direto';
+      const rascunho = modo === 'sem_enviar' || modo === 'interativo';
+      const acao = rascunho ? 'criar o RASCUNHO (sem enviar e sem mover)' : 'ENVIAR o envelope para assinatura';
+      if (!confirm(`DocuSign de ${pasta}\n\nVai ${acao} no modo "${modo}". Continuar?`)) return;
+      this.enviandoDocu = true;
+      const r = await this.postar('/vigia/executar-docusign', { pasta_nome: pasta, operadora: this.siteSel.operadora || null, motor: 'api', headless: true, modo });
+      this.enviandoDocu = false;
+      const d = r.dados || {};
+      if (!r.ok) this.avisar('DocuSign não disparado: ' + r.erro, true);
+      else if (d.status === 'SUCESSO') this.avisar((d.modo || modo) === 'direto' ? 'DocuSign enviado' : 'Rascunho DocuSign criado (modo ' + (d.modo || modo) + ')');
+      else {
+        const linhas = String(d.saida || d.mensagem || '').split('\n').map((l) => l.trim()).filter(Boolean);
+        const resumo = linhas.filter((l) => /falha|erro|bloquead|aviso/i.test(l)).slice(-1)[0] || linhas.slice(-1)[0] || d.status || 'sem detalhe';
+        this.avisar('DocuSign ' + (d.status || 'FALHA') + ': ' + resumo, true);
+      }
+      await Promise.all([this.recarregarGaveta(), this.carregarDados(), this.buscarLogs()]);
+    },
+    get pastasMover() {
+      const b = this.semAcento((this.mover.busca || '').trim());
+      return this.historico.filter((h) => {
+        if (this.mover.filtroEtapa && h.etapa_pasta !== this.mover.filtroEtapa) return false;
+        if (b && !this.semAcento([h.site_id, h.id_winity, h.id_operadora, h.pasta_nome, h.ultimo_detalhe].filter(Boolean).join(' ')).includes(b)) return false;
+        return true;
+      });
+    },
+    selecionarPastaMover(item) {
+      this.mover.pastaSel = item.pasta_nome;
+    },
+    async moverPastaManual() {
+      if (!this.mover.pastaSel || this.mover.movendo) return;
+      this.mover.movendo = true;
+      try {
+        const r = await this.postar('/vigia/mover-pasta', {
+          pasta_nome: this.mover.pastaSel,
+          etapa_destino: this.mover.destino,
+          descricao: (this.mover.descricao || '').trim() || null,
+          limpar_bloqueios: !!this.mover.limparBloqueios,
+        });
+        if (!r.ok) { this.avisar('Falha ao mover pasta: ' + r.erro, true); return; }
+        this.avisar(`Pasta ${r.dados.pasta_nome} movida para ${r.dados.etapa_destino}!`);
+        await Promise.all([this.carregarDados(), this.buscarLogs()]);
+      } finally {
+        this.mover.movendo = false;
+      }
+    },
+    async marcarEnergiaCliente() {
+      const pasta = this.pastaAberta || this.pastaDo(this.siteSel);
+      if (!pasta) { this.avisar('Pasta do site não encontrada: ação cancelada', true); return; }
+      const nomeSite = (this.siteSel && (this.siteSel.site_id || this.siteSel.id_operadora)) || pasta;
+      const msg = `${nomeSite}: a energia é de responsabilidade do cliente?\n\n` +
+        `O site seguirá sem template de energia.\n` +
+        `No FLY o campo "Tipo de Energia Instalada" será preenchido como "Nenhum" (UC, medidor e concessionária vazios).\n\n` +
+        `A pasta será movida para 01_Entrada e o robô do FLY será acionado automaticamente.\n\n` +
+        `Confirmar liberação?`;
+      if (!confirm(msg)) return;
+      this.enviandoEnergiaCliente = true;
+      try {
+        const r = await this.postar('/vigia/energia-responsabilidade-cliente', { pasta_nome: pasta, operadora: 'VIVO', usuario: 'painel_web' });
+        if (!r.ok) {
+          this.avisar('Falha ao liberar energia do cliente: ' + (r.erro || (r.dados && r.dados.detail) || 'erro desconhecido'), true);
+          return;
+        }
+        this.avisar(r.dados.mensagem || '⚡ Energia definida como responsabilidade do cliente! Movido para 01_Entrada.');
+        this.etapaPasta = '01_Entrada';
+        await Promise.all([this.recarregarGaveta(), this.carregarDados(), this.buscarLogs()]);
+      } catch (e) {
+        this.avisar('Erro na requisição: ' + (e && e.message || e), true);
+      } finally {
+        this.enviandoEnergiaCliente = false;
+      }
+    },
+    get sitesLote() {
+      return this.lote.texto.split('\n').map((l) => l.split(/[,;\t]/).map((x) => x.trim())).filter((p) => p[0]).map((p) => ({ id_winity: p[0], id_operadora: p[1] || '' }));
+    },
+    get sitesLoteIncompletos() { return this.sitesLote.filter((s) => !s.id_operadora); },
+    get contagemLote() {
+      const srv = this.lote.resultado && this.lote.resultado.contagem;
+      if (srv && typeof srv === 'object' && Object.keys(srv).length) return srv; // contagem calculada pelo worker
+      const c = {}; (this.lote.resultado?.resultados || []).forEach((r) => (c[r.status] = (c[r.status] || 0) + 1)); return c;
+    },
+    // status do lote_servidor: PASTA PRONTA · ENCONTRADO (só busca) · PULADO (já concluído) · NÃO ENCONTRADO · ERRO
+    tipoLote(s) { s = String(s || '').toUpperCase(); return s.startsWith('NÃO ENCONTRADO') || s.startsWith('ERRO') ? 'err' : s.startsWith('PULADO') ? 'warn' : s.startsWith('ENCONTRADO') ? 'run' : 'ok'; },
+    classeLote(s) { return 'st-' + this.tipoLote(s); },
+    corLote(s) { return { err: '#fb7185', warn: '#fbbf24', run: 'var(--ac)', ok: '#34d399' }[this.tipoLote(s)]; },
+    async executarLote() {
+      if (!this.sitesLote.length || this.lote.rodando) return;
+      this.lote.rodando = true;
+      const r = await this.postar('/vigia/executar-lote', { operadora: this.lote.operadora, etapa: this.lote.etapa, sites: this.sitesLote });
+      await new Promise((ok) => setTimeout(ok, 700));
+      this.lote.rodando = false;
+      if (!r.ok || !Array.isArray(r.dados.resultados)) { this.lote.resultado = null; this.avisar('Lote não executado: ' + (r.erro || r.dados.mensagem || 'resposta inesperada'), true); return; }
+      this.lote.resultado = r.dados; this.icones();
+      const n = (r.dados.em_segundo_plano || []).length;
+      this.avisar('Lote ' + r.dados.operadora + ' concluído · ' + (r.dados.total ?? r.dados.resultados.length) + ' site(s)' + (n ? ' · ' + n + ' em segundo plano' : ''));
+      this.buscarLogs();
+    },
+    async salvarConfig() {
+      const c = this.config;
+      if (!this.perfis.some((p) => p.id === c.perfil)) { this.avisar('Escolha um perfil válido antes de salvar', true); return; }
+      if (!this.modosDocu.some((m) => m.id === c.docu)) { this.avisar('Escolha o modo DocuSign antes de salvar', true); return; }
+      const inteiro = (v, padrao) => { const n = parseInt(v, 10); return Number.isFinite(n) && n >= 1 ? n : padrao; };
+      const corpo = Object.assign({}, c, { intervalo_min: inteiro(c.intervalo_min, 2), horas_retroativas: inteiro(c.horas_retroativas, 36), elaborar_kit: !!c.elaborar_kit });
+      delete corpo.ids_processados; delete corpo.data_corte_iso;
+      const r = await this.postar('/vigia/config', corpo);
+      if (!r.ok) { this.avisar('Configurações não salvas: ' + r.erro, true); return; }
+      const cfg = r.dados.config || await this.j('/vigia/config', null);
+      if (cfg) this.aplicarConfig(cfg);
+      this.avisar('Configurações salvas · perfil ' + this.config.perfil + ' · DocuSign ' + this.config.docu);
+    },
+    async testarCredenciaisFly() {
+      if (!this.flyCreds.usuario && !this.flyCreds.senha_configurada) {
+        this.avisar('Informe o usuário antes de testar.', true);
+        return;
+      }
+      this.flyCreds.testando = true;
+      this.flyCreds.statusTeste = '';
+      this.flyCreds.mensagemTeste = 'Conectando ao portal FLY e autenticando no Keycloak...';
+      try {
+        const corpo = { usuario: this.flyCreds.usuario };
+        if (this.flyCreds.senha) corpo.senha = this.flyCreds.senha;
+        const r = await this.postar('/vigia/testar-login-fly', corpo);
+        if (r.ok && r.dados && r.dados.sucesso) {
+          this.flyCreds.statusTeste = 'sucesso';
+          this.flyCreds.mensagemTeste = r.dados.mensagem || 'Login validado com sucesso no portal FLY!';
+          this.avisar('Login no FLY validado!', false);
+        } else {
+          this.flyCreds.statusTeste = 'erro';
+          const msg = (r.dados && r.dados.mensagem) || r.erro || 'Falha ao autenticar no FLY.';
+          this.flyCreds.mensagemTeste = msg;
+          this.avisar('Falha no teste de login do FLY.', true);
+        }
+      } catch (e) {
+        this.flyCreds.statusTeste = 'erro';
+        this.flyCreds.mensagemTeste = 'Erro de comunicação ao testar credenciais: ' + e;
+      } finally {
+        this.flyCreds.testando = false;
+        this.$nextTick(() => this.icones());
+      }
+    },
+    async salvarCredenciaisFly() {
+      const u = (this.flyCreds.usuario || '').trim();
+      if (!u) {
+        this.avisar('Informe o usuário do FLY.', true);
+        return;
+      }
+      this.flyCreds.salvando = true;
+      try {
+        const corpo = { usuario: u };
+        if (this.flyCreds.senha) {
+          corpo.senha = this.flyCreds.senha;
+        }
+        const r = await this.postar('/vigia/fly-credenciais', corpo);
+        if (r.ok && r.dados && r.dados.status === 'SUCESSO') {
+          this.aplicarFlyCreds(r.dados);
+          this.flyCreds.statusTeste = 'sucesso';
+          this.flyCreds.mensagemTeste = 'Credenciais salvas com sucesso no servidor e ativas para o próximo ciclo!';
+          this.avisar('Credenciais do FLY salvas!', false);
+        } else {
+          this.flyCreds.statusTeste = 'erro';
+          this.flyCreds.mensagemTeste = 'Não foi possível salvar as credenciais: ' + (r.erro || 'Erro desconhecido');
+          this.avisar('Erro ao salvar credenciais do FLY.', true);
+        }
+      } catch (e) {
+        this.flyCreds.statusTeste = 'erro';
+        this.flyCreds.mensagemTeste = 'Erro de rede ao salvar credenciais: ' + e;
+      } finally {
+        this.flyCreds.salvando = false;
+        this.$nextTick(() => this.icones());
+      }
+    },
+    get idxFly() { return this.fly.r ? ESTAGIOS.indexOf(this.fly.r.estagio) : -1; },
+    corEstagio(i) {
+      const atual = this.idxFly;
+      const base = i < 5 ? 'var(--fraco)' : i === 5 ? 'var(--ac)' : '#34d399';
+      return i <= atual ? base : 'var(--fraco2)';
+    },
+    async consultarFly() {
+      const site = (this.fly.site || '').trim().toUpperCase();
+      if (!site || this.fly.carregando) return;
+      this.fly.carregando = true; this.fly.erro = ''; this.fly.r = null; this.fly.consultado = site;
+      let url = `/fly/consultar-estagio/${encodeURIComponent(site)}`;
+      const det = (this.fly.det || '').trim().toUpperCase();
+      if (det) url += `?id_detentora=${encodeURIComponent(det)}`;
+      try {
+        const r = await fetch(url);
+        let d = {}; try { d = await r.json(); } catch (e) {}
+        if (!r.ok) this.fly.erro = 'Erro ' + r.status + ': ' + this.textoErro(d, r.status);
+        else this.fly.r = d;
+      } catch (e) { this.fly.erro = 'Sem conexão com o servidor'; }
+      this.fly.carregando = false; this.icones();
+      if (this.fly.erro) this.avisar('Consulta FLY falhou: ' + this.fly.erro, true);
+    },
+  };
+}
+</script>
